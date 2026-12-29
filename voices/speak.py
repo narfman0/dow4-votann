@@ -60,6 +60,7 @@ def ref_text(who, m):
 
 
 def ref_takes(who, m):
+    who = CAST[who].get("as", who)      # a set that borrows another one's voice
     return sorted(REFS.glob(f"{who}_{m}_{short(*ref_text(who, m))}.[0-9]*.wav"))
 
 
@@ -70,7 +71,7 @@ def ref_choice():
 
 def ref_file(who, m):
     """the chosen take of a reference clip (refs.json, written by `cast`)"""
-    name = ref_choice().get(f"{who}_{m}")
+    name = ref_choice().get(f"{CAST[who].get('as', who)}_{m}")
     takes = ref_takes(who, m)
     return next((t for t in takes if t.name == name), takes[0] if takes else None)
 

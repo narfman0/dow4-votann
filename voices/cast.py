@@ -6,6 +6,7 @@ mood and speaks every line of lines.json with that clip.
 "moods"  calm / shout / hurt: (how it is spoken, the words of the clip). The words carry the acting: a clip of a tired man makes
          every line of that mood tired.
 "events" moods that differ from MOOD below
+"as"     take the clips of this other voice
 """
 
 # which clip an event is spoken with
@@ -71,6 +72,9 @@ CAST = {
         "shout": ("He calls out to his riders across the wind, loud and sure.", "Ride on, ride on! Don't look back at them! Stay close to me and keep your heads low!"),
         "hurt": ("He grunts in pain, weary, voice fading a little.", "Ah, that's done it. That's gone in deep. You ride on ahead, I'll catch you up.")}},
 }
+
+# the buildings: the Ironkin steward of the hall answers for all of them
+CAST["buildings"] = dict(CAST["ironkin"], **{"as": "ironkin"})
 
 
 def mood(who, event):

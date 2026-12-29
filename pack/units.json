@@ -44,7 +44,7 @@
    "hp": 1.15,
    "damage": 1.1,
    "speed": 0.88,
-   "cost": 1.12
+   "cost": 1.04
   },
   "unit_spm_asintjumppack": {
    "hp": 1.1,
@@ -55,12 +55,12 @@
   "unit_spm_asintercessor": {
    "hp": 1.1,
    "damage": 1.2,
-   "cost": 1.15
+   "cost": 1.2
   },
   "unit_spm_bladeguard": {
    "hp": 1.1,
    "damage": 1.2,
-   "cost": 1.15
+   "cost": 1.26
   },
   "unit_spm_eradic": {
    "hp": 1.2,

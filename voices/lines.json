@@ -199,5 +199,12 @@
   "ability": ["Open the coils, all of them!", "Nobody rides faster than us!", "Hold the trail, whatever comes!"],
   "join": ["Good to have you on the trail."],
   "morale": ["Wrong road. Turn them round!"]
+ },
+ "buildings": {
+  "selection": ["The hall is in order.", "Steward here. The lamps are lit.", "Everything is labelled and dusted.", "You are standing on a clean floor.", "Production figures are on the wall.", "The door was open. Do come in."],
+  "unit_complete": ["Finished, and slightly ahead of plan.", "One more, wrapped and signed for."],
+  "under_fire": ["Somebody is damaging the masonry.", "The walls have asked me to complain."],
+  "damage": ["There is a hole in the wall. A large one."],
+  "die": ["Please leave by the nearest exit."]
  }
 }
