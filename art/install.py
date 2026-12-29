@@ -5,7 +5,7 @@ Fetches out/<model>.glb and .share.npy from the build machine (KITHOST, not set 
 out/glb/kit_<model>.glb, points pack/mapping.json at it ("source"), builds the .tyrm and the Army Painter shares (.paint),
 and prints how far each repaint moves the colours. Clip names come from art/kits.py.
 """
-import io, json, os, struct, subprocess, sys
+import fcntl, io, json, os, struct, subprocess, sys
 import numpy as np
 from PIL import Image
 HERE = os.path.dirname(os.path.abspath(__file__)); REPO = os.path.dirname(HERE)
@@ -22,7 +22,7 @@ def main():
     name = sys.argv[1]; K = kits.KITS.get(name) or kits.OTHER[name]; file = K.get("of", name); G = f"{REPO}/out/glb/kit_{file}.glb"; tmp = f"{REPO}/out/share_{name}.npy"
     src = f"{HOST}:.cache/votann/out/" if HOST else os.path.expanduser("~/.cache/votann/out/")
     subprocess.run(["rsync", "-a", f"{src}{file}.glb", G], check=True); subprocess.run(["rsync", "-a", f"{src}{file}.share.npy", tmp], check=True)
-    F, clips = base(G); mp = f"{REPO}/pack/mapping.json"; M = json.load(open(mp)); e = M["models"][name]; e["source"] = "kit_" + file; e.pop("_standin", None)
+    F, clips = base(G); mp = f"{REPO}/pack/mapping.json"; M = json.load(open(mp)); e = M["models"].setdefault(name, {}); e["source"] = "kit_" + file; e.pop("_standin", None)
     e.update(K.get("map", {})); e.update(kits.MOVE.get(name, {})); e.update({k: json.loads(v) for k, v in (a.split("=", 1) for a in sys.argv[2:])})
     e = {k: v for k, v in e.items() if v is not None}; M["models"][name] = e
     miss = [c for k in ("idle", "move", "melee", "fire", "die") for c in e.get(k, []) if c not in clips]
@@ -41,4 +41,5 @@ def main():
     Image.fromarray((np.concatenate([i[::4, ::4] for i in ims], 1) * 255).astype(np.uint8)).save(f"{REPO}/out/check/paint_{name}.png"); os.remove(tmp)
     print(name, "installed;", len(clips), "clips; share means", S.reshape(-1, 3).mean(0).round(2).tolist())
 
-if __name__ == "__main__": main()
+if __name__ == "__main__":
+    lock = open(f"{REPO}/out/.install.lock", "w"); fcntl.flock(lock, fcntl.LOCK_EX); main()      # several people install at once: one after the other

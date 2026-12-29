@@ -60,20 +60,30 @@ HKJ.update(pelvis=(0, .8, 13.2), spine=(0, .7, 15.5), spine1=(0, .6, 18), chest=
            uarmL=(7.7, 1.4, 21.9), farmL=(7.5, -.4, 17.7), handL=(5.7, -5.6, 17.3), tipL=(4.4, -8.6, 17.1), uarmR=(-8.3, 1.4, 21.9), farmR=(-10.3, .8, 17.8), handR=(-7.7, -4.6, 18.2), tipR=(-5.6, -7.4, 18.5))
 
 
+def rest_of_gun(p):
+    """what the first cut leaves on the hands: underside of the handguard in the left fist, a slice of the stock over the right one"""
+    x, y, z = p.T
+    return (x > .5) & (y < -6.7) & ((z > 17.9) | (x < 1.9) | ((x > 7) & (y < -8.3))) | (x > -9.2) & (x < -4) & (y < -2.7) & (z > 20.2)
+
+
 def rifle(p):
     """the bolter across the chest: everything in front of the wrists but the left fist (what the right fist holds goes with it anyway)"""
     x, y, z = p.T
     return (y < -4.6) & ((z > 19.4) | ((x > -4) & (x < 1.7)) | ((x >= 1.7) & (z > 17.9) & (y < -6.6 - .4 * x)))
 
 
-def two_arms(J, gun):
+def split_arms(part, gun, J, k=1.3):
+    """a pair of arms fused with its weapon -> arms alone (each on its own bones) and the weapon alone (rigid in the right hand)"""
+    cut = gun; gun = lambda p: cut(p) | rest_of_gun(p); base = {a: b for a, b in part.items() if a not in ("weights", "tris")}
+    return dict(arms=dict(base, cut=lambda p, r: ~gun(p), biggest=2, weights=two_arms(J)), gun=dict(base, role="handR", cut=lambda p, r: gun(p), biggest=1, hard=True, nocut=True, tris=k))
+
+
+def two_arms(J):
     def f(W, p, r, I, side, put):
         W[:] = 0; left = p[:, 0] > 0
         for s, q in (("L", left), ("R", ~left)):
             w = chain(p[q], [J["uarm" + s], J["farm" + s], J["hand" + s]], 1.1); rows = np.nonzero(q)[0]
             for k, c in zip(("uarm", "farm", "hand"), w.T): W[rows, I(side(k + s))] = c
-        # the left fist sits under the barrel, so left of the middle only what hangs on the left forearm is hers
-        put(gun(p), side("handR"))
     return f
 
 
@@ -93,9 +103,12 @@ def hk_helmet(n, p, r, W, I):
 
 
 def hk_arms(n, p, r, W, I):
-    x, y, z = p.T; h = np.maximum(W[:, I("handL")], W[:, I("handR")]) > .5; g = rifle(p)
-    q = Zo(p, "suit").on((z > 20.6) & (y > -2.2) & ~g, "plate").on((near(p, (8.4, -1.6, 17.4)) < 1.75) | (near(p, (-11.0, .2, 17.7)) < 1.75), "plate").on(h & ~g, "leather").on(h & (x < -3.8) & (z < 16.3) & (y < -4.6), "black")
-    return q.on(g, "black").on(g & (z > 20.4) & (z < 22.6) & (y < -8.6 + .28 * -x) & (x > -.6) & (x < 5.8), "bone").on(g & (x > 6.4), "steel").on(g & (z < 19.6), "plate").out()
+    x, y, z = p.T; h = np.maximum(W[:, I("handL")], W[:, I("handR")]) > .5
+    return Zo(p, "suit").on((z > 20.6) & (y > -2.2), "plate").on((near(p, (8.4, -1.6, 17.4)) < 1.75) | (near(p, (-11.0, .2, 17.7)) < 1.75), "plate").on(h, "leather").out()
+
+
+def hk_gun(n, p, r, W, I):
+    x, y, z = p.T; return Zo(p, "black").on((z > 20.4) & (z < 22.6) & (y < -8.6 + .28 * -x) & (x > -.6) & (x < 5.8), "bone").on(x > 6.4, "steel").on(z < 19.6, "plate").out()
 
 
 def hk_pack(n, p, r, W, I):
@@ -161,17 +174,23 @@ HEARTHKYN = {
     "body": dict(file=HK + "Legs_-_Pose_1.stl", role="body", off=(0, 7, 9.4)),
     "torso": dict(file=HK + "Upper_Body.stl", role="chest", off=(0, 5.7, 22.9), weights=lambda W, p, r, I, side, put: (W.__setitem__(slice(None), 0), W.__setitem__((slice(None), I("chest")), ss(p[:, 2], 16.4, 19.6)), W.__setitem__((slice(None), I("pelvis")), 1 - ss(p[:, 2], 16.4, 19.6)))),
     "head": dict(file=HK + "Head_6_-_Helmeted.stl", role="head", off=(-14, 15.35, -2.65), tris=1.7),
-    "arms": dict(file=HK + "Both_Arms_-_Bolter.stl", role="chest", off=(4, 4.7, 19.6), tris=1.3, weights=two_arms(HKJ, rifle)),
+    **split_arms(dict(file=HK + "Both_Arms_-_Bolter.stl", role="chest", off=(4, 4.7, 19.6)), rifle, HKJ),
     "pack": dict(file=HK + "Backpack.stl", role="chest", off=(-22.95, 16, -3), fix=close_plate, tris=.8),
 }
-ZONES = {"body": hk_body, "torso": hk_torso, "head": hk_helmet, "arms": hk_arms, "pack": hk_pack}
+ZONES = {"body": hk_body, "torso": hk_torso, "head": hk_helmet, "arms": hk_arms, "gun": hk_gun, "pack": hk_pack}
 ST_CLIPS = ["idle_1", "idle_2", "idle_3", "run_2", "run_3", "melee_1", "melee_2", "melee_3", "idle_fire_hellgun", "die_1", "die_2", "die_3"]
 KITS = {
     "hearthkyn": dict(rig="storm_trooper", sc=.084, hipx=.10, budget=19000, size=.86, parts=HEARTHKYN, J=HKJ,
         hold={"R": dict(tip=(.96, -.28, 0), edge=(0, 0, 1), rtip=(-.32, -.719, -.617), redge=(-.045, -.639, .768), line=((0, 0, 0), (0, 0, 1)), grip=(0, 0, 0), keep=lambda p: p[:, 0] > 999)},
         waist=(40, 41), legr=(4.0, 3.5, 3.4), footr=4.4, hipb=2.2, kneeb=2.2, swing=.3, tear=.05, small=.6,
-        zones=lambda n, p, r, W, I: ZONES[n](n, p, r, W, I), clips=ST_CLIPS, clipmake=lambda c: (left_hand(c), on_floor(c)), map={"height": None}),
+        zones=lambda n, p, r, W, I: ZONES[n](n, p, r, W, I), clips=ST_CLIPS, clipmake=lambda c: (left_hand(c), on_floor(c)), map={"height": None, "die": ["die_1", "die_3"]}),
 }
 # ground speed of the move clips, measured by footspeed.py (feet do not slide at it)
 MOVE = {"hearthkyn": {"moveSpeed": 5.05}}
 OTHER = {}
+
+# every other group of models has its own table file kits_<group>.py (dicts KITS, MOVE, OTHER; it may use the names above with "from kits import ...")
+import glob, importlib, os, sys  # noqa: E402
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); sys.modules.setdefault("kits", sys.modules[__name__])
+for _f in sorted(glob.glob(os.path.join(os.path.dirname(os.path.abspath(__file__)), "kits_*.py"))):
+    _m = importlib.import_module(os.path.basename(_f)[:-3]); KITS.update(getattr(_m, "KITS", {})); MOVE.update(getattr(_m, "MOVE", {})); OTHER.update(getattr(_m, "OTHER", {}))

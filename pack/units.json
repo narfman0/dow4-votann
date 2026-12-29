@@ -26,31 +26,31 @@
    "hp": 1.15,
    "damage": 1.1,
    "speed": 0.88,
-   "cost": 1.15
+   "cost": 1.12
   },
   "unit_spm_infernus": {
    "hp": 1.15,
    "damage": 1.1,
    "speed": 0.88,
-   "cost": 1.15
+   "cost": 1.12
   },
   "unit_spm_infiltrat": {
    "hp": 1.15,
    "damage": 1.1,
    "speed": 0.88,
-   "cost": 1.15
+   "cost": 1.12
   },
   "unit_spm_eliminator": {
    "hp": 1.15,
    "damage": 1.1,
    "speed": 0.88,
-   "cost": 1.15
+   "cost": 1.12
   },
   "unit_spm_asintjumppack": {
    "hp": 1.1,
    "damage": 1.1,
    "speed": 0.95,
-   "cost": 1.12
+   "cost": 1.1
   },
   "unit_spm_asintercessor": {
    "hp": 1.1,
@@ -66,18 +66,19 @@
    "hp": 1.2,
    "damage": 1.1,
    "speed": 0.85,
-   "cost": 1.2
+   "cost": 1.15
   },
   "unit_spm_terminator": {
    "hp": 1.2,
    "damage": 1.1,
    "speed": 0.85,
-   "cost": 1.2
+   "cost": 1.15
   },
   "unit_spm_outrider": {
    "hp": 0.9,
    "damage": 1.05,
-   "speed": 1.15
+   "speed": 1.15,
+   "cost": 0.97
   },
   "unit_spm_dreadnoughtrdm": {
    "hp": 1.05,
@@ -92,18 +93,20 @@
   "unit_spm_gladiator_reaper": {
    "hp": 0.9,
    "damage": 1.05,
-   "speed": 1.15
+   "speed": 1.15,
+   "cost": 0.97
   },
   "unit_spm_gladiator_valiant": {
    "hp": 0.9,
    "damage": 1.05,
-   "speed": 1.15
+   "speed": 1.15,
+   "cost": 0.97
   },
   "unit_spm_repulsorexec": {
    "hp": 1.25,
    "damage": 1.1,
    "speed": 0.9,
-   "cost": 1.25
+   "cost": 1.17
   }
  }
 }
