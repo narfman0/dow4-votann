@@ -196,7 +196,8 @@
     "die_2"
    ],
    "moveSpeed": 4.0,
-   "height": 2.55
+   "height": 2.55,
+   "_cardYaw": -45
   },
   "hearthguard": {
    "source": "kit_hearthguard",
