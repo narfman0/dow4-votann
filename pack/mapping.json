@@ -272,7 +272,12 @@
    "run": [
     "walk_2"
    ],
-   "runSpeed": 3.0
+   "runSpeed": 3.0,
+   "aim": [
+    {
+     "yaw": "dn_chest"
+    }
+   ]
   },
   "steeljack_gauntlet": {
    "source": "kit_steeljack_gauntlet",
@@ -302,7 +307,12 @@
    "run": [
     "walk_2"
    ],
-   "runSpeed": 3.0
+   "runSpeed": 3.0,
+   "aim": [
+    {
+     "yaw": "dn_chest"
+    }
+   ]
   },
   "sagitaur": {
    "source": "kit_sagitaur",

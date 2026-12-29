@@ -293,6 +293,6 @@ KITS["thunderkyn"] = dict(rig="purgation", sc=.054, hipx=.13, joints=tk_knees, b
 MOVE["thunderkyn"] = {"moveSpeed": 4.}
 
 # ---------- the walkers of walkers/ (own skeleton and clips); both are one body with other arms
-_walker = dict(idle=["idle_1", "idle_2", "idle_3"], move=["walk_1"], melee=["melee_1", "melee_2", "melee_3", "melee_4"], fire=["fire_1"], die=["die_1", "die_2"], aim=None, lift=None, _note=None)
+_walker = dict(idle=["idle_1", "idle_2", "idle_3"], move=["walk_1"], melee=["melee_1", "melee_2", "melee_3", "melee_4"], fire=["fire_1"], die=["die_1", "die_2"], aim=[{"yaw": "dn_chest"}], lift=None, _note=None)       # the game turns only the hull to a target; the legs stay
 OTHER = {"steeljack": dict(size=1, map=_walker), "steeljack_gauntlet": dict(size=1, map=_walker)}
 for _k in OTHER: MOVE[_k] = {"move": ["walk_1"], "moveSpeed": 1.6, "run": ["walk_2"], "runSpeed": 3.}
