@@ -121,7 +121,8 @@ is by KING Art Games.
 - **Models:** 36, all photographed in the game. Every unit and commander was filmed walking and fighting; falling and lying dead was filmed for
   Hearthkyn, Theyn, axe Beserks and the High Kâhl, the others were checked outside the game.
 - **Skirmish AI:** two check matches **won** in 3 and 4 minutes (this faction on VeryHard with two stock allies against three VeryEasy opponents, one
-  map). An even match, all six armies on VeryHard, was still undecided after 25 minutes. The Space Marine AI this one is built on trains few squads
+  map). An even match, all six armies on VeryHard, ended after 15 minutes when the game
+  crashed without a message; the cause is being looked for. The Space Marine AI this one is built on trains few squads
   (12 in that match, the others 31 to 134): do not expect a hard opponent.
 - **Numbers:** slower, tougher and dearer than the Space Marines. In 192 squad fights in the game against the four stock factions, at equal
   money, 1 % stronger early and 5 % stronger late (± 5).
