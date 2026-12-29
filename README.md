@@ -3,8 +3,11 @@
 A faction pack for [DoW4 Factions](https://github.com/narfman0/dow4-factions): **Leagues of Votann** as its own entry in the
 skirmish lobby, playing on the Space Marines rules. Single-player skirmish only.
 
-**Status: in the making, nothing to download yet.** All units, commanders, buildings and voices are made; they are now being tested in
-the game.
+**Status:** experimental. Its AI won its check matches; nobody has played it by hand yet.
+
+<!-- base -->
+![Leagues of Votann: units and buildings in the game](docs/base.jpg)
+<!-- /base -->
 
 ## Commanders
 
@@ -54,6 +57,22 @@ the game.
 
 **Resource: Yield.** A Kindred fights for what the ground holds: points taken and posts kept fill the ledger, kills hardly do.
 
+## Squad leaders
+
+| Leader or weapon | Where |
+|---|---|
+| Theyn | leads Hearthkyn Warriors and Salvagers |
+| Hesyr | leads Einhyr Hearthguard, crest on the back |
+| Hearthguard with heavy weapon | upgrade weapon of the Hearthguard |
+
+## Install
+
+1. Install the **DoW4 BepInEx Pack** from Nexus Mods and start the game once.
+2. Download `DoW4Votann-<version>.zip` from this repository's Releases page (when there is one) and unpack it into the game folder, next to
+   `DawnOfWar4.exe`. It holds the shared plugin and this pack (`BepInEx/plugins/DoW4Factions/packs/vot/`). The zips of
+   several factions go over each other; unpack the one with the highest version last, because each brings its own plugin.
+3. Pick **Leagues of Votann** in the skirmish lobby's faction list.
+
 ## Where the art comes from
 
 The units are fan sculpts made for 3D printing, thinned, coloured, rigged and animated by this project; the Steeljacks and all buildings are its
@@ -67,3 +86,50 @@ in the release zips only and are not under that licence. The original print file
 
 Unofficial fan project. Warhammer 40,000 and Dawn of War are trademarks of Games Workshop; Dawn of War IV
 is by KING Art Games.
+
+## Screenshots
+
+<!-- shots -->
+![Leagues of Votann fighting Orks in a test run](docs/match.jpg)
+
+*All pictures are from test runs that place the faction's units and buildings on the map at once; in the one above Orks were put next to them.*
+
+### Unit pictures
+
+| | | |
+|---|---|---|
+| ![High Kâhl](docs/units/high_kahl.jpg)<br>High Kâhl | ![Einhyr Champion](docs/units/einhyr_champion.jpg)<br>Einhyr Champion | ![Grimnyr](docs/units/grimnyr.jpg)<br>Grimnyr |
+| ![Brôkhyr Iron-master](docs/units/iron_master.jpg)<br>Brôkhyr Iron-master | ![Hernkyn Trailmaster](docs/units/trailmaster.jpg)<br>Hernkyn Trailmaster | ![Hearthkyn Warriors](docs/units/hearthkyn.jpg)<br>Hearthkyn Warriors |
+| ![Theyn](docs/units/theyn.jpg)<br>Theyn | ![Hearthkyn Warriors (Blasters)](docs/units/hearthkyn_blaster.jpg)<br>Hearthkyn Warriors (Blasters) | ![Hearthkyn Salvagers](docs/units/salvager.jpg)<br>Hearthkyn Salvagers |
+| ![Hearthkyn Rail Rifles](docs/units/hearthkyn_rail.jpg)<br>Hearthkyn Rail Rifles | ![Hearthkyn Salvagers (Jump Packs)](docs/units/salvager_jump.jpg)<br>Hearthkyn Salvagers (Jump Packs) | ![Cthonian Beserks (Axes)](docs/units/beserk.jpg)<br>Cthonian Beserks (Axes) |
+| ![Cthonian Beserks (Gauntlets)](docs/units/beserk_gauntlet.jpg)<br>Cthonian Beserks (Gauntlets) | ![Brôkhyr Thunderkyn](docs/units/thunderkyn.jpg)<br>Brôkhyr Thunderkyn | ![Einhyr Hearthguard](docs/units/hearthguard.jpg)<br>Einhyr Hearthguard |
+| ![Hernkyn Pioneers](docs/units/pioneer.jpg)<br>Hernkyn Pioneers | ![Ironkin Steeljack (Guns)](docs/units/steeljack.jpg)<br>Ironkin Steeljack (Guns) | ![Ironkin Steeljack (Gauntlets)](docs/units/steeljack_gauntlet.jpg)<br>Ironkin Steeljack (Gauntlets) |
+| ![Sagitaur (Autocannon)](docs/units/sagitaur.jpg)<br>Sagitaur (Autocannon) | ![Sagitaur (Beamer)](docs/units/sagitaur_beamer.jpg)<br>Sagitaur (Beamer) | ![Hekaton Land Fortress](docs/units/hekaton.jpg)<br>Hekaton Land Fortress |
+
+### Building pictures
+
+| | | |
+|---|---|---|
+| ![Hearthhold](docs/buildings/bld_hq.jpg)<br>Hearthhold | ![Hearthkyn Muster Hall](docs/buildings/bld_barracks.jpg)<br>Hearthkyn Muster Hall | ![Brôkhyr Forge](docs/buildings/bld_machine_shrine.jpg)<br>Brôkhyr Forge |
+| ![Einhyr Armoury](docs/buildings/bld_hall.jpg)<br>Einhyr Armoury | ![Fane of the Ancestors](docs/buildings/bld_librarium.jpg)<br>Fane of the Ancestors | ![Teleport Crest Array](docs/buildings/bld_teleporter.jpg)<br>Teleport Crest Array |
+| ![Prospect Marker](docs/buildings/bld_listening_post.jpg)<br>Prospect Marker | ![Core Generator](docs/buildings/bld_generator.jpg)<br>Core Generator | ![Seam Tap](docs/buildings/bld_powernode.jpg)<br>Seam Tap |
+| ![Sentry Gun](docs/buildings/bld_turret.jpg)<br>Sentry Gun | ![Bulwark Emplacement](docs/buildings/bld_bunker.jpg)<br>Bulwark Emplacement |  |
+<!-- /shots -->
+
+## State on 2026-12-29
+
+- **Models:** 36, all photographed in the game. Every unit and commander was filmed walking and fighting; falling and lying dead was filmed for
+  Hearthkyn, Theyn, axe Beserks and the High Kâhl, the others were checked outside the game.
+- **Skirmish AI:** two check matches **won** in 3 and 4 minutes (this faction on VeryHard with two stock allies against three VeryEasy opponents, one
+  map). An even match, all six armies on VeryHard, was still undecided after 25 minutes. The Space Marine AI this one is built on trains few squads
+  (12 in that match, the others 31 to 134): do not expect a hard opponent.
+- **Numbers:** slower, tougher and dearer than the Space Marines. In 192 squad fights in the game against the four stock factions, at equal
+  money, 1 % stronger early and 5 % stronger late (± 5).
+- **Resource:** **Yield**, mostly from taking and holding points.
+- **Voices:** 572 generated lines in 15 sets; the log of a test match shows them playing, no person has judged them yet.
+- **Colours:** eight schemes; the game's Army Painter lists the faction, recolours it and saves an own scheme.
+- **Interface:** copper, seen on a stock map with the pack picked in the lobby.
+- **Known:** muzzle flashes sit where the Space Marine unit's gun would be, so on the Steeljacks they appear about a metre beside the barrel. Some
+  weapons dip into the ground in a swing. There is no advisor voice.
+
+Not tested: playing it by hand, voices by ear, stratagem and ability names on screen, saving and loading.

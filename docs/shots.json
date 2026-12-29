@@ -1,0 +1,170 @@
+{
+ "pack": "vot",
+ "run": "votu-1",
+ "base": {
+  "run": "bs4-vot",
+  "shot": "base_14",
+  "crop": [
+   330,
+   60,
+   1365,
+   780
+  ]
+ },
+ "match": {
+  "run": "votf-c",
+  "shot": "film_brawl",
+  "staged": true
+ },
+ "units": [
+  [
+   "high_kahl",
+   "High Kâhl",
+   "votu-2"
+  ],
+  [
+   "einhyr_champion",
+   "Einhyr Champion",
+   "votu-2"
+  ],
+  [
+   "grimnyr",
+   "Grimnyr",
+   "votu-2"
+  ],
+  [
+   "iron_master",
+   "Brôkhyr Iron-master",
+   "votu-2"
+  ],
+  [
+   "trailmaster",
+   "Hernkyn Trailmaster",
+   "votu-3"
+  ],
+  [
+   "hearthkyn",
+   "Hearthkyn Warriors"
+  ],
+  [
+   "theyn",
+   "Theyn"
+  ],
+  [
+   "hearthkyn_blaster",
+   "Hearthkyn Warriors (Blasters)"
+  ],
+  [
+   "salvager",
+   "Hearthkyn Salvagers"
+  ],
+  [
+   "hearthkyn_rail",
+   "Hearthkyn Rail Rifles"
+  ],
+  [
+   "salvager_jump",
+   "Hearthkyn Salvagers (Jump Packs)"
+  ],
+  [
+   "beserk",
+   "Cthonian Beserks (Axes)"
+  ],
+  [
+   "beserk_gauntlet",
+   "Cthonian Beserks (Gauntlets)"
+  ],
+  [
+   "thunderkyn",
+   "Brôkhyr Thunderkyn",
+   "votu-3"
+  ],
+  [
+   "hearthguard",
+   "Einhyr Hearthguard"
+  ],
+  [
+   "pioneer",
+   "Hernkyn Pioneers",
+   "votu-3"
+  ],
+  [
+   "steeljack",
+   "Ironkin Steeljack (Guns)"
+  ],
+  [
+   "steeljack_gauntlet",
+   "Ironkin Steeljack (Gauntlets)"
+  ],
+  [
+   "sagitaur",
+   "Sagitaur (Autocannon)"
+  ],
+  [
+   "sagitaur_beamer",
+   "Sagitaur (Beamer)"
+  ],
+  [
+   "hekaton",
+   "Hekaton Land Fortress"
+  ]
+ ],
+ "buildings": [
+  [
+   "bld_hq",
+   "Hearthhold",
+   "votb-1"
+  ],
+  [
+   "bld_barracks",
+   "Hearthkyn Muster Hall",
+   "votb-1"
+  ],
+  [
+   "bld_machine_shrine",
+   "Brôkhyr Forge",
+   "votb-1"
+  ],
+  [
+   "bld_hall",
+   "Einhyr Armoury",
+   "votb-1"
+  ],
+  [
+   "bld_librarium",
+   "Fane of the Ancestors",
+   "votb-1"
+  ],
+  [
+   "bld_teleporter",
+   "Teleport Crest Array",
+   "votb-1"
+  ],
+  [
+   "bld_listening_post",
+   "Prospect Marker",
+   "votb-1"
+  ],
+  [
+   "bld_generator",
+   "Core Generator",
+   "votb-1"
+  ],
+  [
+   "bld_powernode",
+   "Seam Tap",
+   "votb-1"
+  ],
+  [
+   "bld_turret",
+   "Sentry Gun",
+   "votb-1"
+  ],
+  [
+   "bld_bunker",
+   "Bulwark Emplacement",
+   "votb-2"
+  ]
+ ],
+ "missing": []
+}
