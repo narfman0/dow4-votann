@@ -1,0 +1,9 @@
+"""shape_look.py -- <out.png> <pixels> <file.blend> <views F,R,B,L,Q,P,T>: the pieces as built (build.py --shape), before anything is baked"""
+import bpy, sys, os, json, subprocess
+from mathutils import Vector
+a = sys.argv[sys.argv.index("--") + 1:]; out, sz, f, vw = a[0], int(a[1]), a[2], a[3].split(","); bpy.ops.wm.open_mainfile(filepath=f); sc = bpy.context.scene
+sc.render.engine = "BLENDER_EEVEE"; sc.eevee.taa_render_samples = 16; sc.view_settings.view_transform = "Standard"; sc.render.resolution_x = sc.render.resolution_y = sz; w = bpy.data.worlds.new("w"); sc.world = w; w.use_nodes = True; w.node_tree.nodes["Background"].inputs[0].default_value = (.36, .38, .42, 1); w.node_tree.nodes["Background"].inputs[1].default_value = 1
+for d, e in (((-3, -5, 6), 4.), ((5, -2, 3), 1.6), ((0, 6, 4), 2.)): l = bpy.data.objects.new("l", bpy.data.lights.new("l", "SUN")); l.data.energy = e; l.rotation_euler = (-Vector(d)).to_track_quat("-Z", "Y").to_euler(); sc.collection.objects.link(l)
+c = bpy.data.objects.new("c", bpy.data.cameras.new("c")); sc.collection.objects.link(c); sc.camera = c; c.data.type = "ORTHO"; c.data.ortho_scale = float(os.environ.get("SPAN", "5")); V = dict(F=(0, -1, .08), R=(1, 0, .08), L=(-1, 0, .08), B=(0, 1, .08), Q=(-.6, -1, .4), P=(.6, -1, .4), T=(0, -.01, 1)); ps = []
+for v in vw: d = Vector(V[v]).normalized(); c.location = Vector((0, 0, float(os.environ.get("CZ", "2.1")))) + d * 20; c.rotation_euler = (-d).to_track_quat("-Z", "Y").to_euler(); p = f"{out}_{v}.png"; sc.render.filepath = p; bpy.ops.render.render(write_still=True); ps.append(p)
+subprocess.run(["/usr/bin/python3", "-c", "import json,sys,os\nfrom PIL import Image\nP=json.loads(sys.argv[1]); I=[Image.open(p).convert('RGB') for p in P]; o=Image.new('RGB',(sum(i.width for i in I),I[0].height)); x=0\nfor i,p in zip(I,P): o.paste(i,(x,0)); x+=i.width; os.remove(p)\no.save(sys.argv[2])", json.dumps(ps), out], env={"PATH": "/usr/bin"})

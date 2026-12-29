@@ -1,6 +1,91 @@
 {
- "ids": {},
- "default": [],
+ "ids": {
+  "_intercessor": [
+   "hearthkyn"
+  ],
+  "_infernus": [
+   "hearthkyn"
+  ],
+  "_infiltrat": [
+   "salvager"
+  ],
+  "_asintjumppack": [
+   "salvager"
+  ],
+  "_asint_jumppack": [
+   "salvager"
+  ],
+  "_eliminator": [
+   "rail"
+  ],
+  "_asintercessor": [
+   "beserk"
+  ],
+  "_asint_": [
+   "beserk"
+  ],
+  "_bladeguard": [
+   "beserk"
+  ],
+  "_eradic": [
+   "thunderkyn"
+  ],
+  "_terminator": [
+   "hearthguard"
+  ],
+  "_outrider": [
+   "pioneer"
+  ],
+  "_dreadnoughtrdm": [
+   "ironkin"
+  ],
+  "_invictor": [
+   "ironkin"
+  ],
+  "_gladiator": [
+   "vehicle"
+  ],
+  "_repulsorexec": [
+   "vehicle"
+  ],
+  "_primarch": [
+   "high_kahl"
+  ],
+  "_termcptuniq": [
+   "einhyr_champion",
+   "hearthguard"
+  ],
+  "_chflibruniq": [
+   "grimnyr"
+  ],
+  "_phoboscptuniq": [
+   "iron_master"
+  ],
+  "_chaplainuniq": [
+   "trailmaster",
+   "pioneer"
+  ],
+  "unit_vot_high_kahl": [
+   "high_kahl"
+  ],
+  "unit_vot_einhyr_champion": [
+   "einhyr_champion",
+   "hearthguard"
+  ],
+  "unit_vot_grimnyr": [
+   "grimnyr"
+  ],
+  "unit_vot_iron_master": [
+   "iron_master"
+  ],
+  "unit_vot_trailmaster": [
+   "trailmaster",
+   "pioneer"
+  ]
+ },
+ "default": [
+  "hearthkyn"
+ ],
  "buildings": {
   "voice": "buildings",
   "events": []
