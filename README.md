@@ -68,7 +68,7 @@ skirmish lobby, playing on the Space Marines rules. Single-player skirmish only.
 ## Install
 
 1. Install the **DoW4 BepInEx Pack** from Nexus Mods and start the game once.
-2. Download `DoW4Votann-<version>.zip` from this repository's Releases page (when there is one) and unpack it into the game folder, next to
+2. Download `DoW4Votann-<version>.zip` from this repository's Releases page and unpack it into the game folder, next to
    `DawnOfWar4.exe`. It holds the shared plugin and this pack (`BepInEx/plugins/DoW4Factions/packs/vot/`). The zips of
    several factions go over each other; unpack the one with the highest version last, because each brings its own plugin.
 3. Pick **Leagues of Votann** in the skirmish lobby's faction list.
