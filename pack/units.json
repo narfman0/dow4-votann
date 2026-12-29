@@ -55,12 +55,12 @@
   "unit_spm_asintercessor": {
    "hp": 1.1,
    "damage": 1.2,
-   "cost": 1.2
+   "cost": 1.25
   },
   "unit_spm_bladeguard": {
    "hp": 1.1,
    "damage": 1.2,
-   "cost": 1.26
+   "cost": 1.38
   },
   "unit_spm_eradic": {
    "hp": 1.2,
@@ -106,7 +106,7 @@
    "hp": 1.25,
    "damage": 1.1,
    "speed": 0.9,
-   "cost": 1.17
+   "cost": 1.25
   }
  }
 }
