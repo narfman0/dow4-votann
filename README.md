@@ -56,12 +56,14 @@ the game.
 
 ## Where the art comes from
 
-The units are being made from fan sculpts for 3D printing, thinned, coloured, rigged and animated by this project; see
-[CREDITS.md](CREDITS.md). No print file, model, picture or sound of anybody else is in this repository.
+The units are fan sculpts made for 3D printing, thinned, coloured, rigged and animated by this project; the Steeljacks and all buildings are its
+own designs. Skeletons and most infantry animations are converted from Ultimate Apocalypse. The voices are generated. Makers and pages are in
+[CREDITS.md](CREDITS.md). The converted sculpts are for non-commercial use only.
 
 ## What is in this repository
 
-Data tables (`pack/*.json`) and scripts (`art/`), MIT licence.
+Data tables (`pack/*.json`), the voice lines (`voices/`) and the scripts that build the art (`art/`), MIT licence. Models, pictures and audio will be
+in the release zips only and are not under that licence. The original print files are in neither.
 
 Unofficial fan project. Warhammer 40,000 and Dawn of War are trademarks of Games Workshop; Dawn of War IV
 is by KING Art Games.
