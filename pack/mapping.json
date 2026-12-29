@@ -151,32 +151,29 @@
    "fire": [
     "idle_firing_sword"
    ],
+   "moveSpeed": 5.5,
    "height": 2.53
   },
   "beserk_gauntlet": {
-   "source": "standin_purifier",
-   "_standin": "purifier",
+   "source": "kit_beserk_gauntlet",
    "idle": [
-    "idle_1",
-    "idle_2",
-    "idle_3"
+    "idle_1"
    ],
    "move": [
-    "move_run_1"
+    "run_1"
    ],
    "melee": [
-    "melee_attack_1",
-    "melee_attack_2",
-    "melee_attack_3"
+    "melee_1",
+    "melee_2"
    ],
    "fire": [
-    "idle_firing"
+    "idle_1"
    ],
    "die": [
-    "die_1",
-    "die_2"
+    "die_side"
    ],
-   "height": 3.15
+   "moveSpeed": 6.1,
+   "height": 2.14
   },
   "thunderkyn": {
    "source": "kit_thunderkyn",
@@ -406,6 +403,7 @@
    "die": [
     "die_kneel"
    ],
+   "moveSpeed": 6.5,
    "height": 3.08
   },
   "einhyr_champion": {
@@ -453,11 +451,11 @@
    "die": [
     "die_kneel"
    ],
+   "moveSpeed": 2.7,
    "height": 3.04
   },
   "iron_master": {
-   "source": "standin_inquisitor",
-   "_standin": "inquisitor",
+   "source": "kit_iron_master",
    "idle": [
     "idle_1",
     "idle_2",
@@ -475,9 +473,10 @@
     "idle_fire"
    ],
    "die": [
-    "die_1"
+    "die_kneel"
    ],
-   "height": 2.8
+   "moveSpeed": 7.1,
+   "height": 2.49
   },
   "trailmaster": {
    "source": "kit_trailmaster",
