@@ -626,8 +626,6 @@
   "spm_intercessorsgt*": "hearthkyn",
   "mod_spm_intercessorsgt*": "hearthkyn",
   "vot_intercessorsgt*": "hearthkyn",
-  "spm_infernus*": "hearthkyn_blaster",
-  "mod_spm_infernus*": "hearthkyn_blaster",
   "vot_infernus*": "hearthkyn_blaster",
   "spm_infiltrat*": "salvager",
   "mod_spm_infiltrat*": "salvager",
@@ -693,6 +691,7 @@
   "bdg_vot_powergenerator*": "bld_generator",
   "bdg_vot_powernode*": "bld_powernode",
   "bdg_vot_turretsmall*": "bld_turret",
-  "bdg_vot_turretlarge*": "bld_bunker"
+  "bdg_vot_turretlarge*": "bld_bunker",
+  "spm_intercessor_pyreblaster*": "hearthkyn_blaster"
  }
 }
