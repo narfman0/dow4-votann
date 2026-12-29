@@ -4,7 +4,7 @@ Seats are computed, not placed by eye: all arm parts end in the same flat should
 all bare heads in the same neck plug, all packs in the same mounting block.
 """
 import numpy as np
-from kits import HK, HKJ, HEARTHKYN, KITS as BASE, ZONES, Zo, on_floor, split_arms, near
+from kits import HK, HKJ, HEARTHKYN, KITS as BASE, ZONES, Zo, on_feet, split_arms, near
 HV = "hv/"
 OFF1 = np.array((-18.37, 15.3, -2.95))                  # the bare heads of the Hearthkyn set
 OFF2 = OFF1 + np.array((19.92, -17.37, 24.64))          # the Salvager set's heads: same plug, other place in the file
@@ -94,12 +94,13 @@ HOLD = {"L": dict(tip=(-.47, .015, .882), edge=(0, -1, .02), rtip=(-.071, -.009,
         "R": dict(tip=(.723, -.691, .011), edge=(0, 0, 1), rtip=(.273, -.962, .024), redge=(.184, .076, .98), line=((-6, -4.2, 21), (1.8, -13.2, 21.8)), grip=(-4.4, -7.3, 20.8), r=5, fist=-1, core=0, loose=1, keep=lambda p: (p[:, 2] > 20.4) & (p[:, 1] < -3.6))}
 WAR = dict(axe=dict(file=HV + "Left_Arm_-_Plasma_Axe.stl", role="armL", off=tuple(AXE), tris=1.4, weights=in_hand("L", AXE, lambda l: (l[:, 1] < -11.6) | (l[:, 2] > 9.2))), pistol=dict(file=HV + "Right_Arm_-_Gridur-Style_Handcannon.stl", role="armR", off=tuple(PIS), tris=1.2, weights=in_hand("R", PIS, lambda l: l[:, 1] < -7.9)))
 WZ = dict(axe=axe_arm, pistol=pistol_arm); BODY = {k: P[k] for k in ("body", "torso")}
-SGT = dict(rig="storm_sergeant", J=JW, hold=HOLD, padr=3.4, clips=["idle_1", "idle_2", "idle_5", "run_1", "run_2", "melee_1", "melee_2", "melee_3", "fire_1", "die_1", "die_2", "die_3"], clipmake=on_floor)
+SGT = dict(rig="storm_sergeant", J=JW, hold=HOLD, padr=3.4, clips=["idle_1", "idle_2", "idle_5", "run_1", "run_2", "melee_1", "melee_2", "melee_3", "fire_1", "die_1", "die_2", "die_3"], clipmake=on_feet)
 def m_(idle, move, fire): return dict(height=None, idle=idle, move=move, melee=["melee_1", "melee_2", "melee_3"], fire=[fire], die=["die_1", "die_3"])  # die_2 ends on the back: the thick pack holds him off the ground
 
 
 ST["map"] = m_(["idle_1", "idle_2", "idle_3"], ["run_2", "run_3"], "idle_fire_hellgun"); SGT["map"] = m_(["idle_1", "idle_2", "idle_5"], ["run_1", "run_2"], "fire_1")
 MOVE = dict({k: {"moveSpeed": 5.05} for k in ("hearthkyn_blaster", "hearthkyn_rail", "salvager")}, **{k: {"move": ["run_2"], "moveSpeed": 4.5} for k in ("salvager_jump", "theyn")})
+MOVE["hearthkyn_rail"]["melee"] = ["melee_2", "melee_3"]       # melee_1 swings the long barrel deep into the ground
 KITS = {
     "hearthkyn_blaster": make(dict(P, head=H("Head_3.stl", OFF1), **pair("Both_Arms_-_Nucleic_Blaster.stl", (-.36, 4.7, 18.81), G_BLA)), dict(head=head("bald"), gun=weapon(x_blaster)), J=J2),
     "hearthkyn_rail": make(dict(P, head=H("Head_-_Goggled.stl", OFF2), **pair("Both_Arms_-_Fusion_Rail_Rifle.stl", (-26.75, 4.7, -1.57), G_RAI)), dict(head=head("cap"), gun=weapon(x_rail)), J=J2),

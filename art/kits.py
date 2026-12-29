@@ -167,6 +167,20 @@ def on_floor(ctx, eps=.012):
     ctx["log"]("lifted onto the floor by up to", told)
 
 
+def on_feet(ctx):
+    """on_floor; while he stands only legs and trunk count: a long barrel that dips in a swing must not lift him off his feet"""
+    class NoArms:
+        def __init__(s, o):
+            g = {g.index: g.name for g in o.vertex_groups}; bones = ctx["arm"].data.bones; s.o = o
+            a = {b.name for k in ("uarmL", "uarmR") for b in [bones[ctx["B"][k]]] + list(bones[ctx["B"][k]].children_recursive)}; s.i = [v.index for v in o.data.vertices if sum(x.weight for x in v.groups if g[x.group] in a) < .02]
+        def evaluated_get(s, d): s.e = s.o.evaluated_get(d); s.matrix_world = s.e.matrix_world; return s
+        def to_mesh(s): s.m = s.e.to_mesh(); s.vertices = s; return s
+        def __len__(s): return len(s.i)
+        def foreach_get(s, k, q): a = np.empty(len(s.m.vertices) * 3, np.float32); s.m.vertices.foreach_get(k, a); q[:] = a.reshape(-1, 3)[s.i].ravel()
+        def to_mesh_clear(s): s.e.to_mesh_clear()
+    die = lambda n: n.startswith("die"); on_floor(dict(ctx, body=NoArms(ctx["body"]), want=[n for n in ctx["want"] if not die(n)])); on_floor(dict(ctx, want=[n for n in ctx["want"] if die(n)]))
+
+
 def close_plate(a, r): a = a.copy(); a[np.isin(r, (1, 3, 4, 5)), 1] -= .12; return a
 
 
@@ -183,7 +197,7 @@ KITS = {
     "hearthkyn": dict(rig="storm_trooper", sc=.084, hipx=.10, budget=19000, size=.86, parts=HEARTHKYN, J=HKJ,
         hold={"R": dict(tip=(.96, -.28, 0), edge=(0, 0, 1), rtip=(-.32, -.719, -.617), redge=(-.045, -.639, .768), line=((0, 0, 0), (0, 0, 1)), grip=(0, 0, 0), keep=lambda p: p[:, 0] > 999)},
         waist=(40, 41), legr=(4.0, 3.5, 3.4), footr=4.4, hipb=2.2, kneeb=2.2, swing=.3, tear=.05, small=.6,
-        zones=lambda n, p, r, W, I: ZONES[n](n, p, r, W, I), clips=ST_CLIPS, clipmake=lambda c: (left_hand(c), on_floor(c)), map={"height": None, "die": ["die_1", "die_3"]}),
+        zones=lambda n, p, r, W, I: ZONES[n](n, p, r, W, I), clips=ST_CLIPS, clipmake=lambda c: (left_hand(c), on_feet(c)), map={"height": None, "die": ["die_1", "die_3"]}),
 }
 # ground speed of the move clips, measured by footspeed.py (feet do not slide at it)
 MOVE = {"hearthkyn": {"moveSpeed": 5.05}}
