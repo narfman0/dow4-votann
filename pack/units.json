@@ -1,0 +1,109 @@
+{
+ "units": [
+  {
+   "id": "unit_vot_high_kahl",
+   "donor": "unit_spm_primarch_lion"
+  },
+  {
+   "id": "unit_vot_einhyr_champion",
+   "donor": "unit_spm_termcptuniq_default"
+  },
+  {
+   "id": "unit_vot_grimnyr",
+   "donor": "unit_spm_chflibruniq_default"
+  },
+  {
+   "id": "unit_vot_iron_master",
+   "donor": "unit_spm_phoboscptuniq_default"
+  },
+  {
+   "id": "unit_vot_trailmaster",
+   "donor": "unit_spm_chaplainuniq_default"
+  }
+ ],
+ "stats": {
+  "unit_spm_intercessor": {
+   "hp": 1.15,
+   "damage": 1.1,
+   "speed": 0.88,
+   "cost": 1.15
+  },
+  "unit_spm_infernus": {
+   "hp": 1.15,
+   "damage": 1.1,
+   "speed": 0.88,
+   "cost": 1.15
+  },
+  "unit_spm_infiltrat": {
+   "hp": 1.15,
+   "damage": 1.1,
+   "speed": 0.88,
+   "cost": 1.15
+  },
+  "unit_spm_eliminator": {
+   "hp": 1.15,
+   "damage": 1.1,
+   "speed": 0.88,
+   "cost": 1.15
+  },
+  "unit_spm_asintjumppack": {
+   "hp": 1.1,
+   "damage": 1.1,
+   "speed": 0.95,
+   "cost": 1.12
+  },
+  "unit_spm_asintercessor": {
+   "hp": 1.1,
+   "damage": 1.2,
+   "cost": 1.15
+  },
+  "unit_spm_bladeguard": {
+   "hp": 1.1,
+   "damage": 1.2,
+   "cost": 1.15
+  },
+  "unit_spm_eradic": {
+   "hp": 1.2,
+   "damage": 1.1,
+   "speed": 0.85,
+   "cost": 1.2
+  },
+  "unit_spm_terminator": {
+   "hp": 1.2,
+   "damage": 1.1,
+   "speed": 0.85,
+   "cost": 1.2
+  },
+  "unit_spm_outrider": {
+   "hp": 0.9,
+   "damage": 1.05,
+   "speed": 1.15
+  },
+  "unit_spm_dreadnoughtrdm": {
+   "hp": 1.05,
+   "damage": 1.05,
+   "cost": 1.05
+  },
+  "unit_spm_invictor": {
+   "hp": 1.05,
+   "damage": 1.05,
+   "cost": 1.05
+  },
+  "unit_spm_gladiator_reaper": {
+   "hp": 0.9,
+   "damage": 1.05,
+   "speed": 1.15
+  },
+  "unit_spm_gladiator_valiant": {
+   "hp": 0.9,
+   "damage": 1.05,
+   "speed": 1.15
+  },
+  "unit_spm_repulsorexec": {
+   "hp": 1.25,
+   "damage": 1.1,
+   "speed": 0.9,
+   "cost": 1.25
+  }
+ }
+}

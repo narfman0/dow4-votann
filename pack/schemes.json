@@ -1,0 +1,154 @@
+[
+ {
+  "id": "forgeember",
+  "name": "Forge Ember",
+  "primary": [
+   74,
+   80,
+   86
+  ],
+  "secondary": [
+   196,
+   96,
+   28
+  ],
+  "trim": [
+   206,
+   192,
+   164
+  ]
+ },
+ {
+  "id": "deepteal",
+  "name": "Deep Teal",
+  "primary": [
+   24,
+   84,
+   88
+  ],
+  "secondary": [
+   206,
+   192,
+   164
+  ],
+  "trim": [
+   186,
+   128,
+   60
+  ]
+ },
+ {
+  "id": "redseam",
+  "name": "Red Seam",
+  "primary": [
+   122,
+   26,
+   24
+  ],
+  "secondary": [
+   60,
+   62,
+   66
+  ],
+  "trim": [
+   206,
+   192,
+   164
+  ]
+ },
+ {
+  "id": "voidblack",
+  "name": "Void Black",
+  "primary": [
+   36,
+   36,
+   40
+  ],
+  "secondary": [
+   168,
+   40,
+   30
+  ],
+  "trim": [
+   170,
+   172,
+   176
+  ]
+ },
+ {
+  "id": "frostvein",
+  "name": "Frost Vein",
+  "primary": [
+   176,
+   190,
+   200
+  ],
+  "secondary": [
+   38,
+   78,
+   128
+  ],
+  "trim": [
+   84,
+   88,
+   94
+  ]
+ },
+ {
+  "id": "oldcopper",
+  "name": "Old Copper",
+  "primary": [
+   146,
+   86,
+   48
+  ],
+  "secondary": [
+   40,
+   92,
+   86
+  ],
+  "trim": [
+   206,
+   192,
+   164
+  ]
+ },
+ {
+  "id": "mossslate",
+  "name": "Moss Slate",
+  "primary": [
+   78,
+   92,
+   62
+  ],
+  "secondary": [
+   66,
+   68,
+   72
+  ],
+  "trim": [
+   196,
+   150,
+   62
+  ]
+ },
+ {
+  "id": "sulphur",
+  "name": "Sulphur",
+  "primary": [
+   198,
+   152,
+   38
+  ],
+  "secondary": [
+   44,
+   44,
+   48
+  ],
+  "trim": [
+   170,
+   172,
+   176
+  ]
+ }
+]

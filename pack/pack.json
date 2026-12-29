@@ -1,0 +1,85 @@
+{
+ "id": "vot",
+ "name": "Leagues of Votann",
+ "value": 20,
+ "donor": "SpaceMarine",
+ "hud": {
+  "sprites": [
+   "SM_HUD_",
+   "SPM_",
+   "SM_UnitBar",
+   "SPM_UnitBar"
+  ],
+  "from": [
+   25,
+   65
+  ],
+  "to": 24,
+  "sat": 1.7,
+  "val": 1.0,
+  "minSat": 0.12,
+  "wash": {
+   "to": 24,
+   "sat": 0.2,
+   "val": 0.8
+  }
+ },
+ "heroes": [
+  {
+   "id": "unit_vot_high_kahl",
+   "donor": "unit_spm_primarch_lion",
+   "name": "High Kâhl",
+   "card": "high_kahl",
+   "blurb": "Lord of a whole Kindred, axe in hand and shielded by the ancestors' craft (Primarch rules)."
+  },
+  {
+   "id": "unit_vot_einhyr_champion",
+   "donor": "unit_spm_termcptuniq_default",
+   "name": "Einhyr Champion",
+   "card": "einhyr_champion",
+   "blurb": "Hearthguard veteran in the heaviest exo-armour, first through the breach (Terminator Captain rules)."
+  },
+  {
+   "id": "unit_vot_grimnyr",
+   "donor": "unit_spm_chflibruniq_default",
+   "name": "Grimnyr",
+   "card": "grimnyr",
+   "blurb": "Living Ancestor who speaks with the Votann and bends the storm (Chief Librarian rules)."
+  },
+  {
+   "id": "unit_vot_iron_master",
+   "donor": "unit_spm_phoboscptuniq_default",
+   "name": "Brôkhyr Iron-master",
+   "card": "iron_master",
+   "blurb": "Guild smith who sees every weak point (Phobos Captain rules)."
+  },
+  {
+   "id": "unit_vot_trailmaster",
+   "donor": "unit_spm_chaplainuniq_default",
+   "name": "Hernkyn Trailmaster",
+   "card": "trailmaster",
+   "blurb": "Leads the Pioneers from the saddle of a magna-coil trike (Chaplain rules)."
+  }
+ ],
+ "resource": {
+  "name": "Yield",
+  "blurb": "A Kindred fights for what the ground holds. Every point taken and every post kept is entered in the ledger.",
+  "donorIncome": false,
+  "income": {
+   "kill": {
+    "model": 0.004,
+    "vehicle": 0.05,
+    "structure": 0.15,
+    "hero": 0.2
+   },
+   "time": {
+    "perMinute": 0.08,
+    "perStructure": {
+     "listeningpost": 0.065,
+     "hq": 0.05
+    }
+   },
+   "capture": 0.5
+  }
+ }
+}

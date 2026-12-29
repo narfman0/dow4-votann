@@ -1,0 +1,328 @@
+{
+ "names": {
+  "unit_vot_high_kahl_name": "High Kâhl",
+  "unit_vot_einhyr_champion_name": "Einhyr Champion",
+  "unit_vot_grimnyr_name": "Grimnyr",
+  "unit_vot_iron_master_name": "Brôkhyr Iron-master",
+  "unit_vot_trailmaster_name": "Hernkyn Trailmaster"
+ },
+ "prefixes": {
+  "unit_vot_infiltrat": "Hearthkyn Salvagers",
+  "unit_vot_intercessor": "Hearthkyn Warriors",
+  "unit_vot_infernus": "Hearthkyn Warriors (Blasters)",
+  "unit_vot_asintercessor": "Cthonian Beserks (Axes)",
+  "unit_vot_asintjumppack": "Hearthkyn Salvagers (Jump Packs)",
+  "unit_vot_bladeguard": "Cthonian Beserks (Gauntlets)",
+  "unit_vot_eliminator": "Hearthkyn Rail Rifles",
+  "unit_vot_eradic": "Brôkhyr Thunderkyn",
+  "unit_vot_terminator": "Einhyr Hearthguard",
+  "unit_vot_outrider": "Hernkyn Pioneers",
+  "unit_vot_dreadnoughtrdm": "Ironkin Steeljack (Guns)",
+  "unit_vot_invictor": "Ironkin Steeljack (Gauntlets)",
+  "unit_vot_gladiator_reaper": "Sagitaur (Autocannon)",
+  "unit_vot_gladiator_valiant": "Sagitaur (Beamer)",
+  "unit_vot_repulsorexec": "Hekaton Land Fortress",
+  "unit_vot_primarch": "High Kâhl",
+  "unit_vot_termcptuniq": "Einhyr Champion",
+  "unit_vot_phoboscptuniq": "Brôkhyr Iron-master",
+  "unit_vot_chflibruniq": "Grimnyr",
+  "unit_vot_chaplainuniq": "Hernkyn Trailmaster",
+  "bdg_vot_hq": "Hearthhold",
+  "bdg_vot_production1": "Hearthkyn Muster Hall",
+  "bdg_vot_production2": "Brôkhyr Forge",
+  "bdg_vot_production3": "Einhyr Armoury",
+  "bdg_vot_researchcenter": "Fane of the Ancestors",
+  "bdg_vot_redeployment": "Teleport Crest Array",
+  "bdg_vot_listeningpost": "Prospect Marker",
+  "bdg_vot_powergenerator": "Core Generator",
+  "bdg_vot_powernode": "Seam Tap",
+  "bdg_vot_turretsmall": "Sentry Gun",
+  "bdg_vot_turretlarge": "Bulwark Emplacement",
+  "strat_vot_attack_bombingrun": "Prospect Barrage",
+  "strat_vot_attack_orbitalbeam": "Mining Laser from Orbit",
+  "strat_vot_buff_veterancy": "Ancestors' Reckoning",
+  "strat_vot_debuff_globalcombat": "Eye of the Ancestors",
+  "strat_vot_util_globalreveal": "Seismic Survey",
+  "strat_vot_reinforce_eliminator": "Rail Rifle Reinforcements",
+  "strat_vot_reinforce_outrider": "Pioneer Reinforcements",
+  "strat_vot_reinforce_terminator": "Hearthguard Reinforcements",
+  "abi_vot_chflibruniq_smite": "Ancestral Wrath",
+  "abi_vot_chflibruniq_nullzone": "Grounding Field",
+  "abi_vot_chflibruniq_shield": "Fortify",
+  "abi_vot_chflibruniq_aoe_attack": "Storm of the Fane",
+  "abi_vot_chflibruniq_rapid": "Interface Echo",
+  "abi_vot_chaplainuniq_charge": "Coil Surge",
+  "abi_vot_chaplainuniq_boost_melee": "Close the Claim",
+  "abi_vot_chaplainuniq_boost_defense": "Hold the Trail",
+  "abi_vot_chaplainuniq_boost_offence": "Outrun and Outgun",
+  "abi_vot_phoboscptuniq_snipershot": "Graviton Shot",
+  "abi_vot_phoboscptuniq_bomb_plant": "Mining Charge",
+  "abi_vot_phoboscptuniq_vision": "Spectral Scan",
+  "abi_vot_termcptuniq_battlecry": "Exemplar of the Einhyr",
+  "abi_vot_termcptuniq_active_defence": "Mass Driver Stance",
+  "abi_vot_lion_battlecry": "Kindred's Command",
+  "abi_vot_lion_charge": "Luck Has, Need Keeps, Toil Earns",
+  "upg_vot_asintercessorsgt_chainswdplasma": "Berserk Leader: Cutter and Plasma Pistol",
+  "upg_vot_asintercessorsgt_hmrbolt": "Berserk Leader: Maul and Bolt Pistol",
+  "upg_vot_asintercessorsgt_hmrplasma": "Berserk Leader: Maul and Plasma Pistol",
+  "upg_vot_asintercessorsgt_plasma_supercharge": "Overcharged Plasma",
+  "upg_vot_asintercessorsgt_pwrbolt": "Berserk Leader: Plasma Axe and Bolt Pistol",
+  "upg_vot_asintercessorsgt_pwrflame": "Berserk Leader: Plasma Axe and Hand Flamer",
+  "upg_vot_asintjumppack_chainswd": "Plasma Knives",
+  "upg_vot_asintjumppacksgt_chainswdplasma": "Theyn: Knife and Plasma Pistol",
+  "upg_vot_asintjumppacksgt_hmrbolt": "Theyn: Concussion Hammer and Bolt Pistol",
+  "upg_vot_asintjumppacksgt_hmrplasma": "Theyn: Concussion Hammer and Plasma Pistol",
+  "upg_vot_asintjumppacksgt_pwrbolt": "Theyn: Plasma Sword and Bolt Pistol",
+  "upg_vot_asintjumppacksgt_pwrflame": "Theyn: Plasma Sword and Hand Flamer",
+  "upg_vot_asintjumppacksgt_pwrplasma": "Theyn: Plasma Sword and Plasma Pistol",
+  "upg_vot_chaplainuniq_boost_charge": "Coil Overdrive",
+  "upg_vot_chaplainuniq_boost_defense": "Hold the Trail",
+  "upg_vot_chaplainuniq_boost_delaydeath": "Too Stubborn to Fall",
+  "upg_vot_chaplainuniq_boost_melee": "Close the Claim",
+  "upg_vot_chaplainuniq_boost_offence": "Outrun and Outgun",
+  "upg_vot_chaplainuniq_charge": "Coil Surge",
+  "upg_vot_chaplainuniq_lowhpbonus": "Grudge Kept",
+  "upg_vot_chaplainuniq_weapon_default": "Bolt Shotgun",
+  "upg_vot_chflibruniq_aoe_attack": "Storm of the Fane",
+  "upg_vot_chflibruniq_nullzone": "Grounding Field",
+  "upg_vot_chflibruniq_rapid": "Interface Echo",
+  "upg_vot_chflibruniq_shield": "Fortify",
+  "upg_vot_chflibruniq_smite_ability": "Ancestral Wrath",
+  "upg_vot_chflibruniq_smite_lightning": "Ancestral Wrath: Piercing",
+  "upg_vot_chflibruniq_smite_stun": "Ancestral Wrath: Stunning",
+  "upg_vot_chflibruniq_weapon_forcestaff": "Ancestral Ward Stave",
+  "upg_vot_dreadnoughtrdm_fragstormgrenadelauncher": "Grenade Launchers",
+  "upg_vot_dreadnoughtrdm_icarusrocketpod": "Skyfire Missile Pod",
+  "upg_vot_dreadnoughtrdm_onsgatling": "Rotary Cannon",
+  "upg_vot_dreadnoughtrdm_plasmainci": "Heavy Volkanite Disintegrator",
+  "upg_vot_dreadnoughtrdm_plasmainci_abi": "Volkanite Overcharge",
+  "upg_vot_eliminator_lasfusil": "Magna-rail Rifle",
+  "upg_vot_eliminatorsgt_instigatorcarbine": "Leader: Ion Carbine",
+  "upg_vot_eradic_heavymeltarifle": "Heavy Graviton Blast Cannons",
+  "upg_vot_gladiator_icarus": "Skyfire Missile Pod",
+  "upg_vot_gladiator_reaper": "Sagitaur (Autocannon)",
+  "upg_vot_gladiator_valiant": "Sagitaur (Beamer)",
+  "upg_vot_infiltrat_heal": "Medipack",
+  "upg_vot_intercessor_autoboltrifle": "Rapid-fire Bolters",
+  "upg_vot_intercessor_auxgrenade": "Underslung Grenade Launcher",
+  "upg_vot_intercessor_grenade_ability": "Gravitic Grenades",
+  "upg_vot_intercessor_pyreblaster": "Blasters",
+  "upg_vot_intercessor_stalkerboltrifle": "Ion Blasters",
+  "upg_vot_intercessorsgt_hmrplasma": "Theyn: Concussion Hammer and Plasma Pistol",
+  "upg_vot_intercessorsgt_plasma_supercharge": "Overcharged Plasma",
+  "upg_vot_intercessorsgt_pwrflame": "Theyn: Plasma Axe and Hand Flamer",
+  "upg_vot_invictor_fragstormgrenadelauncher": "Grenade Launchers",
+  "upg_vot_invictor_incendium": "Forge Flamer",
+  "upg_vot_invictor_twinautocannon": "Twin Autocannon",
+  "upg_vot_jumppack_ability": "Jump Packs",
+  "upg_vot_lion_battlecry": "Kindred's Command",
+  "upg_vot_lion_charge": "Luck Has, Need Keeps, Toil Earns",
+  "upg_vot_listeningpost": "Prospect Marker",
+  "upg_vot_listeningpost_reinforce": "Prospect Marker Reinforcement",
+  "upg_vot_listeningpost_upgrade1": "Prospect Marker Upgrade I",
+  "upg_vot_listeningpost_upgrade2": "Prospect Marker Upgrade II",
+  "upg_vot_phoboscaptain_strategist": "Guild Foresight",
+  "upg_vot_phoboscptuniq_strategist": "Guild Foresight",
+  "upg_vot_phoboscptuniq_bettersniper": "Improved Graviton Shot",
+  "upg_vot_phoboscptuniq_bomb_plant_ability": "Mining Charge",
+  "upg_vot_phoboscptuniq_snipershot_ability": "Graviton Shot",
+  "upg_vot_phoboscptuniq_stealth": "Weavefield Shroud",
+  "upg_vot_phoboscptuniq_vision": "Spectral Scan",
+  "upg_vot_phoboscptuniq_weapon_default": "Graviton Rifle",
+  "upg_vot_phoboscptuniq_weapon_plasma": "Plasma Conversion",
+  "upg_vot_powergenerator1": "Generator Output I",
+  "upg_vot_powergenerator2": "Generator Output II",
+  "upg_vot_powergenerator3": "Generator Output III",
+  "upg_vot_production1_upgrade1": "Muster Hall Upgrade",
+  "upg_vot_production2_upgrade1": "Brôkhyr Forge Upgrade",
+  "upg_vot_production3_upgrade1": "Einhyr Armoury Upgrade",
+  "upg_vot_repulsorexec_fragstormgrenadelauncher": "Grenade Launchers",
+  "upg_vot_repulsorexec_icarusrocketpod": "Skyfire Missile Pod",
+  "upg_vot_repulsorexec_lasdestroyer": "Heavy Magna-rail Cannon",
+  "upg_vot_repulsorexec_plasmainci": "Cyclic Ion Cannon",
+  "upg_vot_repulsorexec_plasmainci_overcharge": "Ion Overcharge",
+  "upg_vot_sergeants": "Theyns",
+  "upg_vot_termcptuniq_active_defence": "Mass Driver Stance",
+  "upg_vot_termcptuniq_battlecry_buff": "Exemplar of the Einhyr",
+  "upg_vot_termcptuniq_boost_defense": "Weavefield Crest",
+  "upg_vot_termcptuniq_boost_offense": "Weight of Vengeance",
+  "upg_vot_termcptuniq_emergencyreserve": "Emergency Teleport Crest",
+  "upg_vot_termcptuniq_reserve": "Teleport Crest",
+  "upg_vot_termcptuniq_weapon_assaultcannon": "Autoch-pattern Combi-gun",
+  "upg_vot_termcptuniq_weapon_default": "Darkstar Axe",
+  "upg_vot_termcptuniq_weapon_hammer": "Mass Hammer",
+  "upg_vot_terminator_assaultcannon": "Exo-armour Grenade Launcher",
+  "upg_vot_terminator_hvyflamer": "Volkanite Disintegrator",
+  "upg_vot_turretlarge_heavyflamer": "Forge Flamer Mount",
+  "upg_vot_turretsmall_twinlastalon": "Twin Beamer Mount",
+  "res_vot_advancedprod_damage_1": "Brôkhyr-tuned Arms I",
+  "res_vot_advancedprod_damage_2": "Brôkhyr-tuned Arms II",
+  "res_vot_advancedprod_damage_3": "Brôkhyr-tuned Arms III",
+  "res_vot_basebuildings_health_1": "Deep Foundations",
+  "res_vot_basicinfantry_health_1": "Void Armour I",
+  "res_vot_basicinfantry_health_2": "Void Armour II",
+  "res_vot_basicinfantry_health_3": "Void Armour III",
+  "res_vot_conquerspeed_1": "Swift Claim I",
+  "res_vot_conquerspeed_2": "Swift Claim II",
+  "res_vot_droppod_strength_1": "Reinforced Drop Pods",
+  "res_vot_droppod_weapons_1": "Armed Drop Pods",
+  "res_vot_fortifications_health_1": "Bulwark Plating I",
+  "res_vot_fortifications_health_2": "Bulwark Plating II",
+  "res_vot_gladiator_armor_1": "Layered Hull I",
+  "res_vot_gladiator_armor_2": "Layered Hull II",
+  "res_vot_listeningposts_health_1": "Hardened Markers I",
+  "res_vot_listeningposts_health_2": "Hardened Markers II",
+  "res_vot_listeningposts_health_3": "Hardened Markers III",
+  "res_vot_power_income_1": "Rich Seam I",
+  "res_vot_power_income_2": "Rich Seam II",
+  "res_vot_power_income_3": "Rich Seam III",
+  "res_vot_production3_xp_buff_1": "Einhyr Drill",
+  "res_vot_redeployment_slots_1": "Wider Crest Array",
+  "res_vot_reserve_slots_1": "Expanded Reserves",
+  "res_vot_reservespeed_1": "Rapid Reserves",
+  "res_vot_resistance_meleedamage_1": "Braced Stance",
+  "res_vot_runandgun_buff_1": "Fire on the Advance",
+  "res_vot_startingunits_armor_1": "Prospect Armour",
+  "res_vot_stealth_strength_1": "Weavefield Cloaks",
+  "res_vot_tank_invulsave_1": "Void Shields",
+  "res_vot_vanguard_armor_1": "Salvager Plate I",
+  "res_vot_vanguard_armor_2": "Salvager Plate II",
+  "res_vot_veterancy_common_1": "Names in the Ledger",
+  "res_vot_veterancy_production2_1": "Brôkhyr Forge Veterancy",
+  "res_vot_walker_toughness_1": "Ironkin Fortitude",
+  "res_vot_walkers_health_1": "Ironkin Chassis I",
+  "res_vot_walkers_health_2": "Ironkin Chassis II",
+  "res_vot_weaponbuff_flamethrowers_1": "Hotter Forge Fuel",
+  "res_vot_production2_productionspeed_terminator": "Swift Hearthguard Muster",
+  "res_vot_productionspeed_prod1": "Rapid Muster",
+  "tls_upg_vot_asintjumppack_sgthammer": "Theyn: Concussion Hammer",
+  "tls_upg_vot_asintjumppack_sgtpowerswd": "Theyn: Plasma Sword",
+  "tls_upg_vot_infiltrat_heal": "Medipack"
+ },
+ "words": [
+  [
+   "Invictor Tactical Warsuit Squad",
+   "Ironkin Steeljack"
+  ],
+  [
+   "Redemptor Dreadnought Squad",
+   "Ironkin Steeljack"
+  ],
+  [
+   "Assault Intercessor Squad",
+   "Cthonian Beserks"
+  ],
+  [
+   "Invictor Tactical Warsuit",
+   "Ironkin Steeljack"
+  ],
+  [
+   "Bladeguard Veteran Squad",
+   "Cthonian Beserks"
+  ],
+  [
+   "Redemptor Dreadnought",
+   "Ironkin Steeljack"
+  ],
+  [
+   "Assault Intercessor",
+   "Cthonian Beserks"
+  ],
+  [
+   "Bladeguard Veteran",
+   "Cthonian Beserks"
+  ],
+  [
+   "Infiltrator Squad",
+   "Hearthkyn Salvagers"
+  ],
+  [
+   "Intercessor Squad",
+   "Hearthkyn Warriors"
+  ],
+  [
+   "Thunderhawk Relay",
+   "Teleport Crest Array"
+  ],
+  [
+   "Hammerfall Bunker",
+   "Bulwark Emplacement"
+  ],
+  [
+   "Eliminator Squad",
+   "Hearthkyn Rail Rifles"
+  ],
+  [
+   "Eradicator Squad",
+   "Brôkhyr Thunderkyn"
+  ],
+  [
+   "Terminator Squad",
+   "Einhyr Hearthguard"
+  ],
+  [
+   "Tarantula Turret",
+   "Sentry Gun"
+  ],
+  [
+   "Chapel Barracks",
+   "Hearthkyn Muster Hall"
+  ],
+  [
+   "Outrider Squad",
+   "Hernkyn Pioneers"
+  ],
+  [
+   "Space Marines",
+   "Leagues of Votann"
+  ],
+  [
+   "Auspex Shrine",
+   "Prospect Marker"
+  ],
+  [
+   "Space Marine",
+   "Kin"
+  ],
+  [
+   "Chapter Keep",
+   "Hearthhold"
+  ],
+  [
+   "Infiltrator",
+   "Hearthkyn Salvagers"
+  ],
+  [
+   "Intercessor",
+   "Hearthkyn Warriors"
+  ],
+  [
+   "Eliminator",
+   "Hearthkyn Rail Rifles"
+  ],
+  [
+   "Eradicator",
+   "Brôkhyr Thunderkyn"
+  ],
+  [
+   "Terminator",
+   "Einhyr Hearthguard"
+  ],
+  [
+   "Strategium",
+   "Fane of the Ancestors"
+  ],
+  [
+   "Outrider",
+   "Hernkyn Pioneers"
+  ],
+  [
+   "Armoury",
+   "Brôkhyr Forge"
+  ],
+  [
+   "Sanctum",
+   "Einhyr Armoury"
+  ]
+ ]
+}
