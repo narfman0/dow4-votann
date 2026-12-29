@@ -3,8 +3,9 @@
 A faction pack for [DoW4 Factions](https://github.com/narfman0/dow4-factions): **Leagues of Votann** as its own entry in the
 skirmish lobby, playing on the Space Marines rules. Single-player skirmish only.
 
-**Status: in the making, nothing to download yet.** Names, numbers and the faction's resource are written. The units still wear
-stand-in models from the Inquisition pack; the Kin models, buildings and voices come one after the other.
+**Status: in the making, nothing to download yet.** Names, numbers and the faction's resource are written, and the first Kin
+model, the Hearthkyn Warriors, is built. Every other unit still wears a stand-in from the Inquisition pack; models, buildings and voices
+come one after the other.
 
 ## Commanders
 

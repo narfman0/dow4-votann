@@ -1,8 +1,7 @@
 {
  "models": {
   "hearthkyn": {
-   "source": "standin_storm_trooper",
-   "_standin": "storm_trooper",
+   "source": "kit_hearthkyn",
    "idle": [
     "idle_1",
     "idle_2",
@@ -25,7 +24,8 @@
     "die_2",
     "die_3"
    ],
-   "height": 2.25
+   "height": 2.14,
+   "moveSpeed": 5.05
   },
   "hearthkyn_blaster": {
    "source": "standin_storm_trooper",
