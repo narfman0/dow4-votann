@@ -30,35 +30,35 @@
    "donor": "unit_spm_primarch_lion",
    "name": "High Kâhl",
    "card": "high_kahl",
-   "blurb": "Lord of a whole Kindred, axe in hand and shielded by the ancestors' craft (Primarch rules)."
+   "blurb": "Lord of a whole Kindred, axe in hand and shielded by the ancestors' craft."
   },
   {
    "id": "unit_vot_einhyr_champion",
    "donor": "unit_spm_termcptuniq_default",
    "name": "Einhyr Champion",
    "card": "einhyr_champion",
-   "blurb": "Hearthguard veteran in the heaviest exo-armour, first through the breach (Terminator Captain rules)."
+   "blurb": "Hearthguard veteran in the heaviest exo-armour, first through the breach."
   },
   {
    "id": "unit_vot_grimnyr",
    "donor": "unit_spm_chflibruniq_default",
    "name": "Grimnyr",
    "card": "grimnyr",
-   "blurb": "Living Ancestor who speaks with the Votann and bends the storm (Chief Librarian rules)."
+   "blurb": "Living Ancestor who speaks with the Votann and bends the storm."
   },
   {
    "id": "unit_vot_iron_master",
    "donor": "unit_spm_phoboscptuniq_default",
    "name": "Brôkhyr Iron-master",
    "card": "iron_master",
-   "blurb": "Guild smith who sees every weak point (Phobos Captain rules)."
+   "blurb": "Guild smith who sees every weak point."
   },
   {
    "id": "unit_vot_trailmaster",
    "donor": "unit_spm_chaplainuniq_default",
    "name": "Hernkyn Trailmaster",
    "card": "trailmaster",
-   "blurb": "Leads the Pioneers from the saddle of a magna-coil trike (Chaplain rules)."
+   "blurb": "Leads the Pioneers from the saddle of a magna-coil trike."
   }
  ],
  "resource": {
