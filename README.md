@@ -41,7 +41,7 @@ skirmish lobby, playing on the Space Marines rules. Single-player skirmish only.
 
 ## Abilities
 
-*Seen in test matches, not in a release yet; it needs a shared plugin newer than 0.4.7.* The Kin come for the ground and stay on it: they judge an
+*New in 0.6.0; it needs the shared plugin 0.6.0, so update both together. Tested in matches on 2026-12-30.* The Kin come for the ground and stay on it: they judge an
 enemy, then shoot him down together, and what breaks gets repaired. The new abilities are built from abilities of the stock game (all factions) with own
 numbers, names and texts; their effects and sounds are stock. **New** ones are in bold.
 
@@ -170,7 +170,7 @@ is by KING Art Games.
 - **Voices:** 572 generated lines in 15 sets; the log of a test match shows them playing, no person has judged them yet.
 - **Colours:** eight schemes; the game's Army Painter lists the faction, recolours it and saves an own scheme.
 - **Interface:** copper, seen on a stock map with the pack picked in the lobby.
-- **Known:** muzzle flashes sit where the Space Marine unit's gun would be, so on the Steeljacks they appear about a metre beside the barrel. Some
-  weapons dip into the ground in a swing. There is no advisor voice.
+- **Known:** muzzle flashes of the infantry sit where the Space Marine unit's gun would be; Steeljacks and vehicles fire from their own barrels
+  since 0.6.0. Some weapons dip into the ground in a swing. There is no advisor voice.
 
 Not tested: playing it by hand, voices by ear, saving and loading.
