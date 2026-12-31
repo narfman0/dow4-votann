@@ -41,13 +41,13 @@ skirmish lobby, playing on the Space Marines rules. Single-player skirmish only.
 
 ## Transports
 
-Not in 0.6.0. The Sagitaur carries one squad and the Hekaton Land Fortress two squads, commanders on foot included. Select infantry and right-click on the transport to board; its button
+*New in 0.7.0.* The Sagitaur carries one squad and the Hekaton Land Fortress two squads, commanders on foot included. Select infantry and right-click on the transport to board; its button
 "Unload" lets everybody out. A squad inside keeps its card in the unit bar, grey, and nobody shoots from inside. When the transport is destroyed,
 its passengers are thrown out with 40 % less health. Vehicles, walkers, Hernkyn Pioneers and the Trailmaster stay outside. The computer player
 does not load its transports.
 
-**Not in 0.6.0:** Hearthkyn Warriors (Blasters) are on sale, in the Hearthkyn Muster Hall beside the Hearthkyn Warriors: 340 requisition, no power, 15 seconds. They burn whole squads from close by and have nothing to buy; commanders can join them. Up to 0.6.0 no building made
-them. Computer players do not buy them yet. It needs a shared plugin newer than 0.6.0.
+**New in 0.7.0:** Hearthkyn Warriors (Blasters) are on sale, in the Hearthkyn Muster Hall beside the Hearthkyn Warriors: 340 requisition, no power, 15 seconds. They burn whole squads from close by and have nothing to buy; commanders can join them. Up to 0.6.0 no building made
+them. Computer players do not buy them yet. It needs the shared plugin 0.7.0.
 
 ## Abilities
 
@@ -59,7 +59,7 @@ numbers, names and texts; their effects and sounds are stock. **New** ones are i
 |---|---|
 | Hearthkyn Salvagers | Weavefield Shroud (unseen from a distance); equipment: Salvage Rights (more Yield) or Medipack (lost members come back) |
 | Hearthkyn Warriors | Gravitic Grenades; **Judged Wanting**: enemies within 50 m take 15 % more damage for 10 s |
-| Hearthkyn Warriors (Blasters) (not in 0.6.0) | Gravitic Grenades; **Judged Wanting** |
+| Hearthkyn Warriors (Blasters) (new in 0.7.0) | Gravitic Grenades; **Judged Wanting** |
 | Cthonian Beserks (Axes) | **Stimm Surge**: +20 % damage and 25 % less damage taken for 8 s; can be traded for Salvagers with jump packs |
 | Hearthkyn Salvagers (Jump Packs) | Jump Packs |
 | Cthonian Beserks (Gauntlets) | **Shattering Blows** (always on): enemies within 15 m take a little damage and lose armour |
