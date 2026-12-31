@@ -267,3 +267,12 @@ _hb = {"root": (None, None), "hull": ("root", (0, -78, 12)), "turret": ("hull", 
 _hb.update({"wheel" + f_ + d_: ("root", tuple(np.array((s_ * o_, 0, 0)) + at)) for f_, at, o_ in (("F", HF, 35.6), ("M", HM, 35.6), ("R", HR, 37)) for d_, s_ in (("R", -1), ("L", 1))})
 KITS["hekaton"] = dict(sc=.06, hover=0, mid=(0, -78), budget=31500, fine=1.1, small=1.3, noise=2., cage=.5, sink=.03, cap=700000, wheels=WHEELS, wheelr=.86, wheelw=.55, turns=9, back=8, kick=.3, parts=HEK, bones=_hb, die=dict(up=.22, down=.43, pitch=-1.6, roll=3.4, droop=8, camber=11, turn=-20),
     clips={"idle_1": (5, car_idle, ""), "move_1": (13.5, heavy_move, ""), "fire_1": (1.2, car_beam, ""), "die_1": (1.9, car_die, "fall")})
+
+
+# ---------- Hekaton with the long rail gun (the second of the kit's main weapons): its magnet hole on the hole of the mount, as the first one's
+RAILK = 1.2                                             # a little larger than the print: from the game's camera the barrel is thin
+RSRC, RDST = np.array((-9.59, 40.42, 53.66)), np.array((38.16, 85.29, 92.24))
+def z_hrail(p, n, s):
+    x, y, z = file(p).T; x, y, z = (x + HX - RDST[0]) / RAILK, (y - RDST[1]) / RAILK, (z - RDST[2]) / RAILK; q = Zo(p, "plate")
+    q.on(z < 6.4, "black"); q.on((z < 6.4) & (np.abs(x) > 2.6), "steel"); q.on((y > 3.2) & (z < 16), "bone"); q.on((np.abs(x) < 2.35) & (y > -.5) & (y < 3.5) & (z > 7.5) & (z < 30.2), "glow"); q.on((np.abs(z - 31.9) < .9), "bone"); q.on(z > 33.6, "steel"); q.on(z > 35.2, "glow"); return q.out()
+KITS["hekaton_rail"] = dict(KITS["hekaton"], parts=dict(HEK, main=hek("Main_Weapon_2", tuple(RDST - RAILK * RSRC), "gun", pre=[("s", RAILK)], zones=z_hrail, tris=1.6)))

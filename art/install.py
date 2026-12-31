@@ -20,7 +20,7 @@ def base(glb):
 
 def main():
     name = sys.argv[1]; K = kits.KITS.get(name) or kits.OTHER[name]; file = K.get("of", name); G = f"{REPO}/out/glb/kit_{file}.glb"; tmp = f"{REPO}/out/share_{name}.npy"
-    src = f"{HOST}:.cache/votann/out/" if HOST else os.path.expanduser("~/.cache/votann/out/")
+    src = f"{HOST}:.cache/votann/out/" if HOST else os.path.expanduser(os.environ.get("KITS", "~/.cache/votann")) + "/out/"
     subprocess.run(["rsync", "-a", f"{src}{file}.glb", G], check=True); subprocess.run(["rsync", "-a", f"{src}{file}.share.npy", tmp], check=True)
     F, clips = base(G); mp = f"{REPO}/pack/mapping.json"; M = json.load(open(mp)); e = M["models"].setdefault(name, {}); e["source"] = "kit_" + file; e.pop("_standin", None)
     e.update(K.get("map", {})); e.update(kits.MOVE.get(name, {})); e.update({k: json.loads(v) for k, v in (a.split("=", 1) for a in sys.argv[2:])})

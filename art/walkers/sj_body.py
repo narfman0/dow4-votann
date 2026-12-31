@@ -3,7 +3,7 @@ bars in the breast, a small sensor head sunk between the shoulders, a reactor wi
 borrowed from the print kits: the Champion's pauldron, and as arms the Sagitaur's autocannon or the Hearthguard's gauntlet, much enlarged.
 No part follows Games Workshop's miniature of the same name.
 
-body(arms) -> pieces and joints; arms = "guns" or "fists". Metres, on the ground, facing -Y, its left +X."""
+body(arms) -> pieces and joints; arms = "guns", "beam" (the disintegrator in place of the autocannon) or "fists". Metres, on the ground, facing -Y, its left +X."""
 import os, sys
 import numpy as np
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path[:0] = [HERE, os.path.dirname(HERE)]
@@ -37,6 +37,16 @@ def pad_paint(p, s):
 
 
 def side_paint(p, s): x, y, z = p.T; c = np.zeros(len(p), int); c[x < -53.4] = 1; c[(x < -55.2)] = 2; c[(x > -50.4) & (y > 10.2) & (y < 12.4)] = 3; return ["plate", "steel", "glow", "black"], c
+
+
+BEAMK = .155                                            # its size on the walker: metres per print mm (the Hearthguard carry it at .085)
+unit_ = lambda v: np.asarray(v, float) / np.linalg.norm(v)
+BEAM = dict(ka.HEARTHGUARD["armR"])                     # the Hearthguard's disintegrator without the arm that holds it
+def of_gun(p, r): return [k for k in range(int(r.max()) + 1) if kits.place(p[r == k], BEAM).mean(0)[1] < -6.2 and k not in (0, 10)]
+def beam_paint(p, s):
+    n = ["black", "plate", "steel", "bone", "glow", "suit"]; c = np.zeros(len(p), int)
+    for k, l in ((1, (2,)), (2, (19, 20, 22, 46, 49, 51, 39, 7)), (3, (31, 32)), (4, (9, 15)), (5, (36, 60, 61))): c[np.isin(s, l)] = k
+    return n, c
 
 
 class Pieces(list):
@@ -89,10 +99,13 @@ def body(arms):
     # ---- arms
     P.kit("dn_pad", PADS, mat4(np.eye(3), .108, (6.7, .5, 23.6), J["padl"]), pad_paint, low=2300, twin=True, voxel=.016)
     ex, ey, ez = J["elbowl"]; T("dn_arm", "black", block((.36, .42, .62), (1.45, .05, 2.82), (0, 9, 0), bevel=.05)); T("dn_arm", "suit", plate(chamfered(.44, .42, .1), .08, (1.65, .05, 2.8), (0, -9, 90), .02, .86)); T("dn_arm", "steel", drum(.29, .24, (1.36, .02, 3.14), "X", n=22))
-    if arms == "guns":
-        T("dn_elbow", "steel", drum(.19, .5, (ex, ey, ez), "X")); m = mat4(((-1, 0, 0), (0, 0, -1), (0, -1, 0)), .056, (10.4, 0, 9.9), (ex, ey - .12, ez - .06)); P.kit("dn_farm", CANNON, m, cannon_paint, low=5200, twin=True, voxel=.012)
+    if arms in ("guns", "beam"):
+        T("dn_elbow", "steel", drum(.19, .5, (ex, ey, ez), "X")); m = mat4(((-1, 0, 0), (0, 0, -1), (0, -1, 0)), .056, (10.4, 0, 9.9), (ex, ey - .12, ez - .06)); 
+        if arms == "guns": P.kit("dn_farm", CANNON, m, cannon_paint, low=5200, twin=True, voxel=.012)
+        else:                                          # muzzle ahead, its back at the elbow, under the same cover plate
+            d, u = (lambda d, u: (d, unit_(u - d * (u @ d))))(unit_((-.17, -.975, -.13)), np.array((0, 0, 1.))); m = mat4(np.outer((0, -1, 0), d) + np.outer((0, 0, 1), u) + np.outer((1, 0, 0), np.cross(u, -d)), BEAMK, (-12.2, -8.6, 20.4), (ex, ey - .14, ez - .56)); P.kit("dn_farm", BEAM, m, beam_paint, keep=of_gun, low=5200, twin=True, voxel=.012)
         T("dn_farm", "plate", block((.62, .92, .24), (ex, ey - .22, ez + .06), top=(.74, .84), shift=(0, .04), bevel=.05)); T("dn_farm", "bone", knot(.3, (ex, ey - .2, ez + .185), (-90, 0, 0), .012), False); T("dn_farm", "plate", plate(chamfered(.66, .3, .08), .08, (ex + .33, ey - .22, ez - .1), (0, -8, 90), .02, .86)); T("dn_farm", "steel", rivets([(ex + a, ey - .22 + b, ez + .17) for a in (-.23, .23) for b in (-.32, .3)]), False)
-        J = dict(J, wristl=(ex, ey - 1., ez - .4)); mu = tuple(np.array((ex, ey - .12, ez - .06)) + np.array((0, -(40.2 - 9.9), -8.2)) * .056); marks = {"marker_gun_muzzle_l": ("dn_farm_l", mu), "marker_gun_muzzle_r": ("dn_farm_r", (-mu[0], mu[1], mu[2]))}
+        J = dict(J, wristl=(ex, ey - 1., ez - .4)); mu = tuple(np.array((ex, ey - .12, ez - .06)) + np.array((0, -(40.2 - 9.9), -8.2)) * .056); mu = mu if arms == "guns" else (ex, ey - 1.85, ez - .56); marks = {"marker_gun_muzzle_l": ("dn_farm_l", mu), "marker_gun_muzzle_r": ("dn_farm_r", (-mu[0], mu[1], mu[2]))}
     else:
         T("dn_elbow", "steel", drum(.2, .54, (ex, ey, ez), "X")); d0 = np.array((.6, -.78, -.1)) / np.linalg.norm((.6, -.78, -.1)); d1 = np.array((.06, -.74, -.67)) / np.linalg.norm((.06, -.74, -.67))       # the sculpted forearm -> down and ahead
         def frame(d, u): x = np.cross(u, d); x /= np.linalg.norm(x); return np.stack([x, np.cross(d, x), d], 1)

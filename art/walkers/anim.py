@@ -1,4 +1,4 @@
-"""anim.py -- <steeljack|steeljack_gauntlet> [--only=clip,clip]: pose tables (sj_clips.py) -> baked bone keys, checks, <KITS>/out/<model>.glb.
+"""anim.py -- <steeljack|steeljack_gauntlet|steeljack_disintegrator> [--only=clip,clip]: pose tables (sj_clips.py) -> baked bone keys, checks, <KITS>/out/<model>.glb.
 
 Lengths in kit units measured from the middle of the stance on the floor; -Y is forward, +X its left. Angles in degrees:
 (pitch forward, yaw to its left, roll to its right). Channels of a pose (all have a default, see BASE):
@@ -13,7 +13,7 @@ import numpy as np
 from mathutils import Vector, Matrix, Euler
 from mathutils.bvhtree import BVHTree
 HERE = os.path.dirname(os.path.abspath(__file__)); D = os.environ.get("KITS", os.path.expanduser("~/.cache/votann")); sys.path[:0] = [HERE, os.path.dirname(HERE)]; ARG = sys.argv[sys.argv.index("--") + 1:]; NAME = ARG[0]
-ARMS = {"steeljack": "guns", "steeljack_gauntlet": "fists"}[NAME]; SC = .04; ORG = Vector((0, 0, 0)); V = Vector; FPS = 30
+ARMS = {"steeljack": "guns", "steeljack_gauntlet": "fists", "steeljack_disintegrator": "guns"}[NAME]; SC = .04; ORG = Vector((0, 0, 0)); V = Vector; FPS = 30
 bpy.ops.wm.open_mainfile(filepath=f"{D}/walkers/{NAME}.blend"); sc = bpy.context.scene; sc.render.fps = FPS; arm = bpy.data.objects["rig"]; o = bpy.data.objects[NAME]
 def pod(M, P, H):
     if "dn_pod" in REST: M["dn_pod"] = (M["dn_chest"][0] @ H["E"](*P["pd"]), H["at"]("dn_chest", H["J"]["pod"]))

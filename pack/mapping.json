@@ -689,6 +689,291 @@
     "idle"
    ],
    "height": 10.5
+  },
+  "einhyr_champion_axe": {
+   "source": "kit_einhyr_champion_axe",
+   "idle": [
+    "idle_01",
+    "idle_02",
+    "idle_04"
+   ],
+   "move": [
+    "run_2"
+   ],
+   "melee": [
+    "melee_006",
+    "melee_007",
+    "melee_008"
+   ],
+   "fire": [
+    "fire_stormbolter"
+   ],
+   "die": [
+    "die_02"
+   ],
+   "moveSpeed": 3.65,
+   "height": 3.62
+  },
+  "einhyr_champion_hammer": {
+   "source": "kit_einhyr_champion_hammer",
+   "idle": [
+    "idle_01",
+    "idle_02",
+    "idle_04"
+   ],
+   "move": [
+    "run_2"
+   ],
+   "melee": [
+    "melee_006",
+    "melee_007",
+    "melee_008"
+   ],
+   "fire": [
+    "fire_stormbolter"
+   ],
+   "die": [
+    "die_02"
+   ],
+   "moveSpeed": 3.65,
+   "height": 3.61
+  },
+  "theyn_gauntlet": {
+   "source": "kit_theyn_gauntlet",
+   "idle": [
+    "idle_1",
+    "idle_2",
+    "idle_5"
+   ],
+   "move": [
+    "run_2"
+   ],
+   "melee": [
+    "melee_1",
+    "melee_2",
+    "melee_3"
+   ],
+   "fire": [
+    "fire_1"
+   ],
+   "die": [
+    "die_1",
+    "die_3"
+   ],
+   "moveSpeed": 4.5,
+   "height": 2.69
+  },
+  "salvager_jump_gauntlet": {
+   "source": "kit_salvager_jump_gauntlet",
+   "idle": [
+    "idle_1",
+    "idle_2",
+    "idle_5"
+   ],
+   "move": [
+    "run_2"
+   ],
+   "melee": [
+    "melee_1",
+    "melee_2",
+    "melee_3"
+   ],
+   "fire": [
+    "fire_1"
+   ],
+   "die": [
+    "die_1",
+    "die_3"
+   ],
+   "moveSpeed": 4.5,
+   "height": 2.27
+  },
+  "hearthkyn_missile": {
+   "source": "kit_hearthkyn_missile",
+   "idle": [
+    "idle_1",
+    "idle_2",
+    "idle_3"
+   ],
+   "move": [
+    "run_2",
+    "run_3"
+   ],
+   "melee": [
+    "melee_1",
+    "melee_2",
+    "melee_3"
+   ],
+   "fire": [
+    "idle_fire_hellgun"
+   ],
+   "die": [
+    "die_1",
+    "die_3"
+   ],
+   "moveSpeed": 5.05,
+   "height": 2.14
+  },
+  "hearthkyn_rapid": {
+   "source": "kit_hearthkyn_rapid",
+   "idle": [
+    "idle_1",
+    "idle_2",
+    "idle_3"
+   ],
+   "move": [
+    "run_2",
+    "run_3"
+   ],
+   "melee": [
+    "melee_1",
+    "melee_2",
+    "melee_3"
+   ],
+   "fire": [
+    "idle_fire_hellgun"
+   ],
+   "die": [
+    "die_1",
+    "die_3"
+   ],
+   "moveSpeed": 5.05,
+   "height": 2.14
+  },
+  "hearthkyn_ion": {
+   "source": "kit_hearthkyn_ion",
+   "idle": [
+    "idle_1",
+    "idle_2",
+    "idle_3"
+   ],
+   "move": [
+    "run_2",
+    "run_3"
+   ],
+   "melee": [
+    "melee_1",
+    "melee_2",
+    "melee_3"
+   ],
+   "fire": [
+    "idle_fire_hellgun"
+   ],
+   "die": [
+    "die_1",
+    "die_3"
+   ],
+   "moveSpeed": 5.05,
+   "height": 2.14
+  },
+  "beserk_maul": {
+   "source": "kit_beserk_maul",
+   "idle": [
+    "idle_1_sword",
+    "idle_2_sword",
+    "idle_4_sword"
+   ],
+   "move": [
+    "daemonhammer_run_1"
+   ],
+   "melee": [
+    "daemonhammer_melee_1",
+    "daemonhammer_melee_2",
+    "daemonhammer_melee_3"
+   ],
+   "fire": [
+    "idle_firing_sword"
+   ],
+   "die": [
+    "die_1",
+    "die_2"
+   ],
+   "moveSpeed": 5.5,
+   "height": 2.53
+  },
+  "thunderkyn_heavy": {
+   "source": "kit_thunderkyn_heavy",
+   "idle": [
+    "idle_1_psycannon",
+    "idle_2_psycannon"
+   ],
+   "move": [
+    "run_1_psycannon"
+   ],
+   "melee": [
+    "melee_barrel",
+    "melee_butt"
+   ],
+   "fire": [
+    "idle_firing_psycannon"
+   ],
+   "die": [
+    "die_1",
+    "die_2"
+   ],
+   "moveSpeed": 4.0,
+   "height": 2.55
+  },
+  "steeljack_disintegrator": {
+   "source": "kit_steeljack_disintegrator",
+   "idle": [
+    "idle_1",
+    "idle_2",
+    "idle_3"
+   ],
+   "move": [
+    "walk_1"
+   ],
+   "melee": [
+    "melee_1",
+    "melee_2",
+    "melee_3",
+    "melee_4"
+   ],
+   "fire": [
+    "fire_1"
+   ],
+   "die": [
+    "die_1",
+    "die_2"
+   ],
+   "aim": [
+    {
+     "yaw": "dn_chest"
+    }
+   ],
+   "moveSpeed": 1.6,
+   "run": [
+    "walk_2"
+   ],
+   "runSpeed": 3.0,
+   "height": 4.2
+  },
+  "hekaton_rail": {
+   "source": "kit_hekaton_rail",
+   "idle": [
+    "idle_1"
+   ],
+   "move": [
+    "move_1"
+   ],
+   "fire": [
+    "fire_1"
+   ],
+   "die": [
+    "die_1"
+   ],
+   "melee": [],
+   "aim": [
+    {
+     "yaw": "turret",
+     "pitch": [
+      "gun"
+     ]
+    }
+   ],
+   "moveSpeed": 3.39,
+   "height": 6.2
   }
  },
  "units": {
@@ -741,9 +1026,9 @@
   "spm_primarch*": "high_kahl",
   "mod_spm_primarch*": "high_kahl",
   "vot_primarch*": "high_kahl",
-  "spm_termcptuniq*": "einhyr_champion",
-  "mod_spm_termcptuniq*": "einhyr_champion",
-  "vot_termcptuniq*": "einhyr_champion",
+  "spm_termcptuniq*": "einhyr_champion_axe",
+  "mod_spm_termcptuniq*": "einhyr_champion_axe",
+  "vot_termcptuniq*": "einhyr_champion_axe",
   "spm_chflibruniq*": "grimnyr",
   "mod_spm_chflibruniq*": "grimnyr",
   "vot_chflibruniq*": "grimnyr",
@@ -782,6 +1067,42 @@
   "mod_spm_terminatorsgt*": "hearthguard_hesyr",
   "mod_spm_terminator_assaultcannon*": "hearthguard_heavy",
   "vot_terminatorsgt*": "hearthguard_hesyr",
-  "vot_terminator_assaultcannon*": "hearthguard_heavy"
+  "vot_terminator_assaultcannon*": "hearthguard_heavy",
+  "spm_intercessor_autobolt*": "hearthkyn_rapid",
+  "mod_spm_intercessor_autobolt*": "hearthkyn_rapid",
+  "vot_intercessor_autobolt*": "hearthkyn_rapid",
+  "spm_intercessor_stalkerbolt*": "hearthkyn_ion",
+  "mod_spm_intercessor_stalkerbolt*": "hearthkyn_ion",
+  "vot_intercessor_stalkerbolt*": "hearthkyn_ion",
+  "spm_intercessor_auxgrenade*": "hearthkyn_missile",
+  "mod_spm_intercessor_auxgrenade*": "hearthkyn_missile",
+  "vot_intercessor_auxgrenade*": "hearthkyn_missile",
+  "spm_intercessorsgt_hmr*": "theyn_gauntlet",
+  "mod_spm_intercessorsgt_hmr*": "theyn_gauntlet",
+  "vot_intercessorsgt_hmr*": "theyn_gauntlet",
+  "spm_asintjumppacksgt_hmr*": "salvager_jump_gauntlet",
+  "mod_spm_asintjumppacksgt_hmr*": "salvager_jump_gauntlet",
+  "vot_asintjumppacksgt_hmr*": "salvager_jump_gauntlet",
+  "spm_asintercessorsgt_hmr*": "beserk_maul",
+  "mod_spm_asintercessorsgt_hmr*": "beserk_maul",
+  "vot_asintercessorsgt_hmr*": "beserk_maul",
+  "spm_eradic_heavymelta*": "thunderkyn_heavy",
+  "mod_spm_eradic_heavymelta*": "thunderkyn_heavy",
+  "vot_eradic_heavymelta*": "thunderkyn_heavy",
+  "spm_eradicsgt_heavymelta*": "thunderkyn_heavy",
+  "mod_spm_eradicsgt_heavymelta*": "thunderkyn_heavy",
+  "vot_eradicsgt_heavymelta*": "thunderkyn_heavy",
+  "spm_termcptuniq_hammer*": "einhyr_champion_hammer",
+  "mod_spm_termcptuniq_hammer*": "einhyr_champion_hammer",
+  "vot_termcptuniq_hammer*": "einhyr_champion_hammer",
+  "spm_termcptuniq_assaultcannon*": "einhyr_champion",
+  "mod_spm_termcptuniq_assaultcannon*": "einhyr_champion",
+  "vot_termcptuniq_assaultcannon*": "einhyr_champion",
+  "spm_repulsorexec_lasdestroyer*": "hekaton_rail",
+  "mod_spm_repulsorexec_lasdestroyer*": "hekaton_rail",
+  "vot_repulsorexec_lasdestroyer*": "hekaton_rail",
+  "spm_dreadnoughtrdm_plasmainci*": "steeljack_disintegrator",
+  "mod_spm_dreadnoughtrdm_plasmainci*": "steeljack_disintegrator",
+  "vot_dreadnoughtrdm_plasmainci*": "steeljack_disintegrator"
  }
 }

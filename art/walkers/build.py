@@ -1,4 +1,4 @@
-"""build.py -- <steeljack|steeljack_gauntlet> [--fast] [--shape]: pieces of sj_body.py -> game mesh, baked maps, own skeleton (one bone per piece, no
+"""build.py -- <steeljack|steeljack_gauntlet|steeljack_disintegrator> [--fast] [--shape]: pieces of sj_body.py -> game mesh, baked maps, own skeleton (one bone per piece, no
 blends) -> <KITS>/walkers/<model>.blend and out/<model>.share.npy; anim.py makes clips and GLB from it. --shape stops after the mesh (for looks)."""
 import bpy, bmesh, sys, os, math, time
 import numpy as np
@@ -9,7 +9,7 @@ def log(*a): print("PART", round(time.time() - t0), *a, flush=True)
 ARG = sys.argv[sys.argv.index("--") + 1:]; NAME = ARG[0]; FAST = "--fast" in ARG; TEX = 512 if FAST else 2048
 bpy.ops.wm.read_factory_settings(use_empty=True); sc = bpy.context.scene
 import sj_body  # noqa: E402
-ARMS = {"steeljack": "guns", "steeljack_gauntlet": "fists"}[NAME]; P, J, MARKS = sj_body.body(ARMS); Z = kits.PALETTE; log(len(P), "pieces")
+ARMS = {"steeljack": "guns", "steeljack_gauntlet": "fists", "steeljack_disintegrator": "beam"}[NAME]; P, J, MARKS = sj_body.body(ARMS); Z = kits.PALETTE; log(len(P), "pieces")
 lin = lambda c: np.where(np.asarray(c) / 255 <= .04045, np.asarray(c) / 255 / 12.92, ((np.asarray(c) / 255 + .055) / 1.055) ** 2.4)
 
 

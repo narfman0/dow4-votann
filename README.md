@@ -95,6 +95,12 @@ Upgrades, research, stratagems and abilities have pictures of the pack's own; no
 | Theyn | leads Hearthkyn Warriors and Salvagers |
 | Hesyr | leads Einhyr Hearthguard, crest on the back |
 | Hearthguard with heavy weapon | upgrade weapon of the Hearthguard |
+| Rapid-fire Bolters, Ion Blasters, Missile Launcher | upgrades of the Hearthkyn Warriors, the launcher on one of them |
+| Theyn with Concussion Gauntlet | upgrade of the Theyn, on foot and with jump pack |
+| Beserk leader with Concussion Maul | upgrade of the axe Beserks' leader |
+| Heavy Graviton Blast Cannons | upgrade of the Thunderkyn |
+| Einhyr Champion with Mass Hammer and Shield, or with the hammer and gun gauntlet | his weapon upgrades; he starts with the axe |
+| Steeljack with Heavy Volkanite Disintegrator, Hekaton with Heavy Magna-rail Cannon | their weapon upgrades |
 
 ## Install
 

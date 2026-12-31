@@ -108,7 +108,7 @@ def sculpt(file, place, m, keep=None, faces=160000, low=3000, voxel=.012):
     bpy.ops.wm.stl_import(filepath=f"{KITS}/{file}"); o = bpy.context.object; o.matrix_world = Matrix.Identity(4); me = o.data
     def get(): v = np.empty(len(me.vertices) * 3); me.vertices.foreach_get("co", v); f = np.empty(len(me.polygons) * 3, int); me.polygons.foreach_get("vertices", f); return v.reshape(-1, 3), f.reshape(-1, 3)
     v, f = get(); r = shells(v, f)
-    if keep is not None: q = np.isin(r, list(keep)); bm = bmesh.new(); bm.from_mesh(me); bm.verts.ensure_lookup_table(); bmesh.ops.delete(bm, geom=[bm.verts[i] for i in np.nonzero(~q)[0]], context="VERTS"); bm.to_mesh(me); bm.free(); old = r[q]; v, f = get()
+    if keep is not None: q = np.isin(r, list(keep(v, r) if callable(keep) else keep)); bm = bmesh.new(); bm.from_mesh(me); bm.verts.ensure_lookup_table(); bmesh.ops.delete(bm, geom=[bm.verts[i] for i in np.nonzero(~q)[0]], context="VERTS"); bm.to_mesh(me); bm.free(); old = r[q]; v, f = get()
     else: old = r
     p = place(v); A = np.array(m); p = p @ A[:3, :3].T + A[:3, 3]; me.vertices.foreach_set("co", p.ravel()); me.update(); bpy.context.view_layer.objects.active = o
     def mod(kind, **k):

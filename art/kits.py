@@ -17,7 +17,9 @@ def place(a, part):
     """points of a part as printed -> seated"""
     for ax, deg in part.get("turns", LAY): a = a @ turn(ax, deg).T
     if part.get("mir"): a = a * np.array((-1., 1, 1))
-    return a + np.array(part.get("off", (0, 0, 0)), float)
+    a = a + np.array(part.get("off", (0, 0, 0)), float)
+    if "grow" in part: k, g = [np.array(v, float) for v in part["grow"]]; a = (a - g) * k + g      # larger than printed, about that seated point
+    return a
 
 
 # zone: dark, light (sRGB), metal, where the light one starts (pointiness), roughness
