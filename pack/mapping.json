@@ -106,6 +106,7 @@
   },
   "salvager_jump": {
    "source": "kit_salvager_jump",
+   "leftHanded": true,
    "idle": [
     "idle_1",
     "idle_2",
@@ -461,6 +462,7 @@
   },
   "high_kahl": {
    "source": "kit_high_kahl",
+   "leftHanded": true,
    "idle": [
     "idle_1",
     "idle_2",
@@ -726,6 +728,7 @@
   },
   "theyn": {
    "source": "kit_theyn",
+   "leftHanded": true,
    "idle": [
     "idle_1",
     "idle_2",
