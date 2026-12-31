@@ -1,5 +1,7 @@
 {
  "names": {
+  "unit_vot_infernus_pyreblaster_role": "Short-Range Infantry",
+  "unit_vot_infernus_pyreblaster_description": "• <indent=3%>Effective at short range</indent>\n• <indent=3%>Burns whole squads</indent>\n• <indent=3%>Good versus infantry</indent>",
   "unit_vot_high_kahl_name": "High Kâhl",
   "unit_vot_einhyr_champion_name": "Einhyr Champion",
   "unit_vot_grimnyr_name": "Grimnyr",

@@ -22,8 +22,14 @@
    "donor": "unit_spm_chaplainuniq_default"
   }
  ],
+ "offers": [
+  {"at": "bdg_spm_production1", "like": "unit_spm_intercessor_boltrifle_default", "unit": "unit_spm_infernus_pyreblaster", "price": [340, 0], "time": 15, "marks": true, "rating": 7}
+ ],
+ "drop": {
+  "unit_spm_infernus": ["upg_spm_intercessor_stalkerboltrifle", "upg_spm_intercessor_autoboltrifle", "upg_spm_intercessor_auxgrenade", "upg_spm_intercessorsgt_pwrflame", "upg_spm_intercessorsgt_hmrplasma"]
+ },
  "abilities": {
-  "abi_vot_judged_wanting": { "like": "abi_spm_termcptuniq_offense_debuff", "give": ["unit_spm_intercessor"], "radius": 50, "duration": 10, "cooldown": 45, "stack": false, "buff": {"AllDamage": 0}, "with": [["buff_adm_kastelan_protocol_aegis", "IncomingDamageMultiplier", 0.15]], "auto": "gorkanaut_selfDmgBuff" },
+  "abi_vot_judged_wanting": { "like": "abi_spm_termcptuniq_offense_debuff", "give": ["unit_spm_intercessor", "unit_spm_infernus"], "radius": 50, "duration": 10, "cooldown": 45, "stack": false, "buff": {"AllDamage": 0}, "with": [["buff_adm_kastelan_protocol_aegis", "IncomingDamageMultiplier", 0.15]], "auto": "gorkanaut_selfDmgBuff" },
   "abi_vot_stimm_surge": { "like": "abi_ork_gorkanaut_fire_rate_buff", "give": ["unit_spm_asintercessor"], "without": ["DamageTarget"], "duration": 8, "cooldown": 45, "buff": {"FiringRate": 0}, "with": [["buff_nec_skorpekhlduniq_madness", "AllDamage", 0.2], ["buff_adm_kastelan_protocol_aegis", "IncomingDamageMultiplier", -0.25]] },
   "abi_vot_shattering_blows": { "like": "abi_nec_skorpekhlduniq_auradot_burst", "give": ["unit_spm_bladeguard"], "without": ["TriggerStatusEffect"], "stack": false },
   "abi_vot_steady_aim": { "like": "abi_ork_gorkanaut_fire_rate_buff", "give": ["unit_spm_eliminator"], "without": ["DamageTarget"], "duration": 8, "cooldown": 40, "buff": {"FiringRate": 0}, "with": [["buff_nec_skorpekhlduniq_madness", "AllDamage", 0.3], ["buff_adm_skimarshaluniq_statboost_buff", "ArmorPenetration", 3]], "auto": "allied_target_buff" },
@@ -52,12 +58,7 @@
    "speed": 0.88,
    "cost": 1.12
   },
-  "unit_spm_infernus": {
-   "hp": 1.15,
-   "damage": 1.1,
-   "speed": 0.88,
-   "cost": 1.12
-  },
+  "unit_spm_infernus": { "hp": 1.44, "damage": 2.2, "speed": 0.88, "upkeep": 27.2 },
   "unit_spm_infiltrat": {
    "hp": 1.15,
    "damage": 1.1,

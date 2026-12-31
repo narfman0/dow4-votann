@@ -1,4 +1,5 @@
 {
+ "cards": {"infernus": "hearthkyn_blaster"},
  "models": {
   "hearthkyn": {
    "source": "kit_hearthkyn",

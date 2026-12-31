@@ -39,6 +39,9 @@ skirmish lobby, playing on the Space Marines rules. Single-player skirmish only.
 | Sagitaur (Beamer) | `unit_spm_gladiator_valiant*` |
 | Hekaton Land Fortress | `unit_spm_repulsorexec*` |
 
+**Not in 0.6.0:** Hearthkyn Warriors (Blasters) are on sale, in the Hearthkyn Muster Hall beside the Hearthkyn Warriors: 340 requisition, no power, 15 seconds. They burn whole squads from close by and have nothing to buy; commanders can join them. Up to 0.6.0 no building made
+them. Computer players do not buy them yet. It needs a shared plugin newer than 0.6.0.
+
 ## Abilities
 
 *New in 0.6.0; it needs the shared plugin 0.6.0, so update both together. Tested in matches on 2026-12-30.* The Kin come for the ground and stay on it: they judge an
@@ -49,6 +52,7 @@ numbers, names and texts; their effects and sounds are stock. **New** ones are i
 |---|---|
 | Hearthkyn Salvagers | Weavefield Shroud (unseen from a distance); equipment: Salvage Rights (more Yield) or Medipack (lost members come back) |
 | Hearthkyn Warriors | Gravitic Grenades; **Judged Wanting**: enemies within 50 m take 15 % more damage for 10 s |
+| Hearthkyn Warriors (Blasters) (not in 0.6.0) | Gravitic Grenades; **Judged Wanting** |
 | Cthonian Beserks (Axes) | **Stimm Surge**: +20 % damage and 25 % less damage taken for 8 s; can be traded for Salvagers with jump packs |
 | Hearthkyn Salvagers (Jump Packs) | Jump Packs |
 | Cthonian Beserks (Gauntlets) | **Shattering Blows** (always on): enemies within 15 m take a little damage and lose armour |
