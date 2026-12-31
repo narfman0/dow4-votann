@@ -18,7 +18,7 @@
    "stealth": false
   },
   {
-   "id": "unit_vot_trailmaster",
+   "id": "unit_vot_trailmaster", "boards": false,
    "donor": "unit_spm_chaplainuniq_default"
   }
  ],
@@ -106,7 +106,8 @@
    "damage": 1.365,
    "speed": 1.15,
    "cost": 0.97,
-   "style": "ranged"
+   "style": "ranged",
+   "boards": false
   },
   "unit_spm_dreadnoughtrdm": {
    "hp": 1.05,
@@ -122,19 +123,22 @@
    "hp": 0.9,
    "damage": 1.05,
    "speed": 1.15,
-   "cost": 0.97
+   "cost": 0.97,
+   "transport": {"squads": 1}
   },
   "unit_spm_gladiator_valiant": {
    "hp": 0.9,
    "damage": 1.05,
    "speed": 1.15,
-   "cost": 0.97
+   "cost": 0.97,
+   "transport": {"squads": 1}
   },
   "unit_spm_repulsorexec": {
    "hp": 1.25,
    "damage": 1.1,
    "speed": 0.9,
-   "cost": 1.25
+   "cost": 1.25,
+   "transport": {"squads": 2}
   }
  }
 }
