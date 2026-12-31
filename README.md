@@ -41,7 +41,7 @@ skirmish lobby, playing on the Space Marines rules. Single-player skirmish only.
 
 ## Abilities
 
-*Built, not tested in a match yet and not in a release; it needs a shared plugin newer than 0.4.7.* The Kin come for the ground and stay on it: they judge an
+*Seen in test matches, not in a release yet; it needs a shared plugin newer than 0.4.7.* The Kin come for the ground and stay on it: they judge an
 enemy, then shoot him down together, and what breaks gets repaired. The new abilities are built from abilities of the stock game (all factions) with own
 numbers, names and texts; their effects and sounds are stock. **New** ones are in bold.
 
@@ -63,10 +63,12 @@ numbers, names and texts; their effects and sounds are stock. **New** ones are i
 | High Kâhl | Kindred's Command, Lead from the Front; **High Kâhl's Example** (always on): Kin within 25 m deal 10 % more and take 10 % less damage |
 | Einhyr Champion | Exemplar of the Einhyr; equipment: Weight of Grudges, Emergency Teleport Crest, Fire Overwatch |
 | Grimnyr | Ancestral Wrath; equipment: Ancestral Wrath: Lightning, Storm of the Fane, Fortify, Interface Echo |
-| Brôkhyr Iron-master | Graviton Shot; **Field Repair**: mends a vehicle or building beside him; equipment: **Forge-tuned Guns** (Kin near him attack 25 % faster for 10 s), Mining Charge. He is no longer hidden |
+| Brôkhyr Iron-master | Graviton Shot; **Field Repair**: mends a vehicle or building beside him, but not while he has joined a squad; equipment: **Forge-tuned Guns** (Kin near him attack 25 % faster for 10 s), Mining Charge. He is no longer hidden |
 | Hernkyn Trailmaster | Trail Kinship (always on); equipment: Coil Surge, Outrun and Outgun, Hold the Trail. His bonus for the Pioneers with him counts for guns too |
 
 Upgrades, research, stratagems and abilities have pictures of the pack's own; none of the Space Marines' is left.
+
+![Wargear of Einhyr Champion, Grimnyr, Iron-master and Trailmaster; Hearthkyn Warriors, Steeljack, Hekaton, research](docs/panels.jpg)
 
 ## Buildings
 
@@ -163,4 +165,4 @@ is by KING Art Games.
 - **Known:** muzzle flashes sit where the Space Marine unit's gun would be, so on the Steeljacks they appear about a metre beside the barrel. Some
   weapons dip into the ground in a swing. There is no advisor voice.
 
-Not tested: playing it by hand, voices by ear, stratagem and ability names on screen, saving and loading.
+Not tested: playing it by hand, voices by ear, saving and loading.
