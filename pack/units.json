@@ -35,7 +35,7 @@
   "abi_vot_hit_and_run": { "like": "abi_ork_gorkanaut_fire_rate_buff", "give": ["unit_spm_gladiator"], "without": ["DamageTarget"], "duration": 6, "cooldown": 35, "buff": {"FiringRate": 0}, "with": [["buff_nec_chronomancuniq_timefreeze_bubble_debuff", "MotionSpeed", 0.4], ["buff_adm_kastelan_protocol_aegis", "IncomingDamageMultiplier", -0.25]] },
   "abi_vot_rolling_bastion": { "like": "abi_adm_skimarshaluniq_aurabuff", "give": ["unit_spm_repulsorexec"], "radius": 20, "stack": false, "buff": {"AllDamage": 0, "IncomingDamageMultiplier": -0.1} },
   "abi_vot_high_kahls_example": { "like": "abi_adm_skimarshaluniq_aurabuff", "give": ["unit_spm_primarch_lion"], "radius": 25, "stack": false, "buff": {"AllDamage": 0.1, "IncomingDamageMultiplier": -0.1} },
-  "abi_vot_field_repair": { "like": "abi_adm_datasmith_repair", "give": ["unit_spm_phoboscptuniq"] },
+  "abi_vot_field_repair": { "like": "abi_adm_datasmith_repair", "give": ["unit_spm_phoboscptuniq"], "range": 6 },
   "abi_spm_phoboscptuniq_attach_buff_stealth": { "like": "abi_spm_termcptuniq_battlecry", "radius": 30, "duration": 10, "cooldown": 50, "buff": {"AllDamage": 0}, "with": [["buff_adm_skimarshaluniq_statboost_buff", "FiringRate", 0.25]], "auto": "combat_aoe_buff", "without": ["TriggerStatusEffect", "StopStatusEffect"] },
   "abi_spm_chaplainuniq_attach_buff": { "buff": {"AllDamage": 0}, "with": [["buff_nec_skorpekhlduniq_madness", "AllDamage", 0.3]] },
   "abi_spm_chaplainuniq_charge": { "auto": "general_charge" },
