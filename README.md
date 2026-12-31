@@ -3,7 +3,7 @@
 A faction pack for [DoW4 Factions](https://github.com/narfman0/dow4-factions): **Leagues of Votann** as its own entry in the
 skirmish lobby, playing on the Space Marines rules. Single-player skirmish only.
 
-**Status:** experimental. Its AI won its check matches; nobody has played it by hand yet.
+**Status:** experimental. Its AI won its check matches.
 
 <!-- base -->
 ![Leagues of Votann: units and buildings in the game](docs/base.jpg)
@@ -184,4 +184,4 @@ is by KING Art Games.
 - **Known:** muzzle flashes of the infantry sit where the Space Marine unit's gun would be; Steeljacks and vehicles fire from their own barrels
   since 0.6.0. Some weapons dip into the ground in a swing. There is no advisor voice.
 
-Not tested: playing it by hand, voices by ear. Loading a save works: one made in 0.5.0 loaded in 0.6.0 on 2026-12-31.
+Not tested: voices by ear. Loading a save works: one made in 0.5.0 loaded in 0.6.0 on 2026-12-31.
