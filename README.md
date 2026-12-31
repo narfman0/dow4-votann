@@ -47,7 +47,7 @@ its passengers are thrown out with 40 % less health. Vehicles, walkers, Hernkyn 
 does not load its transports.
 
 **New in 0.7.0:** Hearthkyn Warriors (Blasters) are on sale, in the Hearthkyn Muster Hall beside the Hearthkyn Warriors: 340 requisition, no power, 15 seconds. They burn whole squads from close by and have nothing to buy; commanders can join them. Up to 0.6.0 no building made
-them. Computer players do not buy them yet. It needs the shared plugin 0.7.0.
+them. Computer players buy them too. It needs the shared plugin 0.7.0.
 
 ## Abilities
 
