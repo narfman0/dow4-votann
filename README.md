@@ -68,7 +68,7 @@ numbers, names and texts; their effects and sounds are stock. **New** ones are i
 
 Upgrades, research, stratagems and abilities have pictures of the pack's own; none of the Space Marines' is left.
 
-![Wargear of Einhyr Champion, Grimnyr, Iron-master and Trailmaster; Hearthkyn Warriors, Steeljack, Hekaton, research](docs/panels.jpg)
+![Wargear of Einhyr Champion, Grimnyr, Iron-master, Trailmaster, Hearthkyn Warriors, Steeljack and Hekaton; research](docs/panels.jpg)
 
 ## Buildings
 
@@ -135,13 +135,15 @@ is by KING Art Games.
 
 | | | |
 |---|---|---|
-| ![High Kâhl](docs/units/high_kahl.jpg)<br>High Kâhl | ![Einhyr Champion](docs/units/einhyr_champion.jpg)<br>Einhyr Champion | ![Grimnyr](docs/units/grimnyr.jpg)<br>Grimnyr |
+| ![High Kâhl](docs/units/high_kahl.jpg)<br>High Kâhl | ![Einhyr Champion](docs/units/einhyr_champion_axe.jpg)<br>Einhyr Champion | ![Grimnyr](docs/units/grimnyr.jpg)<br>Grimnyr |
 | ![Brôkhyr Iron-master](docs/units/iron_master.jpg)<br>Brôkhyr Iron-master | ![Hernkyn Trailmaster](docs/units/trailmaster.jpg)<br>Hernkyn Trailmaster | ![Hearthkyn Warriors](docs/units/hearthkyn.jpg)<br>Hearthkyn Warriors |
 | ![Theyn](docs/units/theyn.jpg)<br>Theyn | ![Hearthkyn Warriors (Blasters)](docs/units/hearthkyn_blaster.jpg)<br>Hearthkyn Warriors (Blasters) | ![Hearthkyn Salvagers](docs/units/salvager.jpg)<br>Hearthkyn Salvagers |
 | ![Hearthkyn Rail Rifles](docs/units/hearthkyn_rail.jpg)<br>Hearthkyn Rail Rifles | ![Hearthkyn Salvagers (Jump Packs)](docs/units/salvager_jump.jpg)<br>Hearthkyn Salvagers (Jump Packs) | ![Cthonian Beserks (Axes)](docs/units/beserk.jpg)<br>Cthonian Beserks (Axes) |
 | ![Cthonian Beserks (Gauntlets)](docs/units/beserk_gauntlet.jpg)<br>Cthonian Beserks (Gauntlets) | ![Brôkhyr Thunderkyn](docs/units/thunderkyn.jpg)<br>Brôkhyr Thunderkyn | ![Einhyr Hearthguard](docs/units/hearthguard.jpg)<br>Einhyr Hearthguard |
 | ![Hernkyn Pioneers](docs/units/pioneer.jpg)<br>Hernkyn Pioneers | ![Ironkin Steeljack (Guns)](docs/units/steeljack.jpg)<br>Ironkin Steeljack (Guns) | ![Ironkin Steeljack (Gauntlets)](docs/units/steeljack_gauntlet.jpg)<br>Ironkin Steeljack (Gauntlets) |
 | ![Sagitaur (Autocannon)](docs/units/sagitaur.jpg)<br>Sagitaur (Autocannon) | ![Sagitaur (Beamer)](docs/units/sagitaur_beamer.jpg)<br>Sagitaur (Beamer) | ![Hekaton Land Fortress](docs/units/hekaton.jpg)<br>Hekaton Land Fortress |
+| ![Einhyr Champion: Mass Hammer and Shield](docs/units/einhyr_champion_hammer.jpg)<br>Einhyr Champion: Mass Hammer and Shield | ![Hearthkyn Warriors: Ion Blasters](docs/units/hearthkyn_ion.jpg)<br>Hearthkyn Warriors: Ion Blasters | ![Beserk Leader: Concussion Maul](docs/units/beserk_maul.jpg)<br>Beserk Leader: Concussion Maul |
+| ![Thunderkyn: Heavy Graviton Blast Cannons](docs/units/thunderkyn_heavy.jpg)<br>Thunderkyn: Heavy Graviton Blast Cannons | ![Steeljack: Heavy Volkanite Disintegrator](docs/units/steeljack_disintegrator.jpg)<br>Steeljack: Heavy Volkanite Disintegrator | ![Hekaton: Heavy Magna-rail Cannon](docs/units/hekaton_rail.jpg)<br>Hekaton: Heavy Magna-rail Cannon |
 
 ### Building pictures
 

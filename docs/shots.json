@@ -23,9 +23,9 @@
    "votu-2"
   ],
   [
-   "einhyr_champion",
+   "einhyr_champion_axe",
    "Einhyr Champion",
-   "votu-2"
+   "votwep-readme2"
   ],
   [
    "grimnyr",
@@ -107,6 +107,36 @@
   [
    "hekaton",
    "Hekaton Land Fortress"
+  ],
+  [
+   "einhyr_champion_hammer",
+   "Einhyr Champion: Mass Hammer and Shield",
+   "votwep-readme2"
+  ],
+  [
+   "hearthkyn_ion",
+   "Hearthkyn Warriors: Ion Blasters",
+   "votwep-readme"
+  ],
+  [
+   "beserk_maul",
+   "Beserk Leader: Concussion Maul",
+   "votwep-readme"
+  ],
+  [
+   "thunderkyn_heavy",
+   "Thunderkyn: Heavy Graviton Blast Cannons",
+   "votwep-readme"
+  ],
+  [
+   "steeljack_disintegrator",
+   "Steeljack: Heavy Volkanite Disintegrator",
+   "votwep-readme"
+  ],
+  [
+   "hekaton_rail",
+   "Hekaton: Heavy Magna-rail Cannon",
+   "votwep-readme2"
   ]
  ],
  "buildings": [
