@@ -4,16 +4,16 @@
     {"salvagers": 0.6, "hearthkyn": 1, "blasters": 0.6},
     {"hearthkyn": 1, "blasters": 0.7, "axes": 0.4},
     {"hearthkyn": 1, "blasters": 0.6, "axes": 0.4, "thunderkyn": 0.6},
-    {"hearthkyn": 0.5, "blasters": 0.3, "axes": 0.2, "rail": 1.2, "thunderkyn": 1, "gauntlets": 0.4, "hearthguard": 0.7, "pioneers": 0.3, "steeljack": 0.6},
+    {"hearthkyn": 0.8, "blasters": 0.32, "axes": 0.25, "rail": 1.25, "thunderkyn": 1.25, "gauntlets": 0.2, "hearthguard": 0.56, "pioneers": 0.2, "steeljack": 0.29},
     {"salvagers": 0.15, "hearthkyn": 0.15, "blasters": 0.15, "axes": 0.15, "rail": 0.15, "thunderkyn": 0.15, "gauntlets": 0.15, "hearthguard": 0.15, "pioneers": 0.15, "steeljack": 0.15, "gunjack": 0.15, "sagitaur": 0.15, "hekaton": 0.15},
     {"salvagers": 0.15, "hearthkyn": 0.15, "blasters": 0.15, "axes": 0.15, "rail": 0.15, "thunderkyn": 0.15, "gauntlets": 0.15, "hearthguard": 0.15, "pioneers": 0.15, "steeljack": 0.15, "gunjack": 0.15, "sagitaur": 0.15, "hekaton": 0.15},
     {"salvagers": 0.15, "hearthkyn": 0.15, "blasters": 0.15, "axes": 0.15, "rail": 0.15, "thunderkyn": 0.15, "gauntlets": 0.15, "hearthguard": 0.15, "pioneers": 0.15, "steeljack": 0.15, "gunjack": 0.15, "sagitaur": 0.15, "hekaton": 0.15}
   ],
   "lateFrom": 4,
   "late": {
-    "hearthguard": {"hearthguard": 1.8, "gauntlets": 0.8, "steeljack": 0.8},
-    "hekaton": {"hekaton": 1.6, "sagitaur": 1.2, "hearthkyn": 0.6},
-    "firebase": {"thunderkyn": 1.4, "rail": 1.2, "gunjack": 1.5}
+    "hearthguard": {"hearthguard": 2, "gauntlets": 0.77, "steeljack": 2},
+    "hekaton": {"hekaton": 0.96, "sagitaur": 0.96, "hearthkyn": 0.35},
+    "firebase": {"thunderkyn": 2, "rail": 0.58, "gunjack": 2}
   },
   "army": [[2, 4], [3, 5], [4, 7], [6, 8], [7, 9], [9, 11], [11, 13]],
   "strength": [[10, 18], [14, 24], [20, 38], [34, 54], [52, 82], [82, 130], [130, 200]],
@@ -55,5 +55,20 @@
     "gunjack": {"tier": 2, "units": {"unit_spm_dreadnoughtrdm_onsgatling_default": 1}},
     "sagitaur": {"tier": 2, "units": {"unit_spm_gladiator_reaper_default": 1}},
     "hekaton": {"tier": 2, "units": {"unit_spm_repulsorexec_plasmainci_default": 1}}
+  },
+  "wargear": {
+    "hearthguard": ["upg_spm_terminator_assaultcannon", "upg_spm_terminator_hvyflamer"],
+    "hekaton": ["upg_spm_terminator_assaultcannon", "upg_spm_terminator_hvyflamer"],
+    "firebase": ["upg_spm_eradic_heavymeltarifle", "upg_spm_terminator_assaultcannon", "upg_spm_terminator_hvyflamer"]
+  },
+  "research": {
+    "hearthguard": ["res_spm_veterancy_common_1", "res_spm_resistance_meleedamage_1", "res_spm_advancedprod_damage_1", "res_spm_conquerspeed_1", "res_spm_aoc_boost_1", "res_spm_production2_productionspeed_terminator", "res_spm_walker_toughness_1", "res_spm_production3_xp_buff_1", "res_spm_vehicle_listeningpost_toughness_1", "res_spm_startingunits_armor_1", "res_spm_reservespeed_skipmarker_1", "res_spm_vanguard_armor_1", "res_spm_reserve_slots_1", "res_spm_stealth_strength_1", "res_spm_productionspeed_prod1", "res_spm_redeployment_slots_1", "res_spm_tank_invulsave_1", "res_spm_veterancy_production2_1"],
+    "hekaton": ["res_spm_resistance_meleedamage_1", "res_spm_tank_invulsave_1", "res_spm_conquerspeed_1", "res_spm_veterancy_production2_1", "res_spm_vehicle_listeningpost_toughness_1", "res_spm_veterancy_common_1", "res_spm_advancedprod_damage_1", "res_spm_aoc_boost_1", "res_spm_startingunits_armor_1", "res_spm_reservespeed_skipmarker_1", "res_spm_productionspeed_prod1", "res_spm_reserve_slots_1", "res_spm_redeployment_slots_1", "res_spm_production3_xp_buff_1", "res_spm_walker_toughness_1", "res_spm_production2_productionspeed_terminator", "res_spm_vanguard_armor_1", "res_spm_stealth_strength_1"],
+    "firebase": ["res_spm_advancedprod_damage_1", "res_spm_resistance_meleedamage_1", "res_spm_veterancy_common_1", "res_spm_conquerspeed_1", "res_spm_tank_invulsave_1", "res_spm_aoc_boost_1", "res_spm_walker_toughness_1", "res_spm_veterancy_production2_1", "res_spm_vehicle_listeningpost_toughness_1", "res_spm_production3_xp_buff_1", "res_spm_startingunits_armor_1", "res_spm_reservespeed_skipmarker_1", "res_spm_productionspeed_prod1", "res_spm_reserve_slots_1", "res_spm_redeployment_slots_1", "res_spm_vanguard_armor_1", "res_spm_stealth_strength_1", "res_spm_production2_productionspeed_terminator"]
+  },
+  "stratagems": {
+    "hearthguard": ["strat_spm_buff_veterancy", "strat_spm_attack_orbitalbeam"],
+    "hekaton": ["strat_spm_attack_orbitalbeam", "strat_spm_buff_veterancy"],
+    "firebase": ["strat_spm_buff_veterancy", "strat_spm_attack_orbitalbeam"]
   }
 }
