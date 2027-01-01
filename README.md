@@ -43,8 +43,8 @@ skirmish lobby, playing on the Space Marines rules. Single-player skirmish only.
 
 *New in 0.7.0.* The Sagitaur carries one squad and the Hekaton Land Fortress two squads, commanders on foot included. Select infantry and right-click on the transport to board; its button
 "Unload" lets everybody out. A squad inside keeps its card in the unit bar, grey, and nobody shoots from inside. When the transport is destroyed,
-its passengers are thrown out with 40 % less health. Vehicles, walkers, Hernkyn Pioneers and the Trailmaster stay outside. The computer player
-does not load its transports.
+its passengers are thrown out with 40 % less health. Vehicles, walkers, Hernkyn Pioneers and the Trailmaster stay outside. Since 0.9.0 computer
+players from Medium up use them too: they load fresh squads at the base, drive to the front and let them out about 40 m before the enemy.
 
 **New in 0.7.0:** Hearthkyn Warriors (Blasters) are on sale, in the Hearthkyn Muster Hall beside the Hearthkyn Warriors: 340 requisition, no power, 15 seconds. They burn whole squads from close by and have nothing to buy; commanders can join them. Up to 0.6.0 no building made
 them. Computer players buy them too.
