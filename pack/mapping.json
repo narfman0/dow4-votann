@@ -367,8 +367,8 @@
      ]
     }
    ],
-   "moveSpeed": 3.33,
-   "height": 4.39,
+   "moveSpeed": 4.48,
+   "height": 5.9,
    "muzzle": {
     "eff_L_heavy_onslaught_gatling_cannon": ["barrel", 0.4946, 3.485, 0.6403],
     "eff_R_heavy_onslaught_gatling_cannon": ["barrel", 0.4946, 3.485, 0.6403],
@@ -405,8 +405,8 @@
      ]
     }
    ],
-   "moveSpeed": 3.33,
-   "height": 4.39,
+   "moveSpeed": 4.48,
+   "height": 5.9,
    "muzzle": {
     "eff_L_twin_las_talon": ["gun", 0.4927, 3.666, 1.152],
     "eff_R_twin_las_talon": ["gun", 0.4927, 3.666, 1.152],
@@ -439,8 +439,8 @@
      ]
     }
    ],
-   "moveSpeed": 3.39,
-   "height": 6.2,
+   "moveSpeed": 4.59,
+   "height": 8.4,
    "muzzle": {
     "eff_weapon_macroplasmaincinerator": ["gun", 0.8192, 5.61, 2.165],
     "eff_weapon_twinIcarusIronhailHeavyStubber_L": ["gun", 0.8192, 5.61, 2.165],
@@ -1057,8 +1057,8 @@
      ]
     }
    ],
-   "moveSpeed": 3.39,
-   "height": 6.2,
+   "moveSpeed": 4.59,
+   "height": 8.4,
    "muzzle": {
     "eff_weapon_twinIcarusIronhailHeavyStubber_L": ["gun", 0.8157, 5.713, 3.433],
     "eff_weapon_twinIcarusIronhailHeavyStubber_R": ["gun", 0.8157, 5.713, 3.433],
