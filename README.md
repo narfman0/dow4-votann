@@ -101,6 +101,8 @@ Upgrades, research, stratagems and abilities have pictures of the pack's own; no
 like a forge, two chimneys steam and the lamps beside the gate fill up with the progress; during an upgrade the skylights pulse in cyan; the gate opens with steam and warm light. Looks only,
 the other buildings are as before (`OwnEffects = false` in the plugin's config turns it off).
 
+![Hearthkyn Muster Hall: under construction, making a squad, the gate open for it, during an upgrade](docs/muster-hall.jpg)
+
 **Resource: Yield.** A Kindred fights for what the ground holds: points taken and posts kept fill the ledger, kills hardly do.
 
 ## Squad leaders
