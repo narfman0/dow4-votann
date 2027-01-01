@@ -1,4 +1,6 @@
-"""Seam Tap: drilling derrick over an open pit where the ore seam glows; the drill string turns."""
+"""Seam Tap: drilling derrick over an open pit where the ore seam glows; the drill string turns.
+
+Stage clips (dow4-factions docs/building-doors.md): "build" in the order slab, legs, drill, motor, yard, lamps; "study" turns the vents of the motor cyan and lights four eyes at the braces."""
 from common_votann import *
 
 K = VKit("bld_powernode", seed=17)
@@ -40,12 +42,13 @@ def legs():
     for k in range(4):
         with K.at(face(90 * k, .97, 3.45)):
             K.box((0, -.06, 0), (.5, .16, .42), "plate", 0)
-            K.box((0, -.15, 0), (.26, .04, .20), "glow", 0)
+            study(K, f"eye{k}", (0, -.15, 0), (.28, .05, .24), (0, -.05, 0))
 
 
 def string():
     """Drill string: turns in the pit."""
     K.mover("drill", (0, 0, 0), turns=4, seconds=12)
+    put(K, "drill", .42, .52, move=(0, 0, 4), new=False)
     with K.on("drill"):
         with K.at(T(0, 0, -.12)):
             drill(K, .72, 1.45, "steel", 12, 5)
@@ -65,6 +68,7 @@ def motor():
             if i % 2 == 0:
                 with K.at(T(0, 0, .34)):
                     louvre(K, L * .92, .60, 4, "plate", "hot", .10, glow="glow")
+                    ice(K, f"vent{i}", (0, .06, 0), (L * .74, .05, .48), (0, -.125, 0))
             else:
                 with K.at(T(0, 0, .34), UP):
                     cplate(K, cham(L * .92, .60, .12), .10, "suit", .04)
@@ -99,10 +103,19 @@ def yard():
                 K.box((0, 0, 1.36), (.5, .3, .10), "steel", 0)
 
 
+for name, a in (("lamp_a", .935), ("lamp_b", .955)):
+    light(K, name, a, (0, 0, 1))
+one = lambda c: 0
 with K.at(C):
-    ground(); count(K, "ground")
-    legs(); count(K, "legs")
-    string(); count(K, "string")
-    motor(); count(K, "motor")
-    yard(); count(K, "yard")
+    with lamps(K, "lamp_a"):
+        ground(); count(K, "ground")
+        with pieces(K, "leg", .05, .42, sectors(4, start=45), sink=5.2, dur=.12):
+            legs(); count(K, "legs")
+        string(); count(K, "string")
+    with lamps(K, "lamp_b"):
+        with pieces(K, "motor", .52, .74, lambda c: 0 if c.z < 5.72 else 1 if c.z < 6.15 else 2, out=0, up=2.2, dur=.08):
+            motor(); count(K, "motor")
+        with pieces(K, "yard", .72, .92, sectors(4), out=1.2, up=1.2, dur=.06):
+            yard(); count(K, "yard")
+hidden(K)
 K.finish(tris=(2000, 15000))

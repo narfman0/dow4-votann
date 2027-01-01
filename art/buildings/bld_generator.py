@@ -1,4 +1,6 @@
-"""Core Generator: an upright reactor ring in a heavy cradle, a caged star turning in its middle."""
+"""Core Generator: an upright reactor ring in a heavy cradle, a caged star turning in its middle.
+
+Stage clips (dow4-factions docs/building-doors.md): "build" in the order slab, cradle, ring, star, head, lamps; "study" lights the eyes of the cradle."""
 from common_votann import *
 
 K = VKit("bld_generator", seed=15)
@@ -26,6 +28,7 @@ def cradle():
                 K.prism([(1.55, .75), (2.03, .75), (2.03, 1.28), (1.82, 1.60), (1.55, 1.60)], -.30, .30, "suit", .03)
                 K.prism([(1.62, 2.40), (1.99, 2.40), (1.99, 3.20), (1.62, 3.20)], -.30, .30, "steel", .03)
             bolts(K, [(x, -1.93, z) for x in (-.40, .40) for z in (.75, 1.25)], .06)
+            study(K, f"eye{s}", (0, -1.985, 2.80), (.40, .06, .60), (0, -.05, 0))
             for x in (-1, 1):
                 pipe(K, [(x * .68, -1.55, .36), (x * .68, -1.55, 1.05), (x * .68, -1.15, 1.45), (x * .52, -1.15, 1.95), (x * .30, -1.15, 1.95)], .105, "hot", 8)
                 collar(K, (x * .68, -1.55, .36), (x * .68, -1.55, 1.05), .3, .16)
@@ -43,6 +46,7 @@ def reactor():
     with K.at(T(0, 0, z), UP):
         coil(K, 1.36, .37, 8, "plate", "glow", 3, "steel", start=0, gap=11, accent="suit")
     K.mover("star", (0, 0, z), axis=(0, 1, 0), turns=1, seconds=10)
+    put(K, "star", .56, .64, move=(0, -2, 1), new=False)
     with K.on("star"), K.at(T(0, 0, z)):
         K.ball((0, 0, 0), .46, "glow", 12, 8)
         for M in radial(2):
@@ -75,9 +79,18 @@ def head():
                 stack(K, .20, TOP - 4.62, "plate", 8, ribs=0, bands=1)
 
 
+for name, a in (("lamp_a", .935), ("lamp_b", .955)):
+    light(K, name, a, (0, 0, 1))
+one = lambda c: 0
 with K.at(C):
-    ground(); count(K, "ground")
-    cradle(); count(K, "cradle")
-    reactor(); count(K, "reactor")
-    head(); count(K, "head")
+    with lamps(K, "lamp_a"):
+        ground(); count(K, "ground")
+        with pieces(K, "cradle", .05, .30, lambda c: c.x > 0, sink=3.8, dur=.12):
+            cradle(); count(K, "cradle")
+    with lamps(K, "lamp_b"):
+        with pieces(K, "ring", .30, .58, lambda c: 1 if abs(c.y + .02) < .2 else 2 if c.y > 0 else 0, out=1.6, up=1.2, dur=.09, order=lambda c, p: (c != 1, c)):
+            reactor(); count(K, "reactor")
+        with pieces(K, "head", .64, .88, lambda c: 0 if c.z < 4.66 else 1 + int(c.x > -.45) + int(c.x > .2), out=.3, up=1.6, dur=.07):
+            head(); count(K, "head")
+hidden(K)
 K.finish(tris=(2000, 15000))

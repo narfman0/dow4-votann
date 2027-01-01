@@ -1,5 +1,8 @@
 """Bulwark Emplacement: battered eight-sided bunker with firing slits; a low armoured turret with two heavy guns on top. It has a
-yaw and a pitch bone of its own (bone_aim_horiz, bone_aim_vert); the guns look to -y."""
+yaw and a pitch bone of its own (bone_aim_horiz, bone_aim_vert); the guns look to -y.
+
+Stage clips (dow4-factions docs/building-doors.md): "build" in the order slab, walls, deck, turret, guns, lamps; "study" lights the eyes at the spurs."""
+from math import hypot
 from common_votann import *
 
 CX, CY = .075, .085
@@ -39,6 +42,8 @@ def bunker():
         with K.at(M, SIDE):
             K.prism([(-1.2, .1), (.10, .1), (.10, .80), (-.12, 1.05), (-.95, 2.62), (-1.2, 2.62)], -.36, .36, "plate", .07)
             K.prism([(-.75, 1.30), (-.17, 1.30), (-.72, 2.34), (-1.0, 2.34)], -.22, .22, "suit", .03)
+        with K.at(M):
+            study(K, f"eye{i}", (0, -.115, .56), (.44, .06, .22), (0, -.05, 0))
     with K.at(face(180, 3.55)):                                  # door at the back
         with K.at(T(0, .22, .30)):
             gate(K, 1.05, 1.30, .34, "suit", t=.24, shut=.12)
@@ -108,11 +113,19 @@ def guns():
                         hoop(K, .10, .155, -.05, .05, "glow", 8, 0, 22.5)
 
 
+for name, a in (("lamp_a", .935), ("lamp_b", .955)):
+    light(K, name, a, (0, 0, 1))
+one = lambda c: 0
 with K.at(T(CX, CY, 0)):
-    bunker(); count(K, "bunker")
-    deck(); count(K, "deck")
+    with lamps(K, "lamp_a"), pieces(K, "wall", .0, .46, lambda c: (-1, 0) if hypot(c.x - CX, c.y - CY) < .8 and c.z < 2.4 else (c.z > 1.45, sectors(8)(c)[1]), out=1.3, up=.8, dur=.06):
+        bunker(); count(K, "bunker")
+    with lamps(K, "lamp_b"), pieces(K, "deck", .46, .66, lambda c: 9 if hypot(c.x - CX, c.y - CY) < .9 else sectors(4, start=45)(c)[1], out=.8, up=1.4, dur=.06, order=lambda c, p: (c != 9, c)):
+        deck(); count(K, "deck")
+    put(K, "bone_aim_horiz", .67, .77, move=(0, 0, 2.4), new=False)
+    put(K, "bone_aim_vert", .80, .90, move=(0, -2.0, .3), new=False)
     with K.on("bone_aim_horiz"):
         turret(); count(K, "turret")
     with K.on("bone_aim_vert"):
         guns(); count(K, "guns")
+hidden(K)
 K.finish(tris=(2000, 25000))

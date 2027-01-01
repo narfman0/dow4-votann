@@ -1,8 +1,11 @@
-"""Sentry Gun: sunken eight-sided armour ring with an ammunition block; a twin heavy gun turns in it on the stand-in's bones and
-looks to +y as that one does."""
+"""Sentry Gun: sunken eight-sided armour ring with an ammunition block; a twin heavy gun turns in it on bones of its own and
+looks to +y as the stand-in's does ("front": 180 in the mapping).
+
+Stage clips (dow4-factions docs/building-doors.md): "build" in the order ring, block, gun carriage, barrels, lamps; "study" lights the ammunition block."""
+from math import hypot
 from common_votann import *
 
-K = VKit("bld_turret", seed=19)
+K = VKit("bld_turret", seed=19, guns=((0, 0, .64), (-.03, -.32, 1.36)), sway=14)
 TOP = K.hi.z
 
 
@@ -85,10 +88,22 @@ def guns():
             K.box((0, .10, .04), (.30, .05, .12), "cyan", 0)
 
 
-ring(); count(K, "ring")
-block(); count(K, "block")
-with K.on("bone_idle"), K.at(scale(1.18, 1.18, 1.0)):
+for name, a in (("lamp_a", .935), ("lamp_b", .955)):
+    light(K, name, a, (0, 0, 1))
+one = lambda c: 0
+with lamps(K, "lamp_a"):
+    with pieces(K, "ring", .0, .40, lambda c: 9 if hypot(c.x, c.y) < .6 else sectors(8)(c)[1], out=1.0, up=.9, dur=.06, order=lambda c, p: (c != 9, -p.y)):
+        ring(); count(K, "ring")
+    with pieces(K, "block", .40, .54, lambda c: c.z > .7, out=1.0, up=1.2, dur=.07):
+        block(); count(K, "block")
+        with K.at(T(-3.35, 0, .55)):
+            study(K, "eye0", (0, -1.14, 0), (.62, .06, .20), (0, -.05, 0))
+            study(K, "eye1", (0, 1.14, 0), (.62, .06, .20), (0, .05, 0))
+put(K, "bone_aim_horiz", .56, .68, move=(0, 0, 1.6), new=False)
+put(K, "bone_aim_vert", .72, .84, move=(0, 1.3, .5), new=False)
+with K.on("bone_aim_horiz"), K.at(scale(1.18, 1.18, 1.0)):
     body(); count(K, "body")
 with K.on("bone_aim_vert"):
     guns(); count(K, "guns")
+hidden(K)
 K.finish(tris=(2000, 25000))

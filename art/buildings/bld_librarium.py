@@ -1,4 +1,8 @@
-"""Fane of the Ancestors: six leaning piers round a shining memory core, on a stepped hexagon; the sign of the hold floats over it."""
+"""Fane of the Ancestors: six leaning piers round a shining memory core, on a stepped hexagon; the sign of the hold floats over it.
+
+Stage clips (dow4-factions docs/building-doors.md): "build" in the order slab, shrine, piers, core, crown, sign, lamps; "study" lights the tall windows and
+sends two rings up and down the memory core."""
+from math import hypot
 from common_votann import *
 
 K = VKit("bld_librarium", seed=11)
@@ -33,7 +37,8 @@ def shrine():
             else:                                                # tall window with script bars
                 with K.at(T(0, 0, 1.78), UP):
                     frame(K, cham(1.30, 3.1, .34), cham(.86, 2.66, .22), -.06, .26, "plate", .07)
-                K.box((0, .03, 1.78), (.88, .08, 2.68), "cyan", 0)
+                K.box((0, .03, 1.78), (.88, .08, 2.68), "glass", 0)
+                ice(K, f"window{i}", (0, .04, 1.78), (.84, .05, 2.60), (0, -.075, 0), 3.4)
                 for z in range(6):
                     K.box((0, -.09, .66 + z * .45), (.90, .12, .09), "deep", 0)
                 K.box((0, -.10, 1.78), (.10, .16, 2.6), "bone", 0)
@@ -70,8 +75,18 @@ def core():
         hoop(K, .78, 1.0, z - .07, z + .07, "steel", 12, 0, 15)
     for z, t, n in ((8.0, 1, "ring1"),):
         K.mover(n, (0, 0, z), turns=t, seconds=20)
+        put(K, n, .56, .61, move=(0, 0, 3), new=False)
         with K.on(n), K.at(T(0, 0, z)):
             coil(K, 1.24, .17, 6, "plate", "cyan", 3, "bone", gap=14)
+
+
+def scan():
+    for k, z in enumerate((6.55, 9.45)):                         # they read the core while something is studied
+        K.part(f"scan{k}", (0, 0, z))
+        s = 1 - 2 * k
+        K.key("study", f"scan{k}", *[(t, dict(move=(0, 0, s * m), size=(1.32, 1.32, 1))) for t, m in ((0, 0), (1.6, 1.9), (3.2, 0))])
+        with K.on(f"scan{k}"), K.at(T(0, 0, z)):
+            hoop(K, .84, .96, -.05, .05, "cyan", 12, 0, 15)
 
 
 def crown():
@@ -90,6 +105,7 @@ def crown():
     # the sign of the hold, floating
     h, m = 2.10, TOP - 1.10
     K.mover("sign", (0, 0, m), turns=1, bob=.16, seconds=20)
+    put(K, "sign", .90, .935, move=(0, 0, 1.5), new=False)
     with K.on("sign"), K.at(T(0, 0, m)):
         with K.at(UP):
             hoop(K, .84, 1.10, -.15, .15, "bone", 6, .05, 90)
@@ -100,10 +116,21 @@ def crown():
         K.revolve([(.01, -.62), (.20, -.40), (.01, -.18)], "cyan", 4, caps=False)
 
 
+for name, a in (("lamp_a", .935), ("lamp_b", .955)):
+    light(K, name, a, (0, 0, 1))
+one = lambda c: 0
 with K.at(C):
-    ground(); count(K, "ground")
-    shrine(); count(K, "shrine")
-    piers(); count(K, "piers")
-    core(); count(K, "core")
-    crown(); count(K, "crown")
+    with lamps(K, "lamp_a"):
+        ground(); count(K, "ground")
+        with pieces(K, "shrine", .04, .32, sectors(6, (4.4,)), out=1.2, up=1.0, dur=.06):
+            shrine(); count(K, "shrine")
+    with lamps(K, "lamp_b"):
+        with pieces(K, "pier", .28, .52, sectors(6, start=-30), sink=10.4, dur=.10):
+            piers(); count(K, "piers")
+        with pieces(K, "core", .50, .57, one, up=3, dur=.07):
+            core(); count(K, "core")
+        scan()
+        with pieces(K, "crown", .60, .86, lambda c: (c.z > 10.9, 9) if hypot(c.x, c.y) < 1.2 else (c.z > 10.9, sectors(6)(c)[1]), out=1.2, up=1.6, dur=.06):
+            crown(); count(K, "crown")
+hidden(K)
 K.finish(tris=(2000, 45000))

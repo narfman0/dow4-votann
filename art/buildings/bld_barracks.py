@@ -390,7 +390,6 @@ def sides():
                     K.revolve([(.17, .0), (.17, .10), (.10, .16)], "steel", 6)
 
 
-K.mat("glass", (66, 50, 42), high=(112, 88, 74), rough=.25, bump=0, wear=.5)        # skylights when nothing is made
 with K.at(C):
     for name, a in (("lamp_tower", .935), ("lamp_wall", .95), ("lamp_hall", .96), ("lamp_gate", .965)):
         light(name, a, (0, 0, 1.2))

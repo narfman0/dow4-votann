@@ -1,4 +1,8 @@
-"""Prospect Marker: survey pylon over a drill shaft. Tier 2 and 3 are tier 1 on a longer shaft, with guns and more armour."""
+"""Prospect Marker: survey pylon over a drill shaft. Tier 2 and 3 are tier 1 on a longer shaft, with guns and more armour.
+
+Stage clips (dow4-factions docs/building-doors.md): "build" in the order footing, shaft, guns, head, ring, stone, lamps; "study" (the next tier) lights the
+panes in the collar under the ring."""
+from math import hypot
 from common_votann import *
 
 RISE = {1: 0.0, 2: 1.245, 3: 2.49}
@@ -7,10 +11,24 @@ Z0 = .11
 
 def post(K, tier):
     up = RISE[tier]
-    footing(K, tier)
-    count(K, "footing")
-    shaft(K, tier, up)
-    count(K, "shaft")
+    for name, a in (("lamp_a", .935), ("lamp_b", .955)):
+        light(K, name, a, (0, 0, 1))
+    with lamps(K, "lamp_a"):
+        with pieces(K, "foot", .0, .28, lambda c: 9 if hypot(c.x, c.y) < .5 else sectors(4, start=45)(c)[1], out=.8, up=.8, dur=.06, order=lambda c, p: (c != 9, c)):
+            footing(K, tier)
+            count(K, "footing")
+        with pieces(K, "shaft", .26, .46, lambda c: 0, sink=2.9 + up, dur=.20):
+            shaft(K, tier, up)
+            count(K, "shaft")
+        with pieces(K, "gun", .46, .66, lambda c: (c.z > 2.9, sectors(4)(c)[1] if hypot(c.x, c.y) > .6 else 9), out=.9, up=.5, dur=.05):
+            guns(K, tier)
+    with lamps(K, "lamp_b"), pieces(K, "head", .64, .82, lambda c: sum(c.z - up > z for z in (2.82, 3.40)), out=0, up=1.1, dur=.06):
+        head(K, tier, 2.30 + up)
+        count(K, "head")
+    hidden(K)
+
+
+def guns(K, tier):
     if tier > 1:
         gunring(K, 2.02 if tier == 2 else 1.92, 2)
     if tier > 2:
@@ -22,8 +40,6 @@ def post(K, tier):
                 K.box((0, .10, .16), (.34, .40, .5), "deep", 0)
                 stack(K, .125, {2: 1.75, 3: 2.35}[tier], "plate", 8, ribs=0, bands=2)
     count(K, "guns")
-    head(K, tier, 2.30 + up)
-    count(K, "head")
 
 
 def footing(K, tier):
@@ -149,7 +165,9 @@ def head(K, tier, z):
     for i, (M, L) in enumerate(edges(A, z + .48)):
         with K.at(M):
             if i % 2 == 0:
-                slits(K, L * .92, .26, 3, "cyan", "steel", d=.09)
+                slits(K, L * .92, .26, 3, "cyan" if i % 4 == 0 else "glass", "steel", d=.09)
+                if i % 4:
+                    ice(K, f"eye{i}", (0, .04, 0), (L * .84, .04, .20), (0, -.075, 0))
             else:
                 with K.at(UP):
                     cplate(K, cham(L * .94, .27, .06), .08, "plate", .03)
@@ -160,6 +178,7 @@ def head(K, tier, z):
     K.revolve([(.62, z + .82), (.62, z + .92), (.40, z + 1.02), (.34, z + 1.02), (.30, z + 1.20)], "deep", 8, start=22.5)
     zr = z + 1.14
     K.mover("ring", (0, 0, zr), turns=1, seconds=16)
+    put(K, "ring", .82, .88, move=(0, 0, 1.3), new=False)
     with K.on("ring"), K.at(T(0, 0, zr)):
         coil(K, .80, .105, 6, "plate", "cyan", 3, "bone", gap=12)
         for M in radial(3):
@@ -177,6 +196,7 @@ def head(K, tier, z):
         with K.at(rz(a), SIDE):
             K.prism([(.08, zc + .06), (.30, zc + .06), (.36, zc + .16), (.36, top - .22), (.22, top - .02), (.16, top - .02), (.25, top - .28), (.25, zc + .22), (.08, zc + .16)], -.035, .035, "bone", 0)
     K.mover("stone", (0, 0, zc + .3), turns=1, bob=.05, seconds=16)
+    put(K, "stone", .89, .93, move=(0, 0, 1.0), new=False)
     with K.on("stone"):
         m = (zc + .17 + top) / 2
         K.revolve([(.004, zc + .20), (.115, m - .06), (.115, m + .02), (.004, top - .03)], "cyan", 6, caps=False)

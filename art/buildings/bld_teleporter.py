@@ -1,4 +1,7 @@
-"""Teleport Crest Array: eight claw-shaped crests round a shining pad; they carry a fixed ring, a second ring turns inside it."""
+"""Teleport Crest Array: eight claw-shaped crests round a shining pad; they carry a fixed ring, a second ring turns inside it.
+
+Stage clips (dow4-factions docs/building-doors.md): "build" in the order slab, approaches, crests, ring, inner ring, lamps; "work" and "study" draw rings of light
+up from the pad into the turning ring."""
 from common_votann import *
 
 K = VKit("bld_teleporter", seed=13)
@@ -78,8 +81,9 @@ def claws():
 def rings():
     z = 3.05
     with K.at(T(0, 0, z)):
-        coil(K, 3.98, .27, 16, "plate", "cyan", 2, "steel", start=11.25, gap=5)
+        coil.__wrapped__(K, 3.98, .27, 16, "plate", "cyan", 2, "steel", start=11.25, gap=5)
     K.mover("inner", (0, 0, z), turns=1, seconds=24)
+    put(K, "inner", .74, .82, move=(0, 0, 3), new=False)
     with K.on("inner"), K.at(T(0, 0, z + .02)):
         coil(K, 3.05, .19, 12, "steel", "cyan", 2, "bone", gap=8, accent="suit")
         for M in radial(4):                                      # inner crests that point at the pad
@@ -88,9 +92,30 @@ def rings():
                 K.prism([(2.12, -.56), (1.98, -.50), (1.72, -.86)], -.06, .06, "cyan", 0)
 
 
+def beam():
+    for k in range(3):                                           # under the pad when idle
+        K.part(f"beam{k}", (0, 0, .7))
+        for clip, secs in (("work", 1.2), ("study", 3.0)):
+            f = lambda u: dict(move=(0, 0, .35 + 2.3 * u), size=(1.25 - .55 * u, 1.25 - .55 * u, 1 if u < .98 else NO))
+            a = k / 3
+            K.key(clip, f"beam{k}", (0, f(a)), ((1 - a) * secs - .04, f(.99)), ((1 - a) * secs, dict(move=(0, 0, -.1), size=NO)), ((1 - a) * secs + .04, f(0)), (secs + .08, f(a)), ease=False)
+        with K.on(f"beam{k}"), K.at(T(0, 0, .7)):
+            hoop(K, 1.50, 1.66, -.05, .05, "cyan", 24)
+
+
+for name, a in (("lamp_a", .935), ("lamp_b", .955)):
+    light(K, name, a, (0, 0, 1))
+one = lambda c: 0
 with K.at(C):
-    ground(); count(K, "ground")
-    approaches(); count(K, "approaches")
-    claws(); count(K, "claws")
-    rings(); count(K, "rings")
+    with lamps(K, "lamp_a"):
+        ground(); count(K, "ground")
+        with pieces(K, "way", .05, .20, lambda c: (c.y < 0, c.x > 0), out=1.5, up=1.5, dur=.06):
+            approaches(); count(K, "approaches")
+    with lamps(K, "lamp_b"):
+        with pieces(K, "claw", .18, .58, sectors(8, start=22.5), sink=K.hi.z + .2, dur=.10):
+            claws(); count(K, "claws")
+        with pieces(K, "ring", .58, .74, sectors(4), out=2.5, up=2, dur=.08):
+            rings(); count(K, "rings")
+    beam()
+hidden(K)
 K.finish(tris=(2000, 45000))

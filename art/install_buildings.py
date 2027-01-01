@@ -11,17 +11,25 @@ OLD=<folder with earlier .tyrm files>: also prints box and ground level against 
 import gzip, json, os, shutil, struct, subprocess, sys
 import numpy as np
 HERE = os.path.dirname(os.path.abspath(__file__)); REPO = os.path.dirname(HERE)
-TOOLS = os.environ.get("TOOLS", os.path.expanduser("~/workspace/dow4-factions-votann/tools")); sys.path.insert(0, TOOLS)
+TOOLS = os.environ.get("TOOLS", os.path.expanduser("~/workspace/dow4-factions/tools")); sys.path.insert(0, TOOLS)
 import pack_models, pack_paint  # noqa: E402
 
 GUN = {"yaw": "bone_aim_horiz", "pitch": ["bone_aim_vert"]}
-B = {"bld_hq": {"height": 23.8}, "bld_barracks": {"height": 6.85, "stages": {"build": "build", "door": "door", "make": "make", "work": "work", "study": "study", "pace": [4, 0.4]}},
-     "bld_machine_shrine": {"height": 20.75}, "bld_hall": {"height": 14.0},
-     "bld_librarium": {"height": 20.5}, "bld_teleporter": {"height": 16.4}, "bld_listening_post": {"height": 6.5},
-     "bld_listening_post_2": {"height": 8.5}, "bld_listening_post_3": {"height": 10.5}, "bld_generator": {"height": 8.35},
-     "bld_powernode": {"height": 11.55},
-     "bld_turret": {"height": 2.9, "idle": ["idle_1"], "aim": [dict(GUN, front=180)]},      # its gun is modelled looking backwards
-     "bld_bunker": {"height": 10.3, "aim": [GUN]}}
+
+
+def stages(**k):
+    return {"stages": {"build": "build", **k}}
+
+
+DOOR = dict(make="make", work="work", study="study", pace=[4, 0.4])
+STILL = stages(study="study", pace=[1, 1])
+B = {"bld_hq": {"height": 23.8, **stages(door="door", **DOOR)}, "bld_barracks": {"height": 6.85, **stages(door="door", **DOOR)},
+     "bld_machine_shrine": {"height": 23.32, **stages(door="door", lift=1.1, **DOOR)}, "bld_hall": {"height": 14.0, **stages(door="door", **DOOR)},
+     "bld_librarium": {"height": 20.5, **stages(study="study", pace=[1, 3])}, "bld_teleporter": {"height": 16.4, **stages(work="work", study="study", pace=[4, 2])},
+     "bld_listening_post": {"height": 6.5, **STILL}, "bld_listening_post_2": {"height": 8.5, **STILL}, "bld_listening_post_3": {"height": 10.5, **STILL},
+     "bld_generator": {"height": 8.35, **stages(study="study", pace=[3, 0.4])}, "bld_powernode": {"height": 11.55, **STILL},
+     "bld_turret": {"height": 2.9, "idle": ["idle_1"], "aim": [dict(GUN, front=180)], **STILL},      # its gun is modelled looking backwards
+     "bld_bunker": {"height": 10.3, "aim": [GUN], **STILL}}
 KEYS = {"bdg_vot_listeningpost_s2*": "bld_listening_post_2", "bdg_vot_listeningpost_s3*": "bld_listening_post_3"}
 
 
@@ -57,13 +65,17 @@ def main():
         if m not in ok: print(m, "left out:", pack_models.remade(REPO, m)[1])
     mp = f"{REPO}/pack/mapping.json"; M = json.load(open(mp, encoding="utf-8"))
     for m in ok:
-        M["models"][m] = {"source": m, "idle": ["idle"], **B[m]}
-    U = {}
+        e = {"source": m, "idle": ["idle"], **B[m]}
+        if M["models"].get(m) != e:
+            M["models"][m] = e
+    U, units = {}, list(M["units"])
     for k, v in M["units"].items():
         if k in KEYS: continue
         U[k] = v
         if k == "bdg_vot_listeningpost*": U.update({a: b for a, b in KEYS.items() if b in M["models"]})
-    M["units"] = U; save(mp, M)
+    M["units"] = U
+    if list(U) != units or M != json.load(open(mp, encoding="utf-8")):      # (else the file keeps its layout)
+        save(mp, M)
     acc = pack_models.accepted(REPO) | set(ok)
     with open(f"{REPO}/out/remake/accepted.txt", "w") as f:
         f.write("# own buildings; tools/pack_models.py builds these from out/remake/<name>/<name>.glb\n" + "\n".join(m for m in B if m in acc) + "\n")

@@ -589,7 +589,8 @@
    "idle": [
     "idle"
    ],
-   "height": 23.8
+   "height": 23.8,
+   "stages": {"build": "build", "door": "door", "make": "make", "work": "work", "study": "study", "pace": [4, 0.4]}
   },
   "bld_barracks": {
    "source": "bld_barracks",
@@ -604,49 +605,56 @@
    "idle": [
     "idle"
    ],
-   "height": 20.75
+   "height": 23.32,
+   "stages": {"build": "build", "door": "door", "lift": 1.1, "make": "make", "work": "work", "study": "study", "pace": [4, 0.4]}
   },
   "bld_hall": {
    "source": "bld_hall",
    "idle": [
     "idle"
    ],
-   "height": 14.0
+   "height": 14.0,
+   "stages": {"build": "build", "door": "door", "make": "make", "work": "work", "study": "study", "pace": [4, 0.4]}
   },
   "bld_librarium": {
    "source": "bld_librarium",
    "idle": [
     "idle"
    ],
-   "height": 20.5
+   "height": 20.5,
+   "stages": {"build": "build", "study": "study", "pace": [1, 3]}
   },
   "bld_teleporter": {
    "source": "bld_teleporter",
    "idle": [
     "idle"
    ],
-   "height": 16.4
+   "height": 16.4,
+   "stages": {"build": "build", "work": "work", "study": "study", "pace": [4, 2]}
   },
   "bld_listening_post": {
    "source": "bld_listening_post",
    "idle": [
     "idle"
    ],
-   "height": 6.5
+   "height": 6.5,
+   "stages": {"build": "build", "study": "study", "pace": [1, 1]}
   },
   "bld_generator": {
    "source": "bld_generator",
    "idle": [
     "idle"
    ],
-   "height": 8.35
+   "height": 8.35,
+   "stages": {"build": "build", "study": "study", "pace": [3, 0.4]}
   },
   "bld_powernode": {
    "source": "bld_powernode",
    "idle": [
     "idle"
    ],
-   "height": 11.55
+   "height": 11.55,
+   "stages": {"build": "build", "study": "study", "pace": [1, 1]}
   },
   "bld_turret": {
    "source": "bld_turret",
@@ -654,6 +662,7 @@
     "idle_1"
    ],
    "height": 2.9,
+   "stages": {"build": "build", "study": "study", "pace": [1, 1]},
    "aim": [
     {
      "yaw": "bone_aim_horiz",
@@ -670,6 +679,7 @@
     "idle"
    ],
    "height": 10.3,
+   "stages": {"build": "build", "study": "study", "pace": [1, 1]},
    "aim": [
     {
      "yaw": "bone_aim_horiz",
@@ -758,14 +768,16 @@
    "idle": [
     "idle"
    ],
-   "height": 8.5
+   "height": 8.5,
+   "stages": {"build": "build", "study": "study", "pace": [1, 1]}
   },
   "bld_listening_post_3": {
    "source": "bld_listening_post_3",
    "idle": [
     "idle"
    ],
-   "height": 10.5
+   "height": 10.5,
+   "stages": {"build": "build", "study": "study", "pace": [1, 1]}
   },
   "einhyr_champion_axe": {
    "source": "kit_einhyr_champion_axe",

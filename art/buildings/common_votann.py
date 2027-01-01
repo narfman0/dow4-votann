@@ -15,10 +15,10 @@ SOURCE = "inquisition"                                        # whose models giv
 
 class VKit(Kit):
     """Kit on the box of a stand-in. like = the stand-in (default: the same name); tall = factor on its height;
-    guns = (yaw pivot, pitch pivot): own aim bones for a building whose stand-in has none."""
+    guns = (yaw pivot, pitch pivot): own aim bones for a building whose stand-in has none; box = ((low), (high)) of its own instead of the stand-in's."""
     lod = .30
 
-    def __init__(self, model, like=None, tall=1.0, seed=1, guns=None, sway=0):
+    def __init__(self, model, like=None, tall=1.0, seed=1, guns=None, sway=0, box=None):
         self.race, self.model, like = "votann", model, like or model
         self.repo = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))       # out/remake/ of whichever checkout it was copied to
         self.out = f"{self.repo}/out/remake/{model}"
@@ -34,6 +34,8 @@ class VKit(Kit):
         self._read_old()
         self.repo, self.model = home, model
         self.hi.z = self.lo.z + (self.hi.z - self.lo.z) * tall
+        if box:
+            self.lo, self.hi = Vector(box[0]), Vector(box[1])
         self.size, self.mid = self.hi - self.lo, (self.lo + self.hi) / 2
         self.mats, self.mat_index = [], {}
         self.bm = bmesh.new()
@@ -41,7 +43,9 @@ class VKit(Kit):
         self.bones = ["remake_static"]
         self._bone, self._m = 0, Matrix()
         self.movers, self.childs, self.stages = {}, {}, {}
+        self._split, self._cell, self._lamp = None, None, None
         if guns:
+            self.aim = []
             self.mover("bone_aim_horiz", guns[0], sway=sway, seconds=14)
             self.mover("bone_aim_vert", guns[1], seconds=14)
             self.childs["bone_aim_vert"] = "bone_aim_horiz"
@@ -61,6 +65,240 @@ class VKit(Kit):
 
     def box(self, c, size, mat, bevel=.03, rot=None, seg=1, taper=1.0):
         super().box(c, size, mat, 0 if min(size) < self.lod else bevel, rot, seg, taper)
+
+    def emit(self, verts, faces, mat, smooth=True):
+        """Fixed parts go to the piece of the building they belong to (pieces()), what shines among them to the lamps of the moment (lamps())."""
+        name = self.bones[self._bone]
+        if name != "remake_static" and not name.startswith("piece_"):
+            return super().emit(verts, faces, mat, smooth)
+        kinds = {mat} if isinstance(mat, str) else set(mat)
+        if self._lamp and kinds & LIT:
+            if kinds <= LIT:
+                with self.on(self._lamp):
+                    return super().emit(verts, faces, mat, smooth)
+            m = sum((Vector(v) for v in verts), Vector()) / len(verts)         # part of a solid shines: those faces by themselves, a hair smaller, so that no corner is shared
+            a = [i for i in range(len(faces)) if mat[i] in LIT]
+            with self.on(self._lamp):
+                super().emit([m + (Vector(v) - m) * .9995 for v in verts], [faces[i] for i in a], [mat[i] for i in a], smooth)
+            b = [i for i in range(len(faces)) if mat[i] not in LIT]
+            faces, mat = [faces[i] for i in b], [mat[i] for i in b]
+        if self._split is None:
+            return super().emit(verts, faces, mat, smooth)
+        cell = self._cell[0] if self._cell else None
+        if cell is None:
+            c = sum((self._m @ Vector(v) for v in verts), Vector()) / len(verts)
+            cell = self._split["cell"](c)
+            if self._cell:
+                self._cell[0] = cell
+            if cell not in self._split["had"]:
+                self._split["had"][cell] = c
+                self.movers[f"{self._split['name']}{len(self._split['had']) - 1}"] = dict(pivot=c, axis=Vector((0, 0, 1)), turns=0, bob=0.0, sway=0.0, seconds=0.0)
+        with self.on(f"{self._split['name']}{list(self._split['had']).index(cell)}"):
+            super().emit(verts, faces, mat, smooth)
+
+    # loose points no face uses any more (a solid whose shining faces went to the lamps) would set the size
+    def finish(self, *a, **k):
+        bmesh.ops.delete(self.bm, geom=[v for v in self.bm.verts if not v.link_faces], context="VERTS")
+        for v in self.bm.verts:                                  # the lowest point sets the size in the game
+            v.co.z = max(v.co.z, self.lo.z)
+        super().finish(*a, **k)
+
+
+# ---- going up, at work: stage clips (dow4-factions docs/building-doors.md) -----------------------------------------------------------
+BT = 12.0                                                     # seconds of the clip "build"; all times below are shares of the construction
+NO = .001
+LIT = {"glow", "white", "cyan", "forge"}
+
+
+def whole(fn):
+    """What this function makes belongs to one piece of the building, the one its first solid falls to."""
+    def f(K, *a, **k):
+        if getattr(K, "_split", None) is None or K._cell:
+            return fn(K, *a, **k)
+        K._cell = [None]
+        try:
+            return fn(K, *a, **k)
+        finally:
+            K._cell = None
+    f.__wrapped__ = fn
+    return f
+
+
+def rise(K, name, a, b, depth, pivot=(0, 0, 0), new=True):
+    """Comes up out of the ground."""
+    if new:
+        K.part(name, pivot)
+    with K.at(K._m.inverted()):
+        K.key("build", name, (0, dict(move=(0, 0, -depth))), (a * BT, dict(move=(0, 0, -depth))), (b * BT, {}))
+    return K.on(name)
+
+
+def put(K, name, a, b, pivot=(0, 0, 0), move=(0, 0, 2.0), turn=0, axis=(0, 1, 0), new=True):
+    """Appears beside its place and is set down. new=False: a mover or door leaf that is there already."""
+    if new:
+        K.part(name, pivot)
+    K.key("build", name, (0, dict(move=move, size=NO)), (a * BT, dict(move=move, size=NO)), (a * BT + .14, dict(move=move, turn=turn, axis=axis)), (b * BT, {}))
+    return K.on(name)
+
+
+def light(K, name, a, pivot=(0, 0, 0)):
+    """A group of lamps, there from one moment to the next."""
+    K.part(name, pivot)
+    K.key("build", name, (0, dict(size=NO)), (a * BT, dict(size=NO)), (a * BT + .05, {}))
+
+
+@contextmanager
+def lamps(K, name):
+    """What shines on the fixed parts built inside hangs on this group of lamps (light()), which comes on last."""
+    K._lamp, old = name, K._lamp
+    yield
+    K._lamp = old
+
+
+def sectors(n=8, zs=(), start=0.0, mid=(0, 0)):
+    """Pieces by direction from the middle (n of them, the first round -y) and by height (cuts zs)."""
+    def cell(c):
+        a = degrees(atan2(c.x - mid[0], -(c.y - mid[1]))) - start
+        return sum(c.z > z for z in zs), int(round(a / (360 / n))) % n
+    return cell
+
+
+@contextmanager
+def pieces(K, name, a, b, cell, out=1.5, up=1.5, dur=.05, order=None, mid=(0, 0), sink=None):
+    """The fixed parts built inside go up in pieces: cell(centre in the world) names the piece a solid belongs to. They are set down one after the other from a to b,
+    each in dur, from the back to the front and from the bottom up (or by order(cell, centre)), coming from outside (out) and above (up); sink = they rise that far instead."""
+    old, K._split = K._split, dict(name=f"piece_{name}", cell=cell, had={})
+    yield
+    had, K._split = K._split["had"], old
+    order = order or (lambda c, p: (c[0] if isinstance(c, tuple) else 0, p.y * -1))
+    for i, c in enumerate(sorted(had, key=lambda c: order(c, had[c]))):
+        t = a + (b - a - dur) * (i / max(1, len(had) - 1))
+        part = f"piece_{name}{list(had).index(c)}"
+        n = Vector((had[c].x - mid[0], had[c].y - mid[1], 0))
+        n = n.normalized() * out if n.length > .3 else Vector()
+        M, K._m = K._m, Matrix()
+        if sink:
+            K.key("build", part, (0, dict(move=(0, 0, -sink))), (t * BT, dict(move=(0, 0, -sink))), ((t + dur) * BT, {}))
+        else:
+            move = (n.x, n.y, up)
+            K.key("build", part, (0, dict(move=move, size=NO)), (t * BT, dict(move=move, size=NO)), (t * BT + .14, dict(move=move)), ((t + dur) * BT, {}))
+        K._m = M
+    print("NEW pieces", name, len(had))
+
+
+def hidden(K, at=.94):
+    """Last: panes that lie under dark glass have nothing to lie under until the roof is on. And the clip ends at its full length."""
+    b = K.stages.setdefault("build", {})
+    for name in K.movers:
+        if name not in b:
+            K.key("build", name, (0, dict(size=NO)), (at * BT, dict(size=NO)), (at * BT + .05, {}))
+    name = next(n for n, (keys, _) in b.items() if n in K.bones)
+    b[name][0].append((BT, Vector(), 0.0, Vector((0, 0, 1)), Vector((1, 1, 1))))
+
+
+def forge_pane(K, name, c, size, up, beat=0):
+    """Forge light under a dark pane: lifted through it while something is made; its white heart swells and shrinks. Cyan and slow while it studies."""
+    u = Vector(up)
+    ax = max(range(3), key=lambda i: size[i])
+    K.part(f"{name}f", c)
+    K.key("work", f"{name}f", (0, dict(move=u)), (4, dict(move=u)))
+    with K.on(f"{name}f"):
+        K.box(c, size, "forge", 0)
+    K.part(f"{name}h", c)
+    z = [[1.0, 1.0, 1.0] for _ in range(2)]
+    z[0][ax], z[1][ax] = .55, .95
+    K.key("work", f"{name}h", *[(k, dict(move=u * 1.10, size=tuple(z[(k + beat) % 2]))) for k in range(5)])
+    with K.on(f"{name}h"):
+        K.box(c, tuple(x * (.62 if i != ax else .96) if x > .08 else x for i, x in enumerate(size)), "glow", 0)
+    ice(K, f"{name}i", Vector(c) + u * .03, [x * .98 for x in size], u * 1.02)        # (no corner in common with the other pane: finish() would weld them)
+
+
+def study(K, name, c, size, up):
+    """A dark pane that shines cyan while something is studied or upgraded (wall frame: up = out of the wall)."""
+    K.box(c, size, "glass", 0)
+    ice(K, name, Vector(c) - Vector(up) * .5, [x * .94 for x in size], Vector(up) * 1.0)
+
+
+def ice(K, name, c, size, up, secs=3.4):
+    """A cyan pane that lengthens and shortens slowly while something is studied."""
+    ax = max(range(3), key=lambda i: size[i])
+    z = [1.0, 1.0, 1.0]
+    z[ax] = .10
+    K.part(name, c)
+    K.key("study", name, (0, dict(move=up, size=tuple(z))), (secs / 2, dict(move=up)), (secs, dict(move=up, size=tuple(z))))
+    with K.on(name):
+        K.box(c, size, "cyan", 0)
+
+
+def bar(K, name, w, h, n=5, mat="white"):
+    """Lamps in a desk or wall plate (local frame: x across, y up, z out of it) that fill from the bottom with the progress of what is made."""
+    K.box((0, 0, .01), (w, h, .05), "steel", 0)
+    K.box((0, 0, .03), (w * .88, h * .94, .03), "black", 0)
+    p = h * .94 / n
+    for k in range(n):
+        c = (0, -h * .47 + (k + .5) * p, -.06)
+        K.part(f"{name}{k}", (-w * .40, c[1], c[2]))
+        off, on = dict(move=(0, 0, .115), size=(NO, 1, 1)), dict(move=(0, 0, .115))
+        K.key("make", f"{name}{k}", (0, off), (k, off), (k + 1, on), (n, on), ease=False)
+        with K.on(f"{name}{k}"):
+            K.box(c, (w * .80, p * .76, .04), mat, 0)
+    for k in range(n - 1):
+        K.box((0, -h * .47 + (k + 1) * p, .04), (w * .88, p * .2, .06), "steel", 0)
+
+
+@whole
+def desk(K, name, w=.80, lo=.2, hi=2.0, d=1.0, n=5):
+    """Progress desk on the ground (wall frame, its back at y=0), tilted to who looks down on it."""
+    P = [(0, lo), (d, lo), (d, lo + (hi - lo) * .36), (d * .17, hi), (0, hi)]
+    with K.at(SIDE):
+        K.loft([[(y, z, x) for y, z in P] for x in (-w / 2, w / 2)], "plate")
+    a, b = Vector((0, -d, lo + (hi - lo) * .36)), Vector((0, -d * .17, hi))
+    with K.at(Matrix.Translation((a + b) / 2), rx(degrees(atan2(b.z - a.z, b.y - a.y)))):
+        bar(K, name, w * .88, (b - a).length * .92, n)
+
+
+def notched(poly, d, z, x, back):
+    """loops3 of an eight-cornered plan with a slot for a hall cut in from its front (-y), x to each side, back to `back`."""
+    L = loops3(poly, d, z)
+    y = L[0].y
+    if -L[0].x <= x:
+        raise ValueError(f"the front is {-L[0].x:.2f} to each side there, the slot {x}")
+    return [L[0]] + [Vector(p) for p in ((-x, y, z), (-x, back, z), (x, back, z), (x, y, z))] + L[1:]
+
+
+def slotted(K, poly, steps, x, back, cap=True, foot=False):
+    """tiers() with that slot."""
+    K.loft([notched(poly, d, z, x, back) for d, z, *_ in steps], [s[2] for s in steps[1:]], caps=(foot, cap))
+
+
+def beside(K, lo, hi, x, mat, *a, **k):
+    """One plate on each side of the slot, on the front field of a ring between two loops."""
+    for s in (0, 1):
+        p, q, r, t = lo[0], lo[1], hi[1], hi[0]
+        u = (x + p.x) / (p.x - q.x) if s == 0 else 0
+        f, g = (0, abs((-x - p.x) / (q.x - p.x))) if s == 0 else (abs((x - p.x) / (q.x - p.x)), 1)
+        slab(K, [p.lerp(q, f), p.lerp(q, g), t.lerp(r, g), t.lerp(r, f)], mat, *a, **k)
+
+
+def tunnel(K, out, inn, y0, y1, mat="deep"):
+    """Thick shell of a hall along y, both outlines (x, z) with equally many corners; its ends are open."""
+    with K.at(T(0, y1, 0), UP):
+        frame(K, out, inn, 0, y1 - y0, mat, 0)
+
+
+def ribs_in(K, inn, ys, w=.3, d=.055, mat="plate"):
+    """Ribs on the inside of a hall."""
+    for y in ys:
+        K.loft([[(x * k, y + e * w, (z * k + .02) if z > 1 else z) for x, z in inn[1:] + inn[:1]] for k, e in ((1.0, -.5), (1 - d, -.33), (1 - d, .33), (1.0, .5), (1.0, -.5))], mat, caps=(False, False), closed=False)
+
+
+def skylight(K, name, P, beat=0, gap=.10, n=4, d=.10):
+    """Glass with bars on a flat field P (from outside: low left, low right, high right, high left), dark when nothing is made, a forge under it at work."""
+    M, q = onquad(P)
+    w, h = min(abs(q[1].x - q[0].x), abs(q[2].x - q[3].x)) - 2 * gap, abs(q[2].y - q[1].y) - 2 * gap
+    with K.at(M, rx(-90)):
+        slits(K, w, h, n, "glass", "steel", upright=w > h, d=d)
+        forge_pane(K, name, (0, .08, 0), (w * .90, .05, h * .88), (0, -.095 - d * .2, 0), beat)
 
 
 # ---- colours --------------------------------------------------------------------------------------------------------------
@@ -115,6 +353,7 @@ def palette(K):
     K.mat("glow", (255, 134, 44), low=(255, 104, 24), high=(255, 170, 84), rough=.4, bump=0, scale=k * 5, glow=1.0, dirt=0, wear=0)
     K.mat("forge", (255, 76, 10), low=(255, 54, 4), high=(255, 104, 24), rough=.4, bump=0, scale=k * 5, glow=1.0, dirt=0, wear=0)      # glows redder than "glow", which is pale in the game
     K.mat("white", (255, 196, 120), low=(255, 170, 84), rough=.4, bump=0, scale=k * 5, glow=1.0, dirt=0, wear=0)
+    K.mat("glass", (66, 50, 42), high=(112, 88, 74), rough=.25, bump=0, wear=.5)        # skylights when nothing is made
     K.mat("cyan", (104, 214, 232), low=(60, 170, 200), high=(190, 246, 255), rough=.3, bump=0, scale=k * 5, glow=1.0, dirt=0, wear=0)
 
 
@@ -197,6 +436,7 @@ def onquad(P):
     return Matrix.Translation(o) @ Matrix((x, y, nrm)).transposed().to_4x4(), [Vector(((p - o).dot(x), (p - o).dot(y))) for p in P]
 
 
+@whole
 def slab(K, P, mat, t=.15, gap=.06, b=.05, c=.12, bolts=0.0, sink=.04, at=.0):
     """Armour plate over a flat 3D field; bolts = radius of the bolts in its corners."""
     M, q = onquad(P)
@@ -230,6 +470,7 @@ def frame(K, outer, inner, d0, d1, mat, b=.05):
     K.loft([a, L(inner, 0, d1 - b), L(inner, -b, d1), L(outer, b, d1), L(outer, 0, d1 - b), c, a], mat, caps=(False, False))
 
 
+@whole
 def K_bolts(K, pts, r, mat="steel", normal=(0, -1, 0), n=6):
     """Heavy round bolts with a chamfered head."""
     for p in pts:
@@ -240,6 +481,7 @@ def K_bolts(K, pts, r, mat="steel", normal=(0, -1, 0), n=6):
 bolts = K_bolts
 
 
+@whole
 def pipe(K, pts, r, mat, n=8, cap=True):
     """Pipe along straight runs with mitred bends."""
     P = [Vector(p) for p in pts]
@@ -281,6 +523,7 @@ def ribbon(K, pts, w, d, mat, closed=False, y=0.0):
     K.loft(L, mat, caps=(not closed, not closed))
 
 
+@whole
 def knot(K, L, h, mat="bone", ground="black", d=.05, rail=.16, period=2.5, w=.13):
     """Band of two straight-line strands plaited into a row of hexagons between two rails; z from 0 to h, L wide."""
     K.box((0, d * .1, h / 2), (L, d * 1.0, h * .96), ground, 0)
@@ -299,6 +542,7 @@ def knot(K, L, h, mat="bone", ground="black", d=.05, rail=.16, period=2.5, w=.13
         ribbon(K, P, h * w, dd, mat)
 
 
+@whole
 def fret(K, w, h, mat="bone", d=.05, bar=.13):
     """Square key pattern: two hooks facing each other in a rim, as on the gun plates of the infantry."""
     e = h * bar
@@ -312,6 +556,7 @@ def fret(K, w, h, mat="bone", d=.05, bar=.13):
             ribbon(K, [(x + s * a * p, (b * h) if s > 0 else h - b * h) for a, b in q], e * .8, d * .9, mat)
 
 
+@whole
 def crest(K, s, mat="bone", d=.06, ground=None):
     """Own sign of these holds: a hexagon with a mountain of two chevrons over a square core stone. Middle at the origin."""
     H = [(x * s / 2, z * s / 2) for x, z in ngon(6, 1, 90)]
@@ -325,6 +570,7 @@ def crest(K, s, mat="bone", d=.06, ground=None):
         cplate(K, [(x * s * .11, z * s * .11 - s * .27) for x, z in ngon(4, 1, 0)], d * 1.3, mat, d * .3)
 
 
+@whole
 def slits(K, w, h, n, glow="glow", rim="steel", upright=True, d=.08):
     """Row of glowing slots in a common rim, middle at the origin."""
     with K.at(UP):
@@ -335,6 +581,7 @@ def slits(K, w, h, n, glow="glow", rim="steel", upright=True, d=.08):
         K.box((t * w * .92, -d * .35, 0) if upright else (0, -d * .35, t * h * .92), (w * .3 / n, d * .9, h * .9) if upright else (w * .9, d * .9, h * .3 / n), "deep", 0)
 
 
+@whole
 def louvre(K, w, h, n, rim="plate", blade="deep", d=.12, glow=None):
     """Framed vent with sloping blades; glow = material that shines out behind them."""
     with K.at(UP):
@@ -350,24 +597,28 @@ def port(w, h, c, foot=0.0):
     return [(-w / 2, foot), (w / 2, foot), (w / 2, h - c), (w / 2 - c, h), (-w / 2 + c, h), (-w / 2, h - c)]
 
 
-def gate(K, w, h, depth, leaf="suit", c=None, t=None, lock="glow", trim=True, lights=True, shut=.18, doors=None):
+@whole
+def gate(K, w, h, depth, leaf="suit", c=None, t=None, lock="glow", trim=True, lights=True, shut=.18, doors=None, foot=0.0):
     """Great gate in a wall frame, floor at z=0: thick portal standing `depth` out of the wall, bone rim, armoured leaves
     with a round lock set back in it. shut = how far the leaves stand out of the wall. doors = a name: the leaves open inwards (K.door), and there has
     to be a hall behind them."""
     c = c or w * .27
     t = t or w * .17
     with K.at(UP):
-        frame(K, port(w + 2 * t, h + t, c + t * .6), port(w, h, c), -.1, depth, "plate", t * .28)
-        frame(K, port(w + .01, h + .005, c), port(w - t * .5, h - t * .25, c * .92), -.1, depth * .62, "deep", t * .1)
+        frame(K, port(w + 2 * t, h + t, c + t * .6, foot), port(w, h, c, foot), -.1, depth, "plate", t * .28)
+        if leaf:
+            frame(K, port(w + .01, h + .005, c, foot), port(w - t * .5, h - t * .25, c * .92, foot), -.1, depth * .62, "deep", t * .1)
         if trim:
             e = t * .30
-            frame(K, port(w + 2 * e + t * .52, h + e + t * .26, c + t * .28), port(w + t * .52, h + t * .26, c + t * .10), depth - .05, depth + t * .10, "bone", t * .04)
+            frame(K, port(w + 2 * e + t * .52, h + e + t * .26, c + t * .28, foot), port(w + t * .52, h + t * .26, c + t * .10, foot), depth - .05, depth + t * .10, "bone", t * .04)
     q = t * .16
     for s in (-1, 1):
         for i in range(3):
             K_bolts(K, [(s * (w / 2 + t * .76), -depth, h * (.12 + i * .27))], q, "steel")
         if lights:
             K.box((s * (w / 2 - t * .12), -depth * .70, h * .36), (t * .16, depth * .10, h * .5), lock, 0)
+    if not leaf:                                                 # the portal alone
+        return
     # leaves
     W, H = w - t * .4, h - t * .2
     g = w * .018
@@ -409,6 +660,7 @@ def gate(K, w, h, depth, leaf="suit", c=None, t=None, lock="glow", trim=True, li
                 K.box((r * .55, 0, shut * .9), (r * .55, r * .16, shut * .3), "steel", 0)
 
 
+@whole
 def ramp(K, w, run, h, mat="base", ribs=6, y=0.0, below=.3):
     """Sloping apron in front of a gate (wall frame), from height h down to 0."""
     with K.at(SIDE):
@@ -436,6 +688,7 @@ def hoop(K, r0, r1, z0, z1, mat, n=24, b=0.0, start=0.0):
     K.revolve(S + [S[0]], mat, n, start=start, caps=False)
 
 
+@whole
 def coil(K, R, r, n=8, mat="plate", glow="glow", seg=3, clamp="steel", start=0.0, gap=9.0, accent=None):
     """Reactor ring in the local xy plane: a glowing core that shows between armoured shells and clamps."""
     hoop(K, R - r * .55, R + r * .62, -r * .6, r * .6, glow, n * seg)
@@ -447,6 +700,7 @@ def coil(K, R, r, n=8, mat="plate", glow="glow", seg=3, clamp="steel", start=0.0
             K.box((R, 0, 0), (r * 2.5, r * .55, r * 2.4), clamp, r * .2)
 
 
+@whole
 def stack(K, r, h, mat="plate", n=8, tip="hot", glow="glow", ribs=4, bands=2):
     """Exhaust stack on the local origin, open at the top with fire in it."""
     s = 180 / n
@@ -461,6 +715,7 @@ def stack(K, r, h, mat="plate", n=8, tip="hot", glow="glow", ribs=4, bands=2):
             K.box((r * 1.12, 0, r * 1.5), (r * .5, r * .28, r * 1.9), mat, 0)
 
 
+@whole
 def fan(K, r, blades=7, d=.2, rim="plate", on=None, hub="suit"):
     """Fan in an eight-cornered housing, local xy plane, looking up +z. on = mover of the wheel."""
     K.revolve([(r * 1.32, -d * .2, rim), (r * 1.32, d * .8, rim), (r * 1.22, d * 1.1, rim), (r * 1.06, d * 1.1, rim), (r, d * .8, rim), (r, .02, "black"), (.02, .025, "black")], rim, 8, start=22.5, caps=False)
@@ -481,6 +736,7 @@ def fan(K, r, blades=7, d=.2, rim="plate", on=None, hub="suit"):
             K.box((0, 0, d * 1.12), (r * 2.1, r * .07, d * .14), "deep", 0)
 
 
+@whole
 def drill(K, r, h, mat="steel", n=12, teeth=5, tip="hot"):
     """Drill head, point down at the origin, its shank at height h: stepped cone with cutting edges in three spirals."""
     P = [(.01, 0, tip), (r * .22, h * .16, tip)]
@@ -496,6 +752,7 @@ def drill(K, r, h, mat="steel", n=12, teeth=5, tip="hot"):
                 K.box((0, 0, 0), (r * .22, r * .30, h * .15), tip if i < 2 else mat, 0)
 
 
+@whole
 def boom(K, a, b, w, mat="suit", n=5, up=(0, 0, 1)):
     """Lattice beam from a to b: four corner bars and zigzag bracing."""
     L = (Vector(b) - Vector(a)).length
@@ -513,6 +770,7 @@ def boom(K, a, b, w, mat="suit", n=5, up=(0, 0, 1)):
             K.box((0, 0, z), (w * 1.3, w * 1.3, w * .25), "steel", 0)
 
 
+@whole
 def merlon(K, w, h, t, mat="plate", c=None, face_=None):
     """Upright shield plate with cut shoulders, foot at the origin, broad side in the wall plane."""
     c = c or w * .28
@@ -525,6 +783,7 @@ def merlon(K, w, h, t, mat="plate", c=None, face_=None):
                 cplate(K, q, t / 2 + t * .18, mat, t * .10, sink=-t * .3)
 
 
+@whole
 def barrel(K, p, L, r, mat="steel", brake="black", n=10):
     """Gun barrel from p along local +y with cooling rings and a slotted brake."""
     p = Vector(p)
@@ -536,6 +795,7 @@ def barrel(K, p, L, r, mat="steel", brake="black", n=10):
 
 
 # ---- larger pieces ---------------------------------------------------------------------------------------------------------------
+@whole
 def chimney(K, r, z0, z1, rings=4, accent=(1,)):
     """Tall smoke stack from z0 to z1 on the local axis: ribbed foot, armoured shaft in lengths, fire in its mouth."""
     h = z1 - z0
@@ -552,6 +812,7 @@ def chimney(K, r, z0, z1, rings=4, accent=(1,)):
                 K.prism([(r * .8, 0), (r * 1.9, 0), (r * 1.9, r * .5), (r * 1.02, r * 2.6), (r * .8, r * 2.6)], -r * .16, r * .16, "plate", 0)
 
 
+@whole
 def exo(K, s=1.0, coat="plate"):
     """Suit of heavy armour on its stand, 3 m x s high, looking to -y."""
     with K.at(scale(s)):
@@ -573,19 +834,23 @@ def exo(K, s=1.0, coat="plate"):
         K.box((0, -.33, 2.60), (.30, .08, .08), "cyan", 0)
 
 
-def vaultdoor(K, r, glow="glow"):
-    """Round strongroom door in a wall frame, middle at the origin."""
-    with K.at(UP):
+@whole
+def vaultdoor(K, r, glow="glow", door=None, ring=True):
+    """Round strongroom door in a wall frame, middle at the origin. door = its disc hangs on this leaf (K.door); ring=False: the disc alone."""
+    with K.at(UP), (K.on(door) if door else K.at(Matrix())):
+      if ring:
         K.revolve([(r * 1.34, -.1), (r * 1.34, r * .16), (r * 1.27, r * .22), (r * 1.12, r * .22), (r * 1.08, r * .17), (r * 1.08, -.05)], "plate", 16, start=11.25, caps=False)
         K.revolve([(r * 1.10, r * .03), (r * .98, r * .03)], glow, 16, start=11.25, caps=False)
+      if True:
         K.revolve([(r * 1.0, 0), (r * 1.0, r * .10), (r * .94, r * .15), (r * .74, r * .15), (r * .72, r * .10), (r * .56, r * .10), (r * .52, r * .20), (r * .40, r * .24), (r * .02, r * .24)], "steel", 16, start=11.25, caps=False)
         for k in range(8):
             with K.at(rz(45 * k)):
                 K.box((r * .97, 0, r * .17), (r * .40, r * .15, r * .10), "steel", 0)
-                K.box((r * 1.20, 0, r * .24), (r * .20, r * .27, r * .10), "bone", 0)
+                if ring:
+                    K.box((r * 1.20, 0, r * .24), (r * .20, r * .27, r * .10), "bone", 0)
             with K.at(rz(45 * k + 22.5)):
                 cplate(K, [(r * .57, -r * .15), (r * .70, -r * .21), (r * .70, r * .21), (r * .57, r * .15)], r * .15, "suit", r * .02)
-                bolts(K, [(r * .85, 0, r * .15), (r * 1.20, 0, r * .22)], r * .05, normal=(0, 0, 1))
+                bolts(K, [(r * .85, 0, r * .15)] + [(r * 1.20, 0, r * .22)] * ring, r * .05, normal=(0, 0, 1))
         hoop(K, r * .30, r * .37, r * .30, r * .37, "bone", 16)     # hand wheel
         for M in radial(4):
             with K.at(M):
@@ -593,6 +858,7 @@ def vaultdoor(K, r, glow="glow"):
         K.revolve([(r * .10, r * .2), (r * .10, r * .42), (r * .05, r * .46)], "steel", 8)
 
 
+@whole
 def gear(K, r, w, mat="steel", teeth=12, hub="suit"):
     """Gear wheel in the local xy plane, w thick, with spokes."""
     hoop(K, r * .74, r, -w / 2, w / 2, mat, teeth * 2)
@@ -605,6 +871,7 @@ def gear(K, r, w, mat="steel", teeth=12, hub="suit"):
     K.revolve([(r * .26, -w * .6), (r * .26, w * .6), (r * .16, w * .8)], hub, 8)
 
 
+@whole
 def ingots(K, n=3, glow=True):
     """Pile of cast bars on a skid, foot at the origin."""
     K.box((0, 0, .07), (1.0, .86, .14), "black", 0)
@@ -615,6 +882,7 @@ def ingots(K, n=3, glow=True):
             K.box(q, (.26, .80, .19) if z % 2 == 0 else (.92, .24, .19), "white" if glow and z == n - 1 and i == 0 else "steel" if z % 2 else "hot", 0, taper=.86)
 
 
+@whole
 def drum_tank(K, r, L, mat="suit", n=10):
     """Lying tank along local x with straps and end caps, resting on z=0."""
     with K.at(T(-L / 2, 0, r * 1.12), ry(90)):
