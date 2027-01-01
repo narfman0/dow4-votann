@@ -1,18 +1,18 @@
 {
   // What the pack's units show in place of the Space Marines' own effects: pictures and sound, never the rules. Keys: dow4-factions docs/effects-plan.md
   "shots": [
-    { "note": "blasters: a blue stream", "gun": "weapon_flamethrower_*", "like": "weapon_beam_gaussblaster", "colour": "#4aa8ff" },
-    { "note": "rail gun and beamers of the tanks", "gun": ["weapon_rifle_heavylaserdestroyer", "weapon_beam_melta_twin", "weapon_rifle_lastalon"], "like": "weapon_beam_eyezofmork", "hit": "weapon_beam_lascannon", "hitSize": 0.5, "beam": [0.35, 0.45], "colour": "#4aa8ff" },
-    { "note": "rail rifles", "gun": ["weapon_bolter_sniper", "weapon_rifle_lasfusil"], "like": "weapon_beam_gausscannon", "hit": "weapon_beam_lascannon", "hitSize": 0.5, "beam": [0.2, 0.3], "colour": "#4aa8ff" },
-    { "note": "beamers", "gun": ["weapon_beam_melta", "weapon_beam_heavymelta"], "like": "weapon_beam_gausscannon", "hit": "weapon_beam_lascannon", "hitSize": 0.5, "beam": [0.25, 0.35], "colour": "#4aa8ff" },
-    { "note": "ion blasters", "gun": "weapon_bolter_sniper_stalker", "like": "weapon_plasma_gun_Imp", "flash": false, "hit": "weapon_rifle_lasgun", "colour": "#4aa8ff" }
+    { "note": "blasters: a blue stream", "gun": "weapon_flamethrower_*", "like": "weapon_beam_gaussblaster", "colour": "#4aa8ff", "light": 0 },
+    { "note": "rail gun and beamers of the tanks", "gun": ["weapon_rifle_heavylaserdestroyer", "weapon_beam_melta_twin", "weapon_rifle_lastalon"], "like": "weapon_beam_eyezofmork", "hit": "weapon_beam_lascannon", "hitSize": 0.5, "beam": [0.35, 0.45], "colour": "#4aa8ff", "light": 0 },
+    { "note": "rail rifles", "gun": ["weapon_bolter_sniper", "weapon_rifle_lasfusil"], "like": "weapon_beam_gausscannon", "hit": "weapon_beam_lascannon", "hitSize": 0.5, "beam": [0.2, 0.3], "colour": "#4aa8ff", "light": 0 },
+    { "note": "beamers", "gun": ["weapon_beam_melta", "weapon_beam_heavymelta"], "like": "weapon_beam_gausscannon", "hit": "weapon_beam_lascannon", "hitSize": 0.5, "beam": [0.25, 0.35], "colour": "#4aa8ff", "light": 0 },
+    { "note": "ion blasters", "gun": "weapon_bolter_sniper_stalker", "like": "weapon_plasma_gun_Imp", "flash": false, "hit": "weapon_rifle_lasgun", "colour": "#4aa8ff", "light": 0 }
   ],
   "flying": [
-    { "note": "psychic bolts and lightning: red in the game", "what": ["prjctl_spm_chflibruniq_*"], "colour": "#4aa8ff" }
+    { "note": "psychic bolts and lightning: red in the game", "what": ["prjctl_spm_chflibruniq_*"], "colour": "#4aa8ff", "form": "light=0" }
   ],
   "blasts": [
-    { "note": "the big gun of the heavy tank: a blue burst in place of the yellow one that fills the screen", "what": ["*aoe_prjctl_spm_repulsorexec_heavylaserdestroyer"], "effect": "86fb0283662497e4aa3b2283ac08f1b2", "form": "size=0.8 speed=0.8" },
-    { "what": ["*aoe_prjctl_spm_chflibruniq_*"], "colour": "#4aa8ff" }
+    { "note": "the big gun of the heavy tank: a blue burst in place of the yellow one that fills the screen", "what": ["*aoe_prjctl_spm_repulsorexec_heavylaserdestroyer"], "effect": "86fb0283662497e4aa3b2283ac08f1b2", "form": "size=0.8 speed=0.8 light=0" },
+    { "what": ["*aoe_prjctl_spm_chflibruniq_*"], "colour": "#4aa8ff", "form": "light=0" }
   ],
   "bursts": [
     { "note": "the Terminator Captain's burst, half as large", "effect": "e6abc3bb349836e4c8fd63bd4c79e438", "size": 0.5 },
