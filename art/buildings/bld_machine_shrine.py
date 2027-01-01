@@ -4,7 +4,8 @@ smoke stacks.
 The gate (-y, clip "door") lets out everything up to the Hekaton (9.6 m wide, 8.4 m high, 13.2 m long), so the hall fills the place of the game's own building
 (21 x 21 m). Scale in the game: M metres for one unit. The floor follows the game's own, since units stand and drive on that, not on our model: 2.5 m in
 the hall, where the game lifts its tanks up, and a ramp from 7.5 m to 11.2 m from the middle. The leaves slide aside in two lengths each: the tank stands right behind them,
-so they can neither swing in nor out.
+so they can neither swing in nor out, and they are
+quicker than other gates (0.6 s), because the Hekaton drives off at once and its nose is at them half a second later.
 
 Stage clips (dow4-factions docs/building-doors.md): "build" in the order slab, stacks, hall, walls, gatehouse, cornice, roof, crucible, crane, gate, lamps; "work" dips the
 ingot into the crucible and lights the vents; "make" fills the lamp bars beside the ramp; "study" cyan."""
@@ -193,9 +194,9 @@ def leaves():
     """Two lengths on each side; the inner one slides over the outer one into the block."""
     H = FL + GH
     for s, side in ((-1, "l"), (1, "r")):
-        for k, (a, b, y, way) in enumerate(((.006, 1.86, -5.62, 3.72), (1.80, 3.66, -5.38, 1.90))):
+        for k, (a, b, y, way) in enumerate(((.006, 1.86, -5.72, 3.72), (1.80, 3.66, -5.49, 1.90))):
             name = f"gate{side}{k}"
-            K.door(name, (s * (a + b) / 2, y, FL), move=(s * way, 0, 0), seconds=.9)
+            K.door(name, (s * (a + b) / 2, y, FL), move=(s * way, 0, 0), seconds=.6)
             put(K, name, .885 + .015 * k, .925 + .015 * k, move=(0, 0, 0), new=False)
             f = lambda P: [(s * x, z) for x, z in P][::s]
             top = [(b, H), (a, H)] if not k else [(b, H - GC + .04), (GW / 2 - GC + .02, H), (a, H)]
@@ -212,7 +213,7 @@ def leaves():
                 K_bolts(K, [(s * x, z, .17) for x in (e + .18, L - .18) for z in (FL + .26, FL + 1.15)], .08, "steel", (0, 0, 1))
             with K.on(name):
                 K.box((s * (a + b) / 2, y - .20, FL + .70), (1.1, .07, .22), "glow", 0)
-    with K.on("gater0"), K.at(T(0, -5.72, FL + 3.0), UP):         # lock
+    with K.on("gater0"), K.at(T(0, -5.82, FL + 3.0), UP):         # lock
         r = .78
         K.revolve([(r * 1.15, 0), (r * 1.15, .16), (r, .24), (r * .78, .24), (r * .72, .14)], "steel", 8, start=22.5, caps=False)
         K.revolve([(r * .75, .15), (r * .30, .155)], "glow", 8, start=22.5, caps=False)
