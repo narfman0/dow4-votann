@@ -97,6 +97,10 @@ Upgrades, research, stratagems and abilities have pictures of the pack's own; no
 | Sentry Gun | `bdg_spm_turretsmall*` |
 | Bulwark Emplacement | `bdg_spm_turretlarge*` |
 
+**New in 0.9.0:** the Hearthkyn Muster Hall shows what it does. It is set down piece by piece under welding sparks; while it makes a squad or a walker its fans speed up, the skylights glow
+like a forge, two chimneys steam and the lamps beside the gate fill up with the progress; during an upgrade the skylights pulse in cyan; the gate opens with steam and warm light. Looks only,
+the other buildings are as before (`OwnEffects = false` in the plugin's config turns it off).
+
 **Resource: Yield.** A Kindred fights for what the ground holds: points taken and posts kept fill the ledger, kills hardly do.
 
 ## Squad leaders
