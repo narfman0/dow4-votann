@@ -9,3 +9,5 @@ shared parts, `post_votann.py` the three tiers of the Prospect Marker, one recip
 
 The Sentry Gun's barrels look to +y, away from the model's front, as on its stand-in: its mapping needs `"front": 180`. The Bulwark
 Emplacement has a yaw and a pitch bone of its own (`guns=` in `VKit`) and looks to -y.
+
+The Muster Hall's front gate opens for the units it makes (clip `door`, mapping `"stages": {"door": "door"}`, dow4-factions `docs/building-doors.md`).

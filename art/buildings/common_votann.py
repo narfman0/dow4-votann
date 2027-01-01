@@ -20,7 +20,7 @@ class VKit(Kit):
 
     def __init__(self, model, like=None, tall=1.0, seed=1, guns=None, sway=0):
         self.race, self.model, like = "votann", model, like or model
-        self.repo = f"{_kit.WS}/dow4-votann"
+        self.repo = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))       # out/remake/ of whichever checkout it was copied to
         self.out = f"{self.repo}/out/remake/{model}"
         os.makedirs(self.out, exist_ok=True)
         self.rng, self.t0 = random.Random(seed), time.time()
@@ -349,9 +349,10 @@ def port(w, h, c, foot=0.0):
     return [(-w / 2, foot), (w / 2, foot), (w / 2, h - c), (w / 2 - c, h), (-w / 2 + c, h), (-w / 2, h - c)]
 
 
-def gate(K, w, h, depth, leaf="suit", c=None, t=None, lock="glow", trim=True, lights=True, shut=.18):
+def gate(K, w, h, depth, leaf="suit", c=None, t=None, lock="glow", trim=True, lights=True, shut=.18, doors=None):
     """Great gate in a wall frame, floor at z=0: thick portal standing `depth` out of the wall, bone rim, armoured leaves
-    with a round lock set back in it. shut = how far the leaves stand out of the wall."""
+    with a round lock set back in it. shut = how far the leaves stand out of the wall. doors = a name: the leaves open inwards (K.door), and there has
+    to be a hall behind them."""
     c = c or w * .27
     t = t or w * .17
     with K.at(UP):
@@ -368,9 +369,24 @@ def gate(K, w, h, depth, leaf="suit", c=None, t=None, lock="glow", trim=True, li
             K.box((s * (w / 2 - t * .12), -depth * .70, h * .36), (t * .16, depth * .10, h * .5), lock, 0)
     # leaves
     W, H = w - t * .4, h - t * .2
-    K.box((0, .02, H / 2), (W, shut * .8, H), "black", 0)
     g = w * .018
+    if doors:
+        for s in (-1, 1):
+            K.door(f"{doors}{'lr'[s > 0]}", (s * W / 2, shut * .5, 0), turn=s * -86)
+    else:
+        K.box((0, .02, H / 2), (W, shut * .8, H), "black", 0)
+
+    def on(s):
+        return K.on(f"{doors}{'lr'[s > 0]}") if doors else K.at(Matrix())
     for s in (-1, 1):
+      with on(s):
+        if doors:                                                # a leaf is a plate of its own, with a back
+            q = [(s * x, z) for x, z in ((.004, 0), (W / 2, 0), (W / 2, H - c), (W / 2 - c, H), (.004, H))]
+            with K.at(UP):
+                K.prism(q if s > 0 else q[::-1], -shut * .55, shut * .35, "deep", 0)
+            for z in (.2, .5, .8):
+                K.box((s * W * .24, shut * .62, H * z), (W * .42, shut * .3, H * .05), "steel", 0)
+
         def m(P):
             P = [(s * x, z) for x, z in P]
             return P if s > 0 else P[::-1]
@@ -382,7 +398,7 @@ def gate(K, w, h, depth, leaf="suit", c=None, t=None, lock="glow", trim=True, li
             cplate(K, m([(g, .74 * H), (a, .56 * H), (a, H - k), (a - k, H - g), (g, H - g)]), d * .8, leaf, d * .35)
             K_bolts(K, [(s * x, z, d) for x, z in ((W * .10, .08 * H), (W * .42, .08 * H), (W * .42, .25 * H), (W * .10, .25 * H))], w * .022, "steel", (0, 0, 1))
         K.box((s * W * .30, -shut * .95, .165 * H), (W * .22, shut * .4, .05 * H), "steel", 0)
-    with K.at(T(0, -shut * .5, .56 * H), UP):
+    with on(1), K.at(T(0, -shut * .5, .56 * H), UP):
         r = w * .135
         K.revolve([(r * 1.15, 0), (r * 1.15, shut * .8), (r, shut * 1.15), (r * .78, shut * 1.15), (r * .72, shut * .7)], "steel", 8, start=22.5, caps=False)
         K.revolve([(r * .75, shut * .72), (r * .30, shut * .74)], lock, 8, start=22.5, caps=False)

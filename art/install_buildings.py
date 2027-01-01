@@ -15,7 +15,8 @@ TOOLS = os.environ.get("TOOLS", os.path.expanduser("~/workspace/dow4-factions-vo
 import pack_models, pack_paint  # noqa: E402
 
 GUN = {"yaw": "bone_aim_horiz", "pitch": ["bone_aim_vert"]}
-B = {"bld_hq": {"height": 23.8}, "bld_barracks": {"height": 6.85}, "bld_machine_shrine": {"height": 20.75}, "bld_hall": {"height": 14.0},
+B = {"bld_hq": {"height": 23.8}, "bld_barracks": {"height": 6.85, "stages": {"door": "door"}},      # opens for what it has made
+     "bld_machine_shrine": {"height": 20.75}, "bld_hall": {"height": 14.0},
      "bld_librarium": {"height": 20.5}, "bld_teleporter": {"height": 16.4}, "bld_listening_post": {"height": 6.5},
      "bld_listening_post_2": {"height": 8.5}, "bld_listening_post_3": {"height": 10.5}, "bld_generator": {"height": 8.35},
      "bld_powernode": {"height": 11.55},
