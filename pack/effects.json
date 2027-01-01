@@ -32,6 +32,12 @@
     { "for": ["steeljack*"], "below": 0.3, "effect": "9d1a05b8d7106ca4289b0b5cc5ba5975", "form": "light=0", "at": [[0.2, 0.75, -0.3]] },
     { "for": ["bdg_*"], "below": 0.5, "effect": "9d1a05b8d7106ca4289b0b5cc5ba5975", "form": "light=0", "size": 2, "at": [[2, 0.4, 2], [-2, 0.5, -1]] }
   ],
+  "work": [
+    { "note": "Hearthkyn hall: sparks where a piece is set down", "for": ["bdg_vot_production1*"], "when": "build", "at": "set", "count": 3, "effect": "1590c8aaef1cd134dbca0e3c184d8d79", "form": "light=0", "size": 1.6 },
+    { "note": "steam from the two chimneys while a unit is made", "for": ["bdg_vot_production1*"], "when": "make", "effect": "4d2f00a6a60954548870237054c90f07", "at": [[-8.8, 1.0, 6.6], [8.8, 1.0, -6.6]] },
+    { "note": "the gate opens: steam on both sides, warm light on the ground", "for": ["bdg_vot_production1*"], "when": "door", "seconds": 1.5, "effect": "4aef9b025c3882f49b5894ef8dc2ba56", "form": "light=0", "size": 2, "at": [[4.6, 0.05, 9.9], [-4.6, 0.05, 9.9]] },
+    { "for": ["bdg_vot_production1*"], "when": "door", "seconds": 60, "lamp": { "colour": "#ffae5c", "power": 40000, "range": 18 }, "at": [[0, 0.7, 12]] }
+  ],
   "engine": [
     { "for": ["pioneer"], "effect": "14d7a398d78eb304bb74406bdbeed4d4", "colour": "#4aa8ff light=0.6", "size": 0.45, "at": [[0, 0.1, -0.5]] }
   ]

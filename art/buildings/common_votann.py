@@ -40,7 +40,7 @@ class VKit(Kit):
         self.lay = self.bm.verts.layers.int.new("bone")
         self.bones = ["remake_static"]
         self._bone, self._m = 0, Matrix()
-        self.movers, self.childs = {}, {}
+        self.movers, self.childs, self.stages = {}, {}, {}
         if guns:
             self.mover("bone_aim_horiz", guns[0], sway=sway, seconds=14)
             self.mover("bone_aim_vert", guns[1], seconds=14)
@@ -113,6 +113,7 @@ def palette(K):
     m("base", (92, 90, 86), high=(140, 136, 128), rough=.8, bump=.4, much=.7)       # poured foundation
     m("hot", (150, 82, 48), high=(196, 130, 84), rough=.45, metal=.45, much=.5)     # heat-stained metal by the fires
     K.mat("glow", (255, 134, 44), low=(255, 104, 24), high=(255, 170, 84), rough=.4, bump=0, scale=k * 5, glow=1.0, dirt=0, wear=0)
+    K.mat("forge", (255, 76, 10), low=(255, 54, 4), high=(255, 104, 24), rough=.4, bump=0, scale=k * 5, glow=1.0, dirt=0, wear=0)      # glows redder than "glow", which is pale in the game
     K.mat("white", (255, 196, 120), low=(255, 170, 84), rough=.4, bump=0, scale=k * 5, glow=1.0, dirt=0, wear=0)
     K.mat("cyan", (104, 214, 232), low=(60, 170, 200), high=(190, 246, 255), rough=.3, bump=0, scale=k * 5, glow=1.0, dirt=0, wear=0)
 

@@ -597,7 +597,7 @@
     "idle"
    ],
    "height": 6.85,
-   "stages": {"door": "door"}
+   "stages": {"build": "build", "door": "door", "make": "make", "work": "work", "study": "study", "pace": [4, 0.4]}
   },
   "bld_machine_shrine": {
    "source": "bld_machine_shrine",
