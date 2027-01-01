@@ -101,7 +101,7 @@
    "speed": 0.85,
    "cost": 1.15
   },
-  "unit_spm_outrider": {
+  "unit_spm_outrider": { "icon": "LightRanged",
    "hp": 0.9,
    "damage": 1.365,
    "speed": 1.15,
