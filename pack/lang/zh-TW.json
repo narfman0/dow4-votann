@@ -591,9 +591,17 @@
    "c4873e68",
    "克托尼亞狂戰士"
   ],
+  "unit_spm_bladeguard_default_role": [
+   "f7486c99",
+   "近戰步兵"
+  ],
   "unit_spm_chaplainuniq_default_name": [
    "aea7adf5",
    "赫恩金尋徑大師"
+  ],
+  "unit_spm_chflibruniq_default_description": [
+   "5053206b",
+   "• <indent=3%>強大靈能者</indent>\n• <indent=3%>遠程效果佳</indent>\n• <indent=3%>增強友方單位</indent>"
   ],
   "unit_spm_chflibruniq_default_name": [
    "831fb589",

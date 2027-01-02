@@ -15,12 +15,12 @@
   "Yield": "Rédito",
   "A Kindred fights for what the ground holds. Every point taken and every post kept is entered in the ledger.": "Una Estirpe lucha por lo que guarda la tierra. Cada punto tomado y cada puesto conservado se anotan en el libro de cuentas.",
   "Short-Range Infantry": "Infantería de corto alcance",
-  "• <indent=3%>Effective at short range</indent>\n• <indent=3%>Burns whole squads</indent>\n• <indent=3%>Good versus infantry</indent>": "• <indent=3%>Eficaz a corta distancia</indent>\n• <indent=3%>Abrasa escuadras enteras</indent>\n• <indent=3%>Competente contra infantería</indent>",
+  "• <indent=3%>Effective at short range</indent>\n• <indent=3%>Burns whole squads</indent>\n• <indent=3%>Good versus infantry</indent>": "• <indent=3%>Eficaz a corta distancia</indent>\n• <indent=3%>Abrasa escuadras enteras</indent>\n• <indent=3%>Bueno: infantería</indent>",
   "Gravitic Grenades": "Granadas gravíticas",
   "Weak Point Found": "Punto débil hallado",
   "Redeployment Time": "Tiempo de redespliegue",
   "Kindred Lord": "Señor de la Estirpe",
-  "• <indent=3%>Good versus heavy armour</indent>\n• <indent=3%>Good versus vehicles</indent>\n\nGrants ability:\n• <indent=3%><b>Volkanite Overcharge</b></indent>": "• <indent=3%>Competente contra blindaje pesado</indent>\n• <indent=3%>Competente contra vehículos</indent>\n\nOtorga la habilidad:\n• <indent=3%><b>Sobrecarga de volkanita</b></indent>",
+  "• <indent=3%>Good versus heavy armour</indent>\n• <indent=3%>Good versus vehicles</indent>\n\nGrants ability:\n• <indent=3%><b>Volkanite Overcharge</b></indent>": "• <indent=3%>Bueno contra blindaje</indent>\n• <indent=3%>Bueno: vehículos</indent>\n\nOtorga la habilidad:\n• <indent=3%><b>Sobrecarga de volkanita</b></indent>",
   "Judged Wanting": "Juzgados indignos",
   "Enemies in range take more damage for a duration. Several squads with it count once.": "Los enemigos dentro del alcance reciben más daño durante un tiempo. Varias escuadras con esta habilidad cuentan como una.",
   "Stimm Surge": "Oleada de estimulantes",
@@ -56,9 +56,9 @@
   "Salvage Rights": "Derechos de recuperación",
   "Ancestral Wrath: Lightning": "Ira ancestral: Relámpago",
   "Fast Skimmers": "Gravíticos rápidos",
-  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Very high mobility</indent>\n• <indent=3%>Reveals hidden enemies</indent>": "• <indent=3%>Competente contra infantería</indent>\n• <indent=3%>Movilidad muy alta</indent>\n• <indent=3%>Revela enemigos ocultos</indent>",
-  "• <indent=3%>Excels in melee</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Shatters enemy armour</indent>": "• <indent=3%>Demoledor en cuerpo a cuerpo</indent>\n• <indent=3%>Competente contra cualquier objetivo</indent>\n• <indent=3%>Destroza el blindaje enemigo</indent>",
-  "• <indent=3%>Effective in melee</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Can be traded for Salvagers</indent>": "• <indent=3%>Eficaz en combate cuerpo a cuerpo</indent>\n• <indent=3%>Competente contra infantería</indent>\n• <indent=3%>Puede cambiarse por Recuperadores</indent>",
+  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Very high mobility</indent>\n• <indent=3%>Reveals hidden enemies</indent>": "• <indent=3%>Bueno: infantería</indent>\n• <indent=3%>Movilidad muy alta</indent>\n• <indent=3%>Revela enemigos ocultos</indent>",
+  "• <indent=3%>Excels in melee</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Shatters enemy armour</indent>": "• <indent=3%>Demoledor de cerca</indent>\n• <indent=3%>Bueno contra todo</indent>\n• <indent=3%>Destroza blindajes</indent>",
+  "• <indent=3%>Effective in melee</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Can be traded for Salvagers</indent>": "• <indent=3%>Eficaz de cerca</indent>\n• <indent=3%>Bueno: infantería</indent>\n• <indent=3%>Cambiable: Recuperadores</indent>",
   "• <indent=3%>Trades the unit for Salvagers</indent>\n• <indent=3%>Increases maximum HP</indent>\n\nGrants ability:\n• <indent=3%><b>Jump Packs</b></indent>": "• <indent=3%>Cambia la unidad por Recuperadores</indent>\n• <indent=3%>Aumenta la salud máxima</indent>\n\nOtorga la habilidad:\n• <indent=3%><b>Propulsores de salto</b></indent>",
   "• <indent=3%>High-damage marksman</indent>\n• <indent=3%>Effective at range</indent>\n• <indent=3%>Repairs vehicles</indent>": "• <indent=3%>Tirador de alto daño</indent>\n• <indent=3%>Eficaz a distancia</indent>\n• <indent=3%>Repara vehículos</indent>",
   "Grenade Launchers": "Lanzagranadas",
@@ -289,7 +289,7 @@
  "borrowed": {
   "bdg_spm_droppod_stormbolter_s1_description": [
    "8e8a0ea7",
-   "• <indent=3%>Tiene montado un cañón bólter</indent>\n• <indent=3%>Competente contra infantería</indent>\n• <indent=3%>Resistencia baja</indent>"
+   "• <indent=3%>Tiene montado un cañón bólter</indent>\n• <indent=3%>Bueno: infantería</indent>\n• <indent=3%>Resistencia baja</indent>"
   ],
   "bdg_spm_droppod_stormbolter_s1_name": [
    "914db1bc",
@@ -583,6 +583,14 @@
    "c4873e68",
    "Beserks Cthonianos"
   ],
+  "unit_spm_asintercessor_chainswd_default_role": [
+   "f7486c99",
+   "Tropa de choque"
+  ],
+  "unit_spm_asintjumppack_jump_description": [
+   "497dbcdd",
+   "• <indent=3%>Eficaz de cerca</indent>\n• <indent=3%>Bueno: infantería</indent>\n• <indent=3%>Salta obstáculos</indent>"
+  ],
   "unit_spm_asintjumppack_jump_name": [
    "c4873e68",
    "Beserks Cthonianos"
@@ -591,17 +599,37 @@
    "c4873e68",
    "Beserks Cthonianos"
   ],
+  "unit_spm_bladeguard_default_role": [
+   "f7486c99",
+   "Tropa de choque"
+  ],
+  "unit_spm_chaplainuniq_default_description": [
+   "5c853be3",
+   "• <indent=3%>Líder de movilidad alta</indent>\n• <indent=3%>Eficaz de cerca</indent>\n• <indent=3%>Potencia a los aliados</indent>"
+  ],
   "unit_spm_chaplainuniq_default_name": [
    "aea7adf5",
    "Maestro de Ruta Hernkyn"
+  ],
+  "unit_spm_chflibruniq_default_description": [
+   "5053206b",
+   "• <indent=3%>Psíquico poderoso</indent>\n• <indent=3%>Eficaz a distancia</indent>\n• <indent=3%>Potencia a los aliados</indent>"
   ],
   "unit_spm_chflibruniq_default_name": [
    "831fb589",
    "Grimnyr"
   ],
+  "unit_spm_dreadnoughtrdm_onsgatling_default_description": [
+   "6b22a0c2",
+   "• <indent=3%>Eficaz a todo alcance</indent>\n• <indent=3%>Bueno: infantería</indent>\n• <indent=3%>Lanza granadas</indent>"
+  ],
   "unit_spm_dreadnoughtrdm_onsgatling_default_name": [
    "fa89671c",
    "Steeljack Ironkin (armas)"
+  ],
+  "unit_spm_dreadnoughtrdm_plasmainci_description": [
+   "622f3fb5",
+   "• <indent=3%>Eficaz a todo alcance</indent>\n• <indent=3%>Bueno: vehículos</indent>\n• <indent=3%>Sobrecarga su arma</indent>"
   ],
   "unit_spm_dreadnoughtrdm_plasmainci_name": [
    "fa89671c",
@@ -609,27 +637,51 @@
   ],
   "unit_spm_droppod_stormbolter_description": [
    "8e8a0ea7",
-   "• <indent=3%>Tiene montado un cañón bólter</indent>\n• <indent=3%>Competente contra infantería</indent>\n• <indent=3%>Resistencia baja</indent>"
+   "• <indent=3%>Tiene montado un cañón bólter</indent>\n• <indent=3%>Bueno: infantería</indent>\n• <indent=3%>Resistencia baja</indent>"
   ],
   "unit_spm_droppod_stormbolter_name": [
    "914db1bc",
    "Cápsula de desembarco con cañón bólter"
   ],
+  "unit_spm_eliminator_boltsniper_default_description": [
+   "8b1e5287",
+   "• <indent=3%>Eficaz a larga distancia</indent>\n• <indent=3%>Invisible a distancia</indent>\n• <indent=3%>Solo dispara quieto</indent>"
+  ],
   "unit_spm_eliminator_boltsniper_default_name": [
    "574be71c",
    "Hearthkyn con rifles de riel"
+  ],
+  "unit_spm_eliminator_boltsniper_one_shot_description": [
+   "8b1e5287",
+   "• <indent=3%>Eficaz a larga distancia</indent>\n• <indent=3%>Invisible a distancia</indent>\n• <indent=3%>Solo dispara quieto</indent>"
   ],
   "unit_spm_eliminator_boltsniper_one_shot_name": [
    "574be71c",
    "Hearthkyn con rifles de riel"
   ],
+  "unit_spm_eradic_meltarifle_default_description": [
+   "6295b891",
+   "• <indent=3%>Eficaz a distancia</indent>\n• <indent=3%>Demoledor: blindaje</indent>\n• <indent=3%>Bueno: vehículos</indent>"
+  ],
   "unit_spm_eradic_meltarifle_default_name": [
    "c1f57c30",
    "Thunderkyn Brôkhyr"
   ],
+  "unit_spm_eradic_meltarifle_default_role": [
+   "f7c288c1",
+   "Tropa antitanque"
+  ],
+  "unit_spm_gladiator_reaper_default_description": [
+   "8bca0371",
+   "• <indent=3%>Eficaz a distancia</indent>\n• <indent=3%>Demoledor: infantería</indent>\n• <indent=3%>Resistencia alta</indent>"
+  ],
   "unit_spm_gladiator_reaper_default_name": [
    "28010cb3",
    "Sagitaur (cañón automático)"
+  ],
+  "unit_spm_gladiator_valiant_description": [
+   "4f4f1058",
+   "• <indent=3%>Eficaz a distancia</indent>\n• <indent=3%>Demoledor: vehículos</indent>\n• <indent=3%>Resistencia alta</indent>"
   ],
   "unit_spm_gladiator_valiant_name": [
    "18b6b1ee",
@@ -639,17 +691,41 @@
    "f8651909",
    "Recuperadores Hearthkyn"
   ],
+  "unit_spm_intercessor_auxgrenade_description": [
+   "a10b8689",
+   "• <indent=3%>Eficaz a distancia</indent>\n• <indent=3%>Bueno: infantería</indent>\n• <indent=3%>Puede lanzar granadas</indent>"
+  ],
   "unit_spm_intercessor_auxgrenade_name": [
    "c9d9c1d3",
    "Guerreros Hearthkyn"
+  ],
+  "unit_spm_intercessor_auxgrenade_role": [
+   "19e0a977",
+   "Infantería versátil"
+  ],
+  "unit_spm_intercessor_boltrifle_default_description": [
+   "a10b8689",
+   "• <indent=3%>Eficaz a distancia</indent>\n• <indent=3%>Bueno: infantería</indent>\n• <indent=3%>Puede lanzar granadas</indent>"
   ],
   "unit_spm_intercessor_boltrifle_default_name": [
    "c9d9c1d3",
    "Guerreros Hearthkyn"
   ],
+  "unit_spm_intercessor_boltrifle_default_role": [
+   "19e0a977",
+   "Infantería versátil"
+  ],
+  "unit_spm_invictor_incendium_default_description": [
+   "642e2f75",
+   "• <indent=3%>Demoledor: infantería</indent>\n• <indent=3%>Inflige daño en área</indent>\n• <indent=3%>Movilidad alta</indent>"
+  ],
   "unit_spm_invictor_incendium_default_name": [
    "3b6c297d",
    "Steeljack Ironkin (guanteletes)"
+  ],
+  "unit_spm_invictor_twinautocannon_description": [
+   "f68976bf",
+   "• <indent=3%>Bueno contra blindaje</indent>\n• <indent=3%>Bueno: vehículos</indent>\n• <indent=3%>Movilidad alta</indent>"
   ],
   "unit_spm_invictor_twinautocannon_name": [
    "3b6c297d",
@@ -663,9 +739,21 @@
    "ba954f4b",
    "Maestro del Hierro Brôkhyr"
   ],
+  "unit_spm_primarch_lion_description": [
+   "22bb0c54",
+   "• <indent=3%>Imparable de cerca</indent>\n• <indent=3%>Demoledor con todo</indent>\n• <indent=3%>Resistencia muy alta</indent>"
+  ],
+  "unit_spm_repulsorexec_lasdestroyer_description": [
+   "ceaf2784",
+   "• <indent=3%>Demoledor con todo</indent>\n• <indent=3%>Lanza granadas</indent>\n• <indent=3%>Resistencia muy alta</indent>"
+  ],
   "unit_spm_repulsorexec_lasdestroyer_name": [
    "c55cd117",
    "Fortaleza Terrestre Hekaton"
+  ],
+  "unit_spm_repulsorexec_plasmainci_default_description": [
+   "ceaf2784",
+   "• <indent=3%>Demoledor con todo</indent>\n• <indent=3%>Lanza granadas</indent>\n• <indent=3%>Resistencia muy alta</indent>"
   ],
   "unit_spm_repulsorexec_plasmainci_default_name": [
    "c55cd117",
@@ -683,13 +771,17 @@
    "558655fc",
    "Campeón Einhyr"
   ],
+  "unit_spm_terminator_stormbolter_default_description": [
+   "8f5c7abb",
+   "• <indent=3%>Bueno contra todo</indent>\n• <indent=3%>Resistencia muy alta</indent>\n• <indent=3%>Movilidad baja</indent>"
+  ],
   "unit_spm_terminator_stormbolter_default_name": [
    "13b250b3",
    "Guardia del Hogar Einhyr"
   ],
   "upg_spm_asintercessorsgt_hmrplasma_description": [
    "2fb7b8a9",
-   "• <indent=3%>Cambia el armamento del miembro</indent>\n• <indent=3%>Competente contra blindaje pesado</indent>\n\nOtorga la habilidad:\n• <indent=3%><b>Plasma sobrecargado</b></indent>"
+   "• <indent=3%>Cambia el armamento del miembro</indent>\n• <indent=3%>Bueno contra blindaje</indent>\n\nOtorga la habilidad:\n• <indent=3%><b>Plasma sobrecargado</b></indent>"
   ],
   "upg_spm_asintjumppack_chainswd_description": [
    "051a68e0",
@@ -697,7 +789,7 @@
   ],
   "upg_spm_asintjumppacksgt_hmrplasma_description": [
    "2fb7b8a9",
-   "• <indent=3%>Cambia el armamento del miembro</indent>\n• <indent=3%>Competente contra blindaje pesado</indent>\n\nOtorga la habilidad:\n• <indent=3%><b>Plasma sobrecargado</b></indent>"
+   "• <indent=3%>Cambia el armamento del miembro</indent>\n• <indent=3%>Bueno contra blindaje</indent>\n\nOtorga la habilidad:\n• <indent=3%><b>Plasma sobrecargado</b></indent>"
   ],
   "upg_spm_chflibruniq_smite_ability_name": [
    "28e783d5",
@@ -713,11 +805,11 @@
   ],
   "upg_spm_dreadnoughtrdm_onsgatling_description": [
    "2a5cc489",
-   "• <indent=3%>Competente contra infantería</indent>\n• <indent=3%>Anula cobertura y guarniciones</indent>\n\nOtorga la habilidad:\n• <indent=3%><b>Lanzagranadas</b></indent>"
+   "• <indent=3%>Bueno: infantería</indent>\n• <indent=3%>Anula cobertura y guarniciones</indent>\n\nOtorga la habilidad:\n• <indent=3%><b>Lanzagranadas</b></indent>"
   ],
   "upg_spm_dreadnoughtrdm_plasmainci_description": [
    "3efd80d2",
-   "• <indent=3%>Competente contra blindaje pesado</indent>\n• <indent=3%>Competente contra vehículos</indent>\n\nOtorga la habilidad:\n• <indent=3%><b>Sobrecarga iónica</b></indent>"
+   "• <indent=3%>Bueno contra blindaje</indent>\n• <indent=3%>Bueno: vehículos</indent>\n\nOtorga la habilidad:\n• <indent=3%><b>Sobrecarga iónica</b></indent>"
   ],
   "upg_spm_infiltrat_cp_description": [
    "cfd9ce1d",
@@ -729,7 +821,7 @@
   ],
   "upg_spm_intercessorsgt_hmrplasma_description": [
    "2fb7b8a9",
-   "• <indent=3%>Cambia el armamento del miembro</indent>\n• <indent=3%>Competente contra blindaje pesado</indent>\n\nOtorga la habilidad:\n• <indent=3%><b>Plasma sobrecargado</b></indent>"
+   "• <indent=3%>Cambia el armamento del miembro</indent>\n• <indent=3%>Bueno contra blindaje</indent>\n\nOtorga la habilidad:\n• <indent=3%><b>Plasma sobrecargado</b></indent>"
   ],
   "upg_spm_invictor_fragstormgrenadelauncher_name": [
    "0b28a76d",
@@ -753,11 +845,11 @@
   ],
   "upg_spm_phoboscptuniq_weapon_default_description": [
    "a52d3748",
-   "• <indent=3%>Competente contra infantería</indent>\n• <indent=3%>Largo alcance</indent>\n\nOtorga la habilidad:\n• <indent=3%><b>Disparo de gravitones</b></indent>"
+   "• <indent=3%>Bueno: infantería</indent>\n• <indent=3%>Largo alcance</indent>\n\nOtorga la habilidad:\n• <indent=3%><b>Disparo de gravitones</b></indent>"
   ],
   "upg_spm_phoboscptuniq_weapon_plasma_description": [
    "c77a92d2",
-   "• <indent=3%>Competente contra vehículos</indent>\n• <indent=3%>Aumenta la velocidad de movimiento</indent>\n\nOtorga la habilidad:\n• <indent=3%><b>Conversión de plasma: Sobrecarga</b></indent>"
+   "• <indent=3%>Bueno: vehículos</indent>\n• <indent=3%>Aumenta la velocidad de movimiento</indent>\n\nOtorga la habilidad:\n• <indent=3%><b>Conversión de plasma: Sobrecarga</b></indent>"
   ],
   "upg_spm_powergenerator1_name": [
    "652ca782",

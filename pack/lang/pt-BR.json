@@ -15,12 +15,12 @@
   "Yield": "Rendimento",
   "A Kindred fights for what the ground holds. Every point taken and every post kept is entered in the ledger.": "Uma Estirpe luta pelo que a terra guarda. Cada ponto tomado e cada posto mantido é lançado no livro-razão.",
   "Short-Range Infantry": "Infantaria de Curto Alcance",
-  "• <indent=3%>Effective at short range</indent>\n• <indent=3%>Burns whole squads</indent>\n• <indent=3%>Good versus infantry</indent>": "• <indent=3%>Eficaz à curta distância</indent>\n• <indent=3%>Queima esquadrões inteiros</indent>\n• <indent=3%>Eficaz contra infantaria</indent>",
+  "• <indent=3%>Effective at short range</indent>\n• <indent=3%>Burns whole squads</indent>\n• <indent=3%>Good versus infantry</indent>": "• <indent=3%>Eficaz à curta distância</indent>\n• <indent=3%>Queima esquadrões inteiros</indent>\n• <indent=3%>Bom contra infantaria</indent>",
   "Gravitic Grenades": "Granadas Gravíticas",
   "Weak Point Found": "Ponto Fraco Encontrado",
   "Redeployment Time": "Tempo de Remobilização",
   "Kindred Lord": "Senhor da Estirpe",
-  "• <indent=3%>Good versus heavy armour</indent>\n• <indent=3%>Good versus vehicles</indent>\n\nGrants ability:\n• <indent=3%><b>Volkanite Overcharge</b></indent>": "• <indent=3%>Eficaz contra armadura pesada</indent>\n• <indent=3%>Eficaz contra veículos</indent>\n\nConcede a habilidade:\n• <indent=3%><b>Sobrecarga de Volkanita</b></indent>",
+  "• <indent=3%>Good versus heavy armour</indent>\n• <indent=3%>Good versus vehicles</indent>\n\nGrants ability:\n• <indent=3%><b>Volkanite Overcharge</b></indent>": "• <indent=3%>Bom contra blindados</indent>\n• <indent=3%>Eficaz contra veículos</indent>\n\nConcede a habilidade:\n• <indent=3%><b>Sobrecarga de Volkanita</b></indent>",
   "Judged Wanting": "Julgados Indignos",
   "Enemies in range take more damage for a duration. Several squads with it count once.": "Inimigos ao alcance sofrem mais dano por um tempo. Vários esquadrões com esta habilidade contam como um só.",
   "Stimm Surge": "Surto de Estimulantes",
@@ -56,11 +56,11 @@
   "Salvage Rights": "Direito aos Despojos",
   "Ancestral Wrath: Lightning": "Ira Ancestral: Relâmpago",
   "Fast Skimmers": "Planadores Velozes",
-  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Very high mobility</indent>\n• <indent=3%>Reveals hidden enemies</indent>": "• <indent=3%>Eficaz contra infantaria</indent>\n• <indent=3%>Mobilidade muito alta</indent>\n• <indent=3%>Revela inimigos ocultos</indent>",
-  "• <indent=3%>Excels in melee</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Shatters enemy armour</indent>": "• <indent=3%>Muito eficaz em combate corpo a corpo</indent>\n• <indent=3%>Eficaz contra todos os alvos</indent>\n• <indent=3%>Estilhaça a armadura inimiga</indent>",
-  "• <indent=3%>Effective in melee</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Can be traded for Salvagers</indent>": "• <indent=3%>Eficaz em combate corpo a corpo</indent>\n• <indent=3%>Eficaz contra infantaria</indent>\n• <indent=3%>Podem ser trocados por Sucateiros</indent>",
+  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Very high mobility</indent>\n• <indent=3%>Reveals hidden enemies</indent>": "• <indent=3%>Bom contra infantaria</indent>\n• <indent=3%>Mobilidade muito alta</indent>\n• <indent=3%>Revela inimigos ocultos</indent>",
+  "• <indent=3%>Excels in melee</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Shatters enemy armour</indent>": "• <indent=3%>Excelente de perto</indent>\n• <indent=3%>Bom contra tudo</indent>\n• <indent=3%>Estilhaça armaduras</indent>",
+  "• <indent=3%>Effective in melee</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Can be traded for Salvagers</indent>": "• <indent=3%>Eficaz de perto</indent>\n• <indent=3%>Bom contra infantaria</indent>\n• <indent=3%>Trocáveis por Sucateiros</indent>",
   "• <indent=3%>Trades the unit for Salvagers</indent>\n• <indent=3%>Increases maximum HP</indent>\n\nGrants ability:\n• <indent=3%><b>Jump Packs</b></indent>": "• <indent=3%>Troca a unidade por Sucateiros</indent>\n• <indent=3%>Aumenta os PV máximos</indent>\n\nConcede a habilidade:\n• <indent=3%><b>Propulsores de Salto</b></indent>",
-  "• <indent=3%>High-damage marksman</indent>\n• <indent=3%>Effective at range</indent>\n• <indent=3%>Repairs vehicles</indent>": "• <indent=3%>Atirador de dano elevado</indent>\n• <indent=3%>Eficaz à distância</indent>\n• <indent=3%>Conserta veículos</indent>",
+  "• <indent=3%>High-damage marksman</indent>\n• <indent=3%>Effective at range</indent>\n• <indent=3%>Repairs vehicles</indent>": "• <indent=3%>Atirador letal</indent>\n• <indent=3%>Eficaz à distância</indent>\n• <indent=3%>Conserta veículos</indent>",
   "Grenade Launchers": "Lança-granadas",
   "Swift Hearthguard Muster": "Convocação Veloz dos Hearthguard",
   "Volkanite Overcharge": "Sobrecarga de Volkanita",
@@ -289,7 +289,7 @@
  "borrowed": {
   "bdg_spm_droppod_stormbolter_s1_description": [
    "8e8a0ea7",
-   "• <indent=3%>Armada com um Canhão Baloteador</indent>\n• <indent=3%>Eficaz contra infantaria</indent>\n• <indent=3%>Baixa durabilidade</indent>"
+   "• <indent=3%>Armada com um Canhão Baloteador</indent>\n• <indent=3%>Bom contra infantaria</indent>\n• <indent=3%>Baixa durabilidade</indent>"
   ],
   "bdg_spm_droppod_stormbolter_s1_name": [
    "914db1bc",
@@ -583,6 +583,14 @@
    "c4873e68",
    "Beserks Cthonianos"
   ],
+  "unit_spm_asintercessor_chainswd_default_role": [
+   "f7486c99",
+   "Tropa de Choque"
+  ],
+  "unit_spm_asintjumppack_jump_description": [
+   "497dbcdd",
+   "• <indent=3%>Eficaz de perto</indent>\n• <indent=3%>Bom contra infantaria</indent>\n• <indent=3%>Salta obstáculos</indent>"
+  ],
   "unit_spm_asintjumppack_jump_name": [
    "c4873e68",
    "Beserks Cthonianos"
@@ -591,69 +599,165 @@
    "c4873e68",
    "Beserks Cthonianos"
   ],
+  "unit_spm_bladeguard_default_role": [
+   "f7486c99",
+   "Tropa de Choque"
+  ],
+  "unit_spm_chaplainuniq_default_description": [
+   "5c853be3",
+   "• <indent=3%>Líder muito móvel</indent>\n• <indent=3%>Eficaz de perto</indent>\n• <indent=3%>Fortalece aliados</indent>"
+  ],
   "unit_spm_chaplainuniq_default_name": [
    "aea7adf5",
    "Mestre de Trilhas Hernkyn"
+  ],
+  "unit_spm_chflibruniq_default_description": [
+   "5053206b",
+   "• <indent=3%>Psicário poderoso</indent>\n• <indent=3%>Eficaz à distância</indent>\n• <indent=3%>Fortalece aliados</indent>"
   ],
   "unit_spm_chflibruniq_default_name": [
    "831fb589",
    "Grimnyr"
   ],
+  "unit_spm_dreadnoughtrdm_onsgatling_default_description": [
+   "6b22a0c2",
+   "• <indent=3%>Eficaz a toda faixa</indent>\n• <indent=3%>Bom contra infantaria</indent>\n• <indent=3%>Lança granadas</indent>"
+  ],
   "unit_spm_dreadnoughtrdm_onsgatling_default_name": [
    "fa89671c",
    "Steeljack Ironkin (Armas)"
+  ],
+  "unit_spm_dreadnoughtrdm_onsgatling_default_role": [
+   "838bc293",
+   "Andador Polivalente"
+  ],
+  "unit_spm_dreadnoughtrdm_plasmainci_description": [
+   "622f3fb5",
+   "• <indent=3%>Eficaz a toda faixa</indent>\n• <indent=3%>Eficaz contra veículos</indent>\n• <indent=3%>Sobrecarrega a arma</indent>"
   ],
   "unit_spm_dreadnoughtrdm_plasmainci_name": [
    "fa89671c",
    "Steeljack Ironkin (Armas)"
   ],
+  "unit_spm_dreadnoughtrdm_plasmainci_role": [
+   "838bc293",
+   "Andador Polivalente"
+  ],
   "unit_spm_droppod_stormbolter_description": [
    "8e8a0ea7",
-   "• <indent=3%>Armada com um Canhão Baloteador</indent>\n• <indent=3%>Eficaz contra infantaria</indent>\n• <indent=3%>Baixa durabilidade</indent>"
+   "• <indent=3%>Armada com um Canhão Baloteador</indent>\n• <indent=3%>Bom contra infantaria</indent>\n• <indent=3%>Baixa durabilidade</indent>"
   ],
   "unit_spm_droppod_stormbolter_name": [
    "914db1bc",
    "Cápsula de Canhão Baloteador"
   ],
+  "unit_spm_eliminator_boltsniper_default_description": [
+   "8b1e5287",
+   "• <indent=3%>Eficaz à longa distância</indent>\n• <indent=3%>Invisível de longe</indent>\n• <indent=3%>Só atira parado</indent>"
+  ],
   "unit_spm_eliminator_boltsniper_default_name": [
    "574be71c",
    "Hearthkyn com Rifles de Trilho"
+  ],
+  "unit_spm_eliminator_boltsniper_default_role": [
+   "553c03b1",
+   "Franco-atiradores"
+  ],
+  "unit_spm_eliminator_boltsniper_one_shot_description": [
+   "8b1e5287",
+   "• <indent=3%>Eficaz à longa distância</indent>\n• <indent=3%>Invisível de longe</indent>\n• <indent=3%>Só atira parado</indent>"
   ],
   "unit_spm_eliminator_boltsniper_one_shot_name": [
    "574be71c",
    "Hearthkyn com Rifles de Trilho"
   ],
+  "unit_spm_eliminator_boltsniper_one_shot_role": [
+   "553c03b1",
+   "Franco-atiradores"
+  ],
+  "unit_spm_eradic_meltarifle_default_description": [
+   "6295b891",
+   "• <indent=3%>Eficaz à distância</indent>\n• <indent=3%>Ótimo contra blindagem</indent>\n• <indent=3%>Eficaz contra veículos</indent>"
+  ],
   "unit_spm_eradic_meltarifle_default_name": [
    "c1f57c30",
    "Thunderkyn Brôkhyr"
+  ],
+  "unit_spm_eradic_meltarifle_default_role": [
+   "f7c288c1",
+   "Tropa Antiarmadura"
+  ],
+  "unit_spm_gladiator_reaper_default_description": [
+   "8bca0371",
+   "• <indent=3%>Eficaz à distância</indent>\n• <indent=3%>Ótimo contra tropas</indent>\n• <indent=3%>Alta durabilidade</indent>"
   ],
   "unit_spm_gladiator_reaper_default_name": [
    "28010cb3",
    "Sagitaur (Autocanhão)"
   ],
+  "unit_spm_gladiator_valiant_description": [
+   "4f4f1058",
+   "• <indent=3%>Eficaz à distância</indent>\n• <indent=3%>Ótimo contra veículos</indent>\n• <indent=3%>Alta durabilidade</indent>"
+  ],
   "unit_spm_gladiator_valiant_name": [
    "18b6b1ee",
    "Sagitaur (Emissor de Feixe)"
+  ],
+  "unit_spm_infiltrat_boltcarbine_default_description": [
+   "4a1f450d",
+   "• <indent=3%>Eficaz à distância</indent>\n• <indent=3%>Alta mobilidade</indent>\n• <indent=3%>Invisível de longe</indent>"
   ],
   "unit_spm_infiltrat_boltcarbine_default_name": [
    "f8651909",
    "Sucateiros Hearthkyn"
   ],
+  "unit_spm_intercessor_auxgrenade_description": [
+   "a10b8689",
+   "• <indent=3%>Eficaz à distância</indent>\n• <indent=3%>Bom contra infantaria</indent>\n• <indent=3%>Capaz de lançar granadas</indent>"
+  ],
   "unit_spm_intercessor_auxgrenade_name": [
    "c9d9c1d3",
    "Guerreiros Hearthkyn"
+  ],
+  "unit_spm_intercessor_auxgrenade_role": [
+   "19e0a977",
+   "Linha de Frente"
+  ],
+  "unit_spm_intercessor_boltrifle_default_description": [
+   "a10b8689",
+   "• <indent=3%>Eficaz à distância</indent>\n• <indent=3%>Bom contra infantaria</indent>\n• <indent=3%>Capaz de lançar granadas</indent>"
   ],
   "unit_spm_intercessor_boltrifle_default_name": [
    "c9d9c1d3",
    "Guerreiros Hearthkyn"
   ],
+  "unit_spm_intercessor_boltrifle_default_role": [
+   "19e0a977",
+   "Linha de Frente"
+  ],
+  "unit_spm_invictor_incendium_default_description": [
+   "642e2f75",
+   "• <indent=3%>Ótimo contra tropas</indent>\n• <indent=3%>Causa dano em área</indent>\n• <indent=3%>Alta mobilidade</indent>"
+  ],
   "unit_spm_invictor_incendium_default_name": [
    "3b6c297d",
    "Steeljack Ironkin (Manoplas)"
   ],
+  "unit_spm_invictor_incendium_default_role": [
+   "b41da2c0",
+   "Anti-infantaria"
+  ],
+  "unit_spm_invictor_twinautocannon_description": [
+   "f68976bf",
+   "• <indent=3%>Bom contra blindados</indent>\n• <indent=3%>Eficaz contra veículos</indent>\n• <indent=3%>Alta mobilidade</indent>"
+  ],
   "unit_spm_invictor_twinautocannon_name": [
    "3b6c297d",
    "Steeljack Ironkin (Manoplas)"
+  ],
+  "unit_spm_invictor_twinautocannon_role": [
+   "838bc293",
+   "Andador Polivalente"
   ],
   "unit_spm_outrider_standard_default_name": [
    "c65cacd0",
@@ -663,13 +767,29 @@
    "ba954f4b",
    "Mestre-ferreiro Brôkhyr"
   ],
+  "unit_spm_primarch_lion_description": [
+   "22bb0c54",
+   "• <indent=3%>Imparável de perto</indent>\n• <indent=3%>Ótimo contra tudo</indent>\n• <indent=3%>Durabilidade máxima</indent>"
+  ],
+  "unit_spm_repulsorexec_lasdestroyer_description": [
+   "ceaf2784",
+   "• <indent=3%>Ótimo contra tudo</indent>\n• <indent=3%>Lança granadas</indent>\n• <indent=3%>Durabilidade máxima</indent>"
+  ],
   "unit_spm_repulsorexec_lasdestroyer_name": [
    "c55cd117",
    "Fortaleza Terrestre Hekaton"
   ],
+  "unit_spm_repulsorexec_plasmainci_default_description": [
+   "ceaf2784",
+   "• <indent=3%>Ótimo contra tudo</indent>\n• <indent=3%>Lança granadas</indent>\n• <indent=3%>Durabilidade máxima</indent>"
+  ],
   "unit_spm_repulsorexec_plasmainci_default_name": [
    "c55cd117",
    "Fortaleza Terrestre Hekaton"
+  ],
+  "unit_spm_termcptuniq_assaultcannon_description": [
+   "d0fa7c6a",
+   "• <indent=3%>Completo e versátil</indent>\n• <indent=3%>Alta durabilidade</indent>\n• <indent=3%>Baixa mobilidade</indent>"
   ],
   "unit_spm_termcptuniq_assaultcannon_name": [
    "558655fc",
@@ -679,9 +799,17 @@
    "558655fc",
    "Campeão Einhyr"
   ],
+  "unit_spm_termcptuniq_hammer_description": [
+   "d0fa7c6a",
+   "• <indent=3%>Completo e versátil</indent>\n• <indent=3%>Alta durabilidade</indent>\n• <indent=3%>Baixa mobilidade</indent>"
+  ],
   "unit_spm_termcptuniq_hammer_name": [
    "558655fc",
    "Campeão Einhyr"
+  ],
+  "unit_spm_terminator_stormbolter_default_description": [
+   "8f5c7abb",
+   "• <indent=3%>Bom contra tudo</indent>\n• <indent=3%>Durabilidade máxima</indent>\n• <indent=3%>Baixa mobilidade</indent>"
   ],
   "unit_spm_terminator_stormbolter_default_name": [
    "13b250b3",
@@ -689,7 +817,7 @@
   ],
   "upg_spm_asintercessorsgt_hmrplasma_description": [
    "2fb7b8a9",
-   "• <indent=3%>Substitui o armamento de um integrante</indent>\n• <indent=3%>Eficaz contra armadura pesada</indent>\n\nConcede a habilidade:\n• <indent=3%><b>Plasma Sobrecarregado</b></indent>"
+   "• <indent=3%>Substitui o armamento de um integrante</indent>\n• <indent=3%>Bom contra blindados</indent>\n\nConcede a habilidade:\n• <indent=3%><b>Plasma Sobrecarregado</b></indent>"
   ],
   "upg_spm_asintjumppack_chainswd_description": [
    "051a68e0",
@@ -697,7 +825,7 @@
   ],
   "upg_spm_asintjumppacksgt_hmrplasma_description": [
    "2fb7b8a9",
-   "• <indent=3%>Substitui o armamento de um integrante</indent>\n• <indent=3%>Eficaz contra armadura pesada</indent>\n\nConcede a habilidade:\n• <indent=3%><b>Plasma Sobrecarregado</b></indent>"
+   "• <indent=3%>Substitui o armamento de um integrante</indent>\n• <indent=3%>Bom contra blindados</indent>\n\nConcede a habilidade:\n• <indent=3%><b>Plasma Sobrecarregado</b></indent>"
   ],
   "upg_spm_chflibruniq_smite_ability_name": [
    "28e783d5",
@@ -713,11 +841,11 @@
   ],
   "upg_spm_dreadnoughtrdm_onsgatling_description": [
    "2a5cc489",
-   "• <indent=3%>Eficaz contra infantaria</indent>\n• <indent=3%>Ignora cobertura e guarnições</indent>\n\nConcede a habilidade:\n• <indent=3%><b>Lança-granadas</b></indent>"
+   "• <indent=3%>Bom contra infantaria</indent>\n• <indent=3%>Ignora cobertura e guarnições</indent>\n\nConcede a habilidade:\n• <indent=3%><b>Lança-granadas</b></indent>"
   ],
   "upg_spm_dreadnoughtrdm_plasmainci_description": [
    "3efd80d2",
-   "• <indent=3%>Eficaz contra armadura pesada</indent>\n• <indent=3%>Eficaz contra veículos</indent>\n\nConcede a habilidade:\n• <indent=3%><b>Sobrecarga de Íons</b></indent>"
+   "• <indent=3%>Bom contra blindados</indent>\n• <indent=3%>Eficaz contra veículos</indent>\n\nConcede a habilidade:\n• <indent=3%><b>Sobrecarga de Íons</b></indent>"
   ],
   "upg_spm_infiltrat_cp_description": [
    "cfd9ce1d",
@@ -729,7 +857,7 @@
   ],
   "upg_spm_intercessorsgt_hmrplasma_description": [
    "2fb7b8a9",
-   "• <indent=3%>Substitui o armamento de um integrante</indent>\n• <indent=3%>Eficaz contra armadura pesada</indent>\n\nConcede a habilidade:\n• <indent=3%><b>Plasma Sobrecarregado</b></indent>"
+   "• <indent=3%>Substitui o armamento de um integrante</indent>\n• <indent=3%>Bom contra blindados</indent>\n\nConcede a habilidade:\n• <indent=3%><b>Plasma Sobrecarregado</b></indent>"
   ],
   "upg_spm_invictor_fragstormgrenadelauncher_name": [
    "0b28a76d",
@@ -753,7 +881,7 @@
   ],
   "upg_spm_phoboscptuniq_weapon_default_description": [
    "a52d3748",
-   "• <indent=3%>Eficaz contra infantaria</indent>\n• <indent=3%>Longo alcance</indent>\n\nConcede a habilidade:\n• <indent=3%><b>Tiro Gráviton</b></indent>"
+   "• <indent=3%>Bom contra infantaria</indent>\n• <indent=3%>Longo alcance</indent>\n\nConcede a habilidade:\n• <indent=3%><b>Tiro Gráviton</b></indent>"
   ],
   "upg_spm_phoboscptuniq_weapon_plasma_description": [
    "c77a92d2",

@@ -591,6 +591,10 @@
    "c4873e68",
    "克托尼亚狂战士"
   ],
+  "unit_spm_bladeguard_default_role": [
+   "f7486c99",
+   "近战步兵"
+  ],
   "unit_spm_chaplainuniq_default_name": [
    "aea7adf5",
    "赫恩族寻路大师"

@@ -15,12 +15,12 @@
   "Yield": "Добыча",
   "A Kindred fights for what the ground holds. Every point taken and every post kept is entered in the ledger.": "Род сражается за то, что хранит земля. Каждая взятая точка и каждый удержанный пост вносятся в гроссбух.",
   "Short-Range Infantry": "Пехота ближнего действия",
-  "• <indent=3%>Effective at short range</indent>\n• <indent=3%>Burns whole squads</indent>\n• <indent=3%>Good versus infantry</indent>": "• <indent=3%>Хорошо показывают себя на близкой дистанции.</indent>\n• <indent=3%>Сжигает целые отделения.</indent>\n• <indent=3%>Эффективны против пехоты.</indent>",
+  "• <indent=3%>Effective at short range</indent>\n• <indent=3%>Burns whole squads</indent>\n• <indent=3%>Good versus infantry</indent>": "• <indent=3%>Бой накоротке.</indent>\n• <indent=3%>Сжигает целые отделения.</indent>\n• <indent=3%>Против пехоты.</indent>",
   "Gravitic Grenades": "Гравитационные гранаты",
   "Weak Point Found": "Слабое место найдено",
   "Redeployment Time": "Время повторного развертывания",
   "Kindred Lord": "Владыка рода",
-  "• <indent=3%>Good versus heavy armour</indent>\n• <indent=3%>Good versus vehicles</indent>\n\nGrants ability:\n• <indent=3%><b>Volkanite Overcharge</b></indent>": "• <indent=3%>Эффективен против тяжелой брони.</indent>\n• <indent=3%>Эффективен против техники.</indent>\n\nДает способность:\n• <indent=3%><b>Перегрузка волканита</b></indent>",
+  "• <indent=3%>Good versus heavy armour</indent>\n• <indent=3%>Good versus vehicles</indent>\n\nGrants ability:\n• <indent=3%><b>Volkanite Overcharge</b></indent>": "• <indent=3%>Бьет тяжелую броню.</indent>\n• <indent=3%>Против техники.</indent>\n\nДает способность:\n• <indent=3%><b>Перегрузка волканита</b></indent>",
   "Judged Wanting": "Признаны недостойными",
   "Enemies in range take more damage for a duration. Several squads with it count once.": "Враги в области действия на время получают больше урона. Эффект нескольких таких отделений не складывается.",
   "Stimm Surge": "Прилив стимуляторов",
@@ -56,11 +56,11 @@
   "Salvage Rights": "Право на трофеи",
   "Ancestral Wrath: Lightning": "Гнев предков: Молния",
   "Fast Skimmers": "Быстрые скиммеры",
-  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Very high mobility</indent>\n• <indent=3%>Reveals hidden enemies</indent>": "• <indent=3%>Эффективны против пехоты.</indent>\n• <indent=3%>Очень высокая мобильность.</indent>\n• <indent=3%>Раскрывает скрытых врагов.</indent>",
-  "• <indent=3%>Excels in melee</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Shatters enemy armour</indent>": "• <indent=3%>Очень эффективны в ближнем бою.</indent>\n• <indent=3%>Эффективен против всех целей.</indent>\n• <indent=3%>Сокрушает вражескую броню.</indent>",
-  "• <indent=3%>Effective in melee</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Can be traded for Salvagers</indent>": "• <indent=3%>Хорошо показывает себя в ближнем бою.</indent>\n• <indent=3%>Эффективны против пехоты.</indent>\n• <indent=3%>Можно обменять на сборщиков.</indent>",
+  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Very high mobility</indent>\n• <indent=3%>Reveals hidden enemies</indent>": "• <indent=3%>Против пехоты.</indent>\n• <indent=3%>Огромная скорость.</indent>\n• <indent=3%>Раскрывает невидимок.</indent>",
+  "• <indent=3%>Excels in melee</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Shatters enemy armour</indent>": "• <indent=3%>Мастер ближнего боя.</indent>\n• <indent=3%>Против любых целей.</indent>\n• <indent=3%>Сокрушает броню врага.</indent>",
+  "• <indent=3%>Effective in melee</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Can be traded for Salvagers</indent>": "• <indent=3%>Ближний бой.</indent>\n• <indent=3%>Против пехоты.</indent>\n• <indent=3%>Можно обменять на сборщиков.</indent>",
   "• <indent=3%>Trades the unit for Salvagers</indent>\n• <indent=3%>Increases maximum HP</indent>\n\nGrants ability:\n• <indent=3%><b>Jump Packs</b></indent>": "• <indent=3%>Обменивает боевую единицу на сборщиков.</indent>\n• <indent=3%>Увеличивает максимальную прочность.</indent>\n\nДает способность:\n• <indent=3%><b>Прыжковые ранцы</b></indent>",
-  "• <indent=3%>High-damage marksman</indent>\n• <indent=3%>Effective at range</indent>\n• <indent=3%>Repairs vehicles</indent>": "• <indent=3%>Снайпер с высоким уроном.</indent>\n• <indent=3%>Хорошо показывает себя в дальнем бою.</indent>\n• <indent=3%>Ремонтирует технику.</indent>",
+  "• <indent=3%>High-damage marksman</indent>\n• <indent=3%>Effective at range</indent>\n• <indent=3%>Repairs vehicles</indent>": "• <indent=3%>Меткий стрелок.</indent>\n• <indent=3%>Дальний бой.</indent>\n• <indent=3%>Ремонтирует технику.</indent>",
   "Grenade Launchers": "Гранатометы",
   "Swift Hearthguard Muster": "Быстрый сбор хартгвардии",
   "Volkanite Overcharge": "Перегрузка волканита",
@@ -193,13 +193,13 @@
   "Salvager Plate II": "Доспехи сборщиков II",
   "Ironkin Chassis I": "Шасси железнородных I",
   "Ironkin Chassis II": "Шасси железнородных II",
-  "Ironkin Steeljack (Guns)": "Железнородные стилджеки (орудия)",
+  "Ironkin Steeljack (Guns)": "Стилджеки (орудия)",
   "Generator Output I": "Мощность генератора I",
   "Generator Output II": "Мощность генератора II",
   "Generator Output III": "Мощность генератора III",
   "Expanded Reserves": "Расширенные резервы",
   "Cthonian Beserks (Axes)": "Хтонийские берсерки (топоры)",
-  "Hearthkyn Salvagers (Jump Packs)": "Сборщики харткинов (прыжковые ранцы)",
+  "Hearthkyn Salvagers (Jump Packs)": "Сборщики (прыжковые ранцы)",
   "Fane of the Ancestors": "Святилище предков",
   "Core Generator": "Центральный генератор",
   "Kindred's Command": "Приказ рода",
@@ -226,7 +226,7 @@
   "Hearthkyn Salvagers": "Сборщики харткинов",
   "Hearthkyn Warriors (Blasters)": "Воины-харткины (бластеры)",
   "Hernkyn Pioneers": "Пионеры хернкинов",
-  "Ironkin Steeljack (Gauntlets)": "Железнородные стилджеки (перчатки)",
+  "Ironkin Steeljack (Gauntlets)": "Стилджеки (перчатки)",
   "Seam Tap": "Вскрытая жила",
   "Theyns": "Тейны",
   "Bolt Cannon Drop Capsule": "Десантная капсула с болт-пушкой",
@@ -289,7 +289,7 @@
  "borrowed": {
   "bdg_spm_droppod_stormbolter_s1_description": [
    "8e8a0ea7",
-   "• <indent=3%>Имеет болт-пушку.</indent>\n• <indent=3%>Эффективны против пехоты.</indent>\n• <indent=3%>Низкая прочность.</indent>"
+   "• <indent=3%>Имеет болт-пушку.</indent>\n• <indent=3%>Против пехоты.</indent>\n• <indent=3%>Низкая прочность.</indent>"
   ],
   "bdg_spm_droppod_stormbolter_s1_name": [
    "914db1bc",
@@ -473,11 +473,11 @@
   ],
   "res_spm_tank_invulsave_1_description": [
    "f864277a",
-   "Увеличивает «Спасительную неуязвимость» боевых единиц:\n• <indent=3%>Железнородные стилджеки (орудия)</indent>\n• <indent=3%>«Сагитавр»</indent>\n• <indent=3%>Сухопутная крепость «Гекатон»</indent>"
+   "Увеличивает «Спасительную неуязвимость» боевых единиц:\n• <indent=3%>Стилджеки (орудия)</indent>\n• <indent=3%>«Сагитавр»</indent>\n• <indent=3%>Сухопутная крепость «Гекатон»</indent>"
   ],
   "res_spm_vanguard_armor_1_description": [
    "e1fd993c",
-   "Увеличивает максимальное здоровье боевых единиц:\n• <indent=3%>Сборщики харткинов</indent>\n• <indent=3%>Харткины с рельсовыми винтовками</indent>\n• <indent=3%>Железнородные стилджеки (перчатки)</indent>"
+   "Увеличивает максимальное здоровье боевых единиц:\n• <indent=3%>Сборщики харткинов</indent>\n• <indent=3%>Харткины с рельсовыми винтовками</indent>\n• <indent=3%>Стилджеки (перчатки)</indent>"
   ],
   "res_spm_vehicle_listeningpost_toughness_1_description": [
    "2300d488",
@@ -485,7 +485,7 @@
   ],
   "res_spm_veterancy_common_1_description": [
    "5cba0757",
-   "Все боевые единицы из зала сбора харткинов и оружейных эйнхиров начинают с 1 уровнем ветеранства.\n\nНе распространяется на:\n• <indent=3%>Железнородные стилджеки (орудия)</indent>"
+   "Все боевые единицы из зала сбора харткинов и оружейных эйнхиров начинают с 1 уровнем ветеранства.\n\nНе распространяется на:\n• <indent=3%>Стилджеки (орудия)</indent>"
   ],
   "res_spm_veterancy_production2_1_description": [
    "ba36b189",
@@ -493,7 +493,7 @@
   ],
   "res_spm_walker_toughness_1_description": [
    "11a3091a",
-   "Увеличивает максимальное здоровье боевых единиц:\n• <indent=3%>Железнородные стилджеки (перчатки)</indent>\n• <indent=3%>Железнородные стилджеки (орудия)</indent>"
+   "Увеличивает максимальное здоровье боевых единиц:\n• <indent=3%>Стилджеки (перчатки)</indent>\n• <indent=3%>Стилджеки (орудия)</indent>"
   ],
   "tooltip_abi_spm_asintercessor_rocketjump_title": [
    "9f7e09df",
@@ -583,6 +583,14 @@
    "c4873e68",
    "Хтонийские берсерки"
   ],
+  "unit_spm_asintercessor_chainswd_default_role": [
+   "f7486c99",
+   "Штурмовая пехота"
+  ],
+  "unit_spm_asintjumppack_jump_description": [
+   "497dbcdd",
+   "• <indent=3%>Ближний бой.</indent>\n• <indent=3%>Против пехоты.</indent>\n• <indent=3%>Прыжки через стены.</indent>"
+  ],
   "unit_spm_asintjumppack_jump_name": [
    "c4873e68",
    "Хтонийские берсерки"
@@ -591,69 +599,157 @@
    "c4873e68",
    "Хтонийские берсерки"
   ],
+  "unit_spm_bladeguard_default_role": [
+   "f7486c99",
+   "Штурмовая пехота"
+  ],
+  "unit_spm_chaplainuniq_default_description": [
+   "5c853be3",
+   "• <indent=3%>Мобильный лидер.</indent>\n• <indent=3%>Ближний бой.</indent>\n• <indent=3%>Усиливает союзников.</indent>"
+  ],
   "unit_spm_chaplainuniq_default_name": [
    "aea7adf5",
    "Проводник хернкинов"
+  ],
+  "unit_spm_chflibruniq_default_description": [
+   "5053206b",
+   "• <indent=3%>Сильный псайкер.</indent>\n• <indent=3%>Дальний бой.</indent>\n• <indent=3%>Усиливает союзников.</indent>"
   ],
   "unit_spm_chflibruniq_default_name": [
    "831fb589",
    "Гримнир"
   ],
+  "unit_spm_dreadnoughtrdm_onsgatling_default_description": [
+   "6b22a0c2",
+   "• <indent=3%>Любая дистанция.</indent>\n• <indent=3%>Против пехоты.</indent>\n• <indent=3%>Использует гранаты.</indent>"
+  ],
   "unit_spm_dreadnoughtrdm_onsgatling_default_name": [
    "fa89671c",
-   "Железнородные стилджеки (орудия)"
+   "Стилджеки (орудия)"
+  ],
+  "unit_spm_dreadnoughtrdm_onsgatling_default_role": [
+   "838bc293",
+   "Боевой шагоход"
+  ],
+  "unit_spm_dreadnoughtrdm_plasmainci_description": [
+   "622f3fb5",
+   "• <indent=3%>Любая дистанция.</indent>\n• <indent=3%>Против техники.</indent>\n• <indent=3%>Перегрузка оружия.</indent>"
   ],
   "unit_spm_dreadnoughtrdm_plasmainci_name": [
    "fa89671c",
-   "Железнородные стилджеки (орудия)"
+   "Стилджеки (орудия)"
+  ],
+  "unit_spm_dreadnoughtrdm_plasmainci_role": [
+   "838bc293",
+   "Боевой шагоход"
   ],
   "unit_spm_droppod_stormbolter_description": [
    "8e8a0ea7",
-   "• <indent=3%>Имеет болт-пушку.</indent>\n• <indent=3%>Эффективны против пехоты.</indent>\n• <indent=3%>Низкая прочность.</indent>"
+   "• <indent=3%>Имеет болт-пушку.</indent>\n• <indent=3%>Против пехоты.</indent>\n• <indent=3%>Низкая прочность.</indent>"
   ],
   "unit_spm_droppod_stormbolter_name": [
    "914db1bc",
    "Десантная капсула с болт-пушкой"
   ],
+  "unit_spm_eliminator_boltsniper_default_description": [
+   "8b1e5287",
+   "• <indent=3%>Большая дальность.</indent>\n• <indent=3%>Издали не видно.</indent>\n• <indent=3%>Огонь только с места.</indent>"
+  ],
   "unit_spm_eliminator_boltsniper_default_name": [
    "574be71c",
    "Харткины с рельсовыми винтовками"
+  ],
+  "unit_spm_eliminator_boltsniper_one_shot_description": [
+   "8b1e5287",
+   "• <indent=3%>Большая дальность.</indent>\n• <indent=3%>Издали не видно.</indent>\n• <indent=3%>Огонь только с места.</indent>"
   ],
   "unit_spm_eliminator_boltsniper_one_shot_name": [
    "574be71c",
    "Харткины с рельсовыми винтовками"
   ],
+  "unit_spm_eradic_meltarifle_default_description": [
+   "6295b891",
+   "• <indent=3%>Дальний бой.</indent>\n• <indent=3%>Гроза тяжелой брони.</indent>\n• <indent=3%>Против техники.</indent>"
+  ],
   "unit_spm_eradic_meltarifle_default_name": [
    "c1f57c30",
    "Тандеркины брокхиров"
+  ],
+  "unit_spm_eradic_meltarifle_default_role": [
+   "f7c288c1",
+   "Против техники"
+  ],
+  "unit_spm_gladiator_reaper_default_description": [
+   "8bca0371",
+   "• <indent=3%>Дальний бой.</indent>\n• <indent=3%>Гроза пехоты.</indent>\n• <indent=3%>Высокая прочность.</indent>"
   ],
   "unit_spm_gladiator_reaper_default_name": [
    "28010cb3",
    "«Сагитавр» (автопушка)"
   ],
+  "unit_spm_gladiator_valiant_description": [
+   "4f4f1058",
+   "• <indent=3%>Дальний бой.</indent>\n• <indent=3%>Гроза техники.</indent>\n• <indent=3%>Высокая прочность.</indent>"
+  ],
   "unit_spm_gladiator_valiant_name": [
    "18b6b1ee",
    "«Сагитавр» (лучевик)"
+  ],
+  "unit_spm_infiltrat_boltcarbine_default_description": [
+   "4a1f450d",
+   "• <indent=3%>Дальний бой.</indent>\n• <indent=3%>Высокая мобильность.</indent>\n• <indent=3%>Издали не видно.</indent>"
   ],
   "unit_spm_infiltrat_boltcarbine_default_name": [
    "f8651909",
    "Сборщики харткинов"
   ],
+  "unit_spm_intercessor_auxgrenade_description": [
+   "a10b8689",
+   "• <indent=3%>Дальний бой.</indent>\n• <indent=3%>Против пехоты.</indent>\n• <indent=3%>Могут бросать гранаты.</indent>"
+  ],
   "unit_spm_intercessor_auxgrenade_name": [
    "c9d9c1d3",
    "Воины-харткины"
+  ],
+  "unit_spm_intercessor_auxgrenade_role": [
+   "19e0a977",
+   "Линейная пехота"
+  ],
+  "unit_spm_intercessor_boltrifle_default_description": [
+   "a10b8689",
+   "• <indent=3%>Дальний бой.</indent>\n• <indent=3%>Против пехоты.</indent>\n• <indent=3%>Могут бросать гранаты.</indent>"
   ],
   "unit_spm_intercessor_boltrifle_default_name": [
    "c9d9c1d3",
    "Воины-харткины"
   ],
+  "unit_spm_intercessor_boltrifle_default_role": [
+   "19e0a977",
+   "Линейная пехота"
+  ],
+  "unit_spm_invictor_incendium_default_description": [
+   "642e2f75",
+   "• <indent=3%>Гроза пехоты.</indent>\n• <indent=3%>Урон по области.</indent>\n• <indent=3%>Высокая мобильность.</indent>"
+  ],
   "unit_spm_invictor_incendium_default_name": [
    "3b6c297d",
-   "Железнородные стилджеки (перчатки)"
+   "Стилджеки (перчатки)"
+  ],
+  "unit_spm_invictor_incendium_default_role": [
+   "b41da2c0",
+   "Против пехоты"
+  ],
+  "unit_spm_invictor_twinautocannon_description": [
+   "f68976bf",
+   "• <indent=3%>Бьет тяжелую броню.</indent>\n• <indent=3%>Против техники.</indent>\n• <indent=3%>Высокая мобильность.</indent>"
   ],
   "unit_spm_invictor_twinautocannon_name": [
    "3b6c297d",
-   "Железнородные стилджеки (перчатки)"
+   "Стилджеки (перчатки)"
+  ],
+  "unit_spm_invictor_twinautocannon_role": [
+   "838bc293",
+   "Боевой шагоход"
   ],
   "unit_spm_outrider_standard_default_name": [
    "c65cacd0",
@@ -663,25 +759,53 @@
    "ba954f4b",
    "Железный мастер брокхиров"
   ],
+  "unit_spm_primarch_lion_description": [
+   "22bb0c54",
+   "• <indent=3%>Не остановить вблизи.</indent>\n• <indent=3%>Гроза любых целей.</indent>\n• <indent=3%>Огромная прочность.</indent>"
+  ],
+  "unit_spm_repulsorexec_lasdestroyer_description": [
+   "ceaf2784",
+   "• <indent=3%>Гроза любых целей.</indent>\n• <indent=3%>Использует гранаты.</indent>\n• <indent=3%>Огромная прочность.</indent>"
+  ],
   "unit_spm_repulsorexec_lasdestroyer_name": [
    "c55cd117",
    "Сухопутная крепость «Гекатон»"
+  ],
+  "unit_spm_repulsorexec_plasmainci_default_description": [
+   "ceaf2784",
+   "• <indent=3%>Гроза любых целей.</indent>\n• <indent=3%>Использует гранаты.</indent>\n• <indent=3%>Огромная прочность.</indent>"
   ],
   "unit_spm_repulsorexec_plasmainci_default_name": [
    "c55cd117",
    "Сухопутная крепость «Гекатон»"
   ],
+  "unit_spm_termcptuniq_assaultcannon_description": [
+   "d0fa7c6a",
+   "• <indent=3%>Гибкий универсал.</indent>\n• <indent=3%>Высокая прочность.</indent>\n• <indent=3%>Низкая мобильность.</indent>"
+  ],
   "unit_spm_termcptuniq_assaultcannon_name": [
    "558655fc",
    "Чемпион эйнхиров"
+  ],
+  "unit_spm_termcptuniq_default_description": [
+   "d0fa7c6a",
+   "• <indent=3%>Гибкий универсал.</indent>\n• <indent=3%>Высокая прочность.</indent>\n• <indent=3%>Низкая мобильность.</indent>"
   ],
   "unit_spm_termcptuniq_default_name": [
    "558655fc",
    "Чемпион эйнхиров"
   ],
+  "unit_spm_termcptuniq_hammer_description": [
+   "d0fa7c6a",
+   "• <indent=3%>Гибкий универсал.</indent>\n• <indent=3%>Высокая прочность.</indent>\n• <indent=3%>Низкая мобильность.</indent>"
+  ],
   "unit_spm_termcptuniq_hammer_name": [
    "558655fc",
    "Чемпион эйнхиров"
+  ],
+  "unit_spm_terminator_stormbolter_default_description": [
+   "8f5c7abb",
+   "• <indent=3%>Против любых целей.</indent>\n• <indent=3%>Огромная прочность.</indent>\n• <indent=3%>Низкая мобильность.</indent>"
   ],
   "unit_spm_terminator_stormbolter_default_name": [
    "13b250b3",
@@ -689,7 +813,7 @@
   ],
   "upg_spm_asintercessorsgt_hmrplasma_description": [
    "2fb7b8a9",
-   "• <indent=3%>Заменяет оружие бойца.</indent>\n• <indent=3%>Эффективен против тяжелой брони.</indent>\n\nДает способность:\n• <indent=3%><b>Перегрузка плазмы</b></indent>"
+   "• <indent=3%>Заменяет оружие бойца.</indent>\n• <indent=3%>Бьет тяжелую броню.</indent>\n\nДает способность:\n• <indent=3%><b>Перегрузка плазмы</b></indent>"
   ],
   "upg_spm_asintjumppack_chainswd_description": [
    "051a68e0",
@@ -697,7 +821,7 @@
   ],
   "upg_spm_asintjumppacksgt_hmrplasma_description": [
    "2fb7b8a9",
-   "• <indent=3%>Заменяет оружие бойца.</indent>\n• <indent=3%>Эффективен против тяжелой брони.</indent>\n\nДает способность:\n• <indent=3%><b>Перегрузка плазмы</b></indent>"
+   "• <indent=3%>Заменяет оружие бойца.</indent>\n• <indent=3%>Бьет тяжелую броню.</indent>\n\nДает способность:\n• <indent=3%><b>Перегрузка плазмы</b></indent>"
   ],
   "upg_spm_chflibruniq_smite_ability_name": [
    "28e783d5",
@@ -713,11 +837,11 @@
   ],
   "upg_spm_dreadnoughtrdm_onsgatling_description": [
    "2a5cc489",
-   "• <indent=3%>Эффективны против пехоты.</indent>\n• <indent=3%>Игнорирует укрытия и гарнизоны.</indent>\n\nДает способность:\n• <indent=3%><b>Гранатометы</b></indent>"
+   "• <indent=3%>Против пехоты.</indent>\n• <indent=3%>Игнорирует укрытия и гарнизоны.</indent>\n\nДает способность:\n• <indent=3%><b>Гранатометы</b></indent>"
   ],
   "upg_spm_dreadnoughtrdm_plasmainci_description": [
    "3efd80d2",
-   "• <indent=3%>Эффективен против тяжелой брони.</indent>\n• <indent=3%>Эффективен против техники.</indent>\n\nДает способность:\n• <indent=3%><b>Ионная перегрузка</b></indent>"
+   "• <indent=3%>Бьет тяжелую броню.</indent>\n• <indent=3%>Против техники.</indent>\n\nДает способность:\n• <indent=3%><b>Ионная перегрузка</b></indent>"
   ],
   "upg_spm_infiltrat_cp_description": [
    "cfd9ce1d",
@@ -729,7 +853,7 @@
   ],
   "upg_spm_intercessorsgt_hmrplasma_description": [
    "2fb7b8a9",
-   "• <indent=3%>Заменяет оружие бойца.</indent>\n• <indent=3%>Эффективен против тяжелой брони.</indent>\n\nДает способность:\n• <indent=3%><b>Перегрузка плазмы</b></indent>"
+   "• <indent=3%>Заменяет оружие бойца.</indent>\n• <indent=3%>Бьет тяжелую броню.</indent>\n\nДает способность:\n• <indent=3%><b>Перегрузка плазмы</b></indent>"
   ],
   "upg_spm_invictor_fragstormgrenadelauncher_name": [
    "0b28a76d",
@@ -753,11 +877,11 @@
   ],
   "upg_spm_phoboscptuniq_weapon_default_description": [
    "a52d3748",
-   "• <indent=3%>Эффективны против пехоты.</indent>\n• <indent=3%>Высокая дальность.</indent>\n\nДает способность:\n• <indent=3%><b>Гравитонный выстрел</b></indent>"
+   "• <indent=3%>Против пехоты.</indent>\n• <indent=3%>Высокая дальность.</indent>\n\nДает способность:\n• <indent=3%><b>Гравитонный выстрел</b></indent>"
   ],
   "upg_spm_phoboscptuniq_weapon_plasma_description": [
    "c77a92d2",
-   "• <indent=3%>Эффективен против техники.</indent>\n• <indent=3%>Увеличивает скорость передвижения.</indent>\n\nДает способность:\n• <indent=3%><b>Плазменное преобразование: Перегрузка</b></indent>"
+   "• <indent=3%>Против техники.</indent>\n• <indent=3%>Увеличивает скорость передвижения.</indent>\n\nДает способность:\n• <indent=3%><b>Плазменное преобразование: Перегрузка</b></indent>"
   ],
   "upg_spm_powergenerator1_name": [
    "652ca782",
@@ -789,7 +913,7 @@
   ],
   "upg_spm_repulsorexec_plasmainci_description": [
    "c7a77455",
-   "• <indent=3%>Эффективен против брони.</indent>\n• <indent=3%>Наносит урон по области.</indent>\n\nДает способность:\n• <indent=3%><b>Ионная перегрузка</b></indent>"
+   "• <indent=3%>Эффективен против брони.</indent>\n• <indent=3%>Урон по области.</indent>\n\nДает способность:\n• <indent=3%><b>Ионная перегрузка</b></indent>"
   ],
   "upg_spm_repulsorexec_plasmainci_overcharge_name": [
    "9dee9188",

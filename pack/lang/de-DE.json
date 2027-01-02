@@ -15,12 +15,12 @@
   "Yield": "Ausbeute",
   "A Kindred fights for what the ground holds. Every point taken and every post kept is entered in the ledger.": "Eine Sippe kämpft um das, was der Boden birgt. Jeder eroberte Punkt und jeder gehaltene Posten wird im Hauptbuch vermerkt.",
   "Short-Range Infantry": "Kurzstrecken-Infanterie",
-  "• <indent=3%>Effective at short range</indent>\n• <indent=3%>Burns whole squads</indent>\n• <indent=3%>Good versus infantry</indent>": "• <indent=3%>Effektiv auf kurze Distanz</indent>\n• <indent=3%>Verbrennt ganze Trupps</indent>\n• <indent=3%>Gut gegen Infanterie</indent>",
+  "• <indent=3%>Effective at short range</indent>\n• <indent=3%>Burns whole squads</indent>\n• <indent=3%>Good versus infantry</indent>": "• <indent=3%>Auf kurze Distanz gut</indent>\n• <indent=3%>Verbrennt ganze Trupps</indent>\n• <indent=3%>Gut gegen Infanterie</indent>",
   "Gravitic Grenades": "Gravitationsgranaten",
   "Weak Point Found": "Schwachstelle gefunden",
   "Redeployment Time": "Neuaufstellungszeit",
   "Kindred Lord": "Sippenfürst",
-  "• <indent=3%>Good versus heavy armour</indent>\n• <indent=3%>Good versus vehicles</indent>\n\nGrants ability:\n• <indent=3%><b>Volkanite Overcharge</b></indent>": "• <indent=3%>Gut gegen schwer gepanzerte Einheiten</indent>\n• <indent=3%>Gut gegen Fahrzeuge</indent>\n\nGewährt Fähigkeit:\n• <indent=3%><b>Volkit-Überladung</b></indent>",
+  "• <indent=3%>Good versus heavy armour</indent>\n• <indent=3%>Good versus vehicles</indent>\n\nGrants ability:\n• <indent=3%><b>Volkanite Overcharge</b></indent>": "• <indent=3%>Gut gegen Panzerung</indent>\n• <indent=3%>Gut gegen Fahrzeuge</indent>\n\nGewährt Fähigkeit:\n• <indent=3%><b>Volkit-Überladung</b></indent>",
   "Judged Wanting": "Gewogen und zu leicht befunden",
   "Enemies in range take more damage for a duration. Several squads with it count once.": "Feinde in Reichweite erleiden für kurze Zeit mehr Schaden. Mehrere Trupps damit zählen nur einmal.",
   "Stimm Surge": "Stimulanzienschub",
@@ -56,11 +56,11 @@
   "Salvage Rights": "Bergungsrecht",
   "Ancestral Wrath: Lightning": "Zorn der Ahnen: Blitz",
   "Fast Skimmers": "Schnelle Gleiter",
-  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Very high mobility</indent>\n• <indent=3%>Reveals hidden enemies</indent>": "• <indent=3%>Gut gegen Infanterie</indent>\n• <indent=3%>Sehr hohe Mobilität</indent>\n• <indent=3%>Enthüllt verborgene Feinde</indent>",
-  "• <indent=3%>Excels in melee</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Shatters enemy armour</indent>": "• <indent=3%>Hervorragend im Nahkampf</indent>\n• <indent=3%>Gut gegen alle Ziele</indent>\n• <indent=3%>Zerschmettert feindliche Rüstung</indent>",
-  "• <indent=3%>Effective in melee</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Can be traded for Salvagers</indent>": "• <indent=3%>Effektiv im Nahkampf</indent>\n• <indent=3%>Gut gegen Infanterie</indent>\n• <indent=3%>Kann gegen Berger getauscht werden</indent>",
+  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Very high mobility</indent>\n• <indent=3%>Reveals hidden enemies</indent>": "• <indent=3%>Gut gegen Infanterie</indent>\n• <indent=3%>Sehr hohe Mobilität</indent>\n• <indent=3%>Enthüllt Verborgene</indent>",
+  "• <indent=3%>Excels in melee</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Shatters enemy armour</indent>": "• <indent=3%>Stark im Nahkampf</indent>\n• <indent=3%>Gut gegen alle Ziele</indent>\n• <indent=3%>Zerschmettert Rüstungen</indent>",
+  "• <indent=3%>Effective in melee</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Can be traded for Salvagers</indent>": "• <indent=3%>Effektiv im Nahkampf</indent>\n• <indent=3%>Gut gegen Infanterie</indent>\n• <indent=3%>Gegen Berger tauschbar</indent>",
   "• <indent=3%>Trades the unit for Salvagers</indent>\n• <indent=3%>Increases maximum HP</indent>\n\nGrants ability:\n• <indent=3%><b>Jump Packs</b></indent>": "• <indent=3%>Tauscht die Einheit gegen Berger</indent>\n• <indent=3%>Erhöht die maximalen LP</indent>\n\nGewährt Fähigkeit:\n• <indent=3%><b>Sprungmodule</b></indent>",
-  "• <indent=3%>High-damage marksman</indent>\n• <indent=3%>Effective at range</indent>\n• <indent=3%>Repairs vehicles</indent>": "• <indent=3%>Schütze mit hohem Schaden</indent>\n• <indent=3%>Effektiv auf Distanz</indent>\n• <indent=3%>Repariert Fahrzeuge</indent>",
+  "• <indent=3%>High-damage marksman</indent>\n• <indent=3%>Effective at range</indent>\n• <indent=3%>Repairs vehicles</indent>": "• <indent=3%>Tödlicher Scharfschütze</indent>\n• <indent=3%>Effektiv auf Distanz</indent>\n• <indent=3%>Repariert Fahrzeuge</indent>",
   "Grenade Launchers": "Granatwerfer",
   "Swift Hearthguard Muster": "Schnelles Flammenwächter-Aufgebot",
   "Volkanite Overcharge": "Volkit-Überladung",
@@ -289,7 +289,7 @@
  "borrowed": {
   "bdg_spm_droppod_stormbolter_s1_description": [
    "8e8a0ea7",
-   "• <indent=3%>Mit Boltkanone bewaffnet</indent>\n• <indent=3%>Gut gegen Infanterie</indent>\n• <indent=3%>Niedrige Widerstandskraft</indent>"
+   "• <indent=3%>Mit Boltkanone bewaffnet</indent>\n• <indent=3%>Gut gegen Infanterie</indent>\n• <indent=3%>Hält wenig aus</indent>"
   ],
   "bdg_spm_droppod_stormbolter_s1_name": [
    "914db1bc",
@@ -583,6 +583,14 @@
    "c4873e68",
    "Chthonische Bêserker"
   ],
+  "unit_spm_asintercessor_chainswd_default_role": [
+   "f7486c99",
+   "Nahkämpfer"
+  ],
+  "unit_spm_asintjumppack_jump_description": [
+   "497dbcdd",
+   "• <indent=3%>Effektiv im Nahkampf</indent>\n• <indent=3%>Gut gegen Infanterie</indent>\n• <indent=3%>Überspringt Hürden</indent>"
+  ],
   "unit_spm_asintjumppack_jump_name": [
    "c4873e68",
    "Chthonische Bêserker"
@@ -591,17 +599,37 @@
    "c4873e68",
    "Chthonische Bêserker"
   ],
+  "unit_spm_bladeguard_default_role": [
+   "f7486c99",
+   "Nahkämpfer"
+  ],
+  "unit_spm_chaplainuniq_default_description": [
+   "5c853be3",
+   "• <indent=3%>Sehr mobiler Anführer</indent>\n• <indent=3%>Effektiv im Nahkampf</indent>\n• <indent=3%>Stärkt Verbündete</indent>"
+  ],
   "unit_spm_chaplainuniq_default_name": [
    "aea7adf5",
    "Hernkyn-Fährtenmeister"
+  ],
+  "unit_spm_chflibruniq_default_description": [
+   "5053206b",
+   "• <indent=3%>Mächtiger Psioniker</indent>\n• <indent=3%>Effektiv auf Distanz</indent>\n• <indent=3%>Stärkt Verbündete</indent>"
   ],
   "unit_spm_chflibruniq_default_name": [
    "831fb589",
    "Grimnyr"
   ],
+  "unit_spm_dreadnoughtrdm_onsgatling_default_description": [
+   "6b22a0c2",
+   "• <indent=3%>Auf jede Distanz gut</indent>\n• <indent=3%>Gut gegen Infanterie</indent>\n• <indent=3%>Kann Granaten werfen</indent>"
+  ],
   "unit_spm_dreadnoughtrdm_onsgatling_default_name": [
    "fa89671c",
    "Eisenkyn-Stahlwerker (Geschütze)"
+  ],
+  "unit_spm_dreadnoughtrdm_plasmainci_description": [
+   "622f3fb5",
+   "• <indent=3%>Auf jede Distanz gut</indent>\n• <indent=3%>Gut gegen Fahrzeuge</indent>\n• <indent=3%>Überlädt die Waffe</indent>"
   ],
   "unit_spm_dreadnoughtrdm_plasmainci_name": [
    "fa89671c",
@@ -609,31 +637,67 @@
   ],
   "unit_spm_droppod_stormbolter_description": [
    "8e8a0ea7",
-   "• <indent=3%>Mit Boltkanone bewaffnet</indent>\n• <indent=3%>Gut gegen Infanterie</indent>\n• <indent=3%>Niedrige Widerstandskraft</indent>"
+   "• <indent=3%>Mit Boltkanone bewaffnet</indent>\n• <indent=3%>Gut gegen Infanterie</indent>\n• <indent=3%>Hält wenig aus</indent>"
   ],
   "unit_spm_droppod_stormbolter_name": [
    "914db1bc",
    "Boltkanonen-Landungskapsel"
   ],
+  "unit_spm_eliminator_boltsniper_default_description": [
+   "8b1e5287",
+   "• <indent=3%>Auf große Distanz gut</indent>\n• <indent=3%>Von fern unsichtbar</indent>\n• <indent=3%>Feuert nur im Stand</indent>"
+  ],
   "unit_spm_eliminator_boltsniper_default_name": [
    "574be71c",
    "Flammkyn-Schienenschützen"
+  ],
+  "unit_spm_eliminator_boltsniper_default_role": [
+   "553c03b1",
+   "Scharfschützen"
+  ],
+  "unit_spm_eliminator_boltsniper_one_shot_description": [
+   "8b1e5287",
+   "• <indent=3%>Auf große Distanz gut</indent>\n• <indent=3%>Von fern unsichtbar</indent>\n• <indent=3%>Feuert nur im Stand</indent>"
   ],
   "unit_spm_eliminator_boltsniper_one_shot_name": [
    "574be71c",
    "Flammkyn-Schienenschützen"
   ],
+  "unit_spm_eliminator_boltsniper_one_shot_role": [
+   "553c03b1",
+   "Scharfschützen"
+  ],
+  "unit_spm_eradic_meltarifle_default_description": [
+   "6295b891",
+   "• <indent=3%>Effektiv auf Distanz</indent>\n• <indent=3%>Stark gegen Panzerung</indent>\n• <indent=3%>Gut gegen Fahrzeuge</indent>"
+  ],
   "unit_spm_eradic_meltarifle_default_name": [
    "c1f57c30",
    "Brôkhyr-Donnerkyn"
+  ],
+  "unit_spm_eradic_meltarifle_default_role": [
+   "f7c288c1",
+   "Panzerabwehr"
+  ],
+  "unit_spm_gladiator_reaper_default_description": [
+   "8bca0371",
+   "• <indent=3%>Effektiv auf Distanz</indent>\n• <indent=3%>Stark gegen Truppen</indent>\n• <indent=3%>Hält viel aus</indent>"
   ],
   "unit_spm_gladiator_reaper_default_name": [
    "28010cb3",
    "Sagitauros (Maschinenkanone)"
   ],
+  "unit_spm_gladiator_valiant_description": [
+   "4f4f1058",
+   "• <indent=3%>Effektiv auf Distanz</indent>\n• <indent=3%>Stark gegen Panzer</indent>\n• <indent=3%>Hält viel aus</indent>"
+  ],
   "unit_spm_gladiator_valiant_name": [
    "18b6b1ee",
    "Sagitauros (Strahler)"
+  ],
+  "unit_spm_infiltrat_boltcarbine_default_description": [
+   "4a1f450d",
+   "• <indent=3%>Effektiv auf Distanz</indent>\n• <indent=3%>Hohe Mobilität</indent>\n• <indent=3%>Von fern unsichtbar</indent>"
   ],
   "unit_spm_infiltrat_boltcarbine_default_name": [
    "f8651909",
@@ -647,9 +711,21 @@
    "c9d9c1d3",
    "Flammkyn-Krieger"
   ],
+  "unit_spm_invictor_incendium_default_description": [
+   "642e2f75",
+   "• <indent=3%>Stark gegen Truppen</indent>\n• <indent=3%>Flächenschaden</indent>\n• <indent=3%>Hohe Mobilität</indent>"
+  ],
   "unit_spm_invictor_incendium_default_name": [
    "3b6c297d",
    "Eisenkyn-Stahlwerker (Handschuhe)"
+  ],
+  "unit_spm_invictor_incendium_default_role": [
+   "b41da2c0",
+   "Anti-Truppen-Läufer"
+  ],
+  "unit_spm_invictor_twinautocannon_description": [
+   "f68976bf",
+   "• <indent=3%>Gut gegen Panzerung</indent>\n• <indent=3%>Gut gegen Fahrzeuge</indent>\n• <indent=3%>Hohe Mobilität</indent>"
   ],
   "unit_spm_invictor_twinautocannon_name": [
    "3b6c297d",
@@ -663,25 +739,61 @@
    "ba954f4b",
    "Brôkhyr-Eisenführer"
   ],
+  "unit_spm_primarch_lion_description": [
+   "22bb0c54",
+   "• <indent=3%>Nicht aufzuhalten</indent>\n• <indent=3%>Stark gegen alle Ziele</indent>\n• <indent=3%>Hält sehr viel aus</indent>"
+  ],
+  "unit_spm_repulsorexec_lasdestroyer_description": [
+   "ceaf2784",
+   "• <indent=3%>Stark gegen alle Ziele</indent>\n• <indent=3%>Kann Granaten werfen</indent>\n• <indent=3%>Hält sehr viel aus</indent>"
+  ],
   "unit_spm_repulsorexec_lasdestroyer_name": [
    "c55cd117",
    "Hekaton-Landfestung"
+  ],
+  "unit_spm_repulsorexec_lasdestroyer_role": [
+   "081aa1b2",
+   "Superschwerer Panzer"
+  ],
+  "unit_spm_repulsorexec_plasmainci_default_description": [
+   "ceaf2784",
+   "• <indent=3%>Stark gegen alle Ziele</indent>\n• <indent=3%>Kann Granaten werfen</indent>\n• <indent=3%>Hält sehr viel aus</indent>"
   ],
   "unit_spm_repulsorexec_plasmainci_default_name": [
    "c55cd117",
    "Hekaton-Landfestung"
   ],
+  "unit_spm_repulsorexec_plasmainci_default_role": [
+   "081aa1b2",
+   "Superschwerer Panzer"
+  ],
+  "unit_spm_termcptuniq_assaultcannon_description": [
+   "d0fa7c6a",
+   "• <indent=3%>Echter Alleskönner</indent>\n• <indent=3%>Hält viel aus</indent>\n• <indent=3%>Niedrige Mobilität</indent>"
+  ],
   "unit_spm_termcptuniq_assaultcannon_name": [
    "558655fc",
    "Einhyr-Champion"
+  ],
+  "unit_spm_termcptuniq_default_description": [
+   "d0fa7c6a",
+   "• <indent=3%>Echter Alleskönner</indent>\n• <indent=3%>Hält viel aus</indent>\n• <indent=3%>Niedrige Mobilität</indent>"
   ],
   "unit_spm_termcptuniq_default_name": [
    "558655fc",
    "Einhyr-Champion"
   ],
+  "unit_spm_termcptuniq_hammer_description": [
+   "d0fa7c6a",
+   "• <indent=3%>Echter Alleskönner</indent>\n• <indent=3%>Hält viel aus</indent>\n• <indent=3%>Niedrige Mobilität</indent>"
+  ],
   "unit_spm_termcptuniq_hammer_name": [
    "558655fc",
    "Einhyr-Champion"
+  ],
+  "unit_spm_terminator_stormbolter_default_description": [
+   "8f5c7abb",
+   "• <indent=3%>Gut gegen alle Ziele</indent>\n• <indent=3%>Hält sehr viel aus</indent>\n• <indent=3%>Niedrige Mobilität</indent>"
   ],
   "unit_spm_terminator_stormbolter_default_name": [
    "13b250b3",
@@ -689,7 +801,7 @@
   ],
   "upg_spm_asintercessorsgt_hmrplasma_description": [
    "2fb7b8a9",
-   "• <indent=3%>Tauscht die Bewaffnung eines Mitglieds</indent>\n• <indent=3%>Gut gegen schwer gepanzerte Einheiten</indent>\n\nGewährt Fähigkeit:\n• <indent=3%><b>Überladenes Plasma</b></indent>"
+   "• <indent=3%>Tauscht die Bewaffnung eines Mitglieds</indent>\n• <indent=3%>Gut gegen Panzerung</indent>\n\nGewährt Fähigkeit:\n• <indent=3%><b>Überladenes Plasma</b></indent>"
   ],
   "upg_spm_asintjumppack_chainswd_description": [
    "051a68e0",
@@ -697,7 +809,7 @@
   ],
   "upg_spm_asintjumppacksgt_hmrplasma_description": [
    "2fb7b8a9",
-   "• <indent=3%>Tauscht die Bewaffnung eines Mitglieds</indent>\n• <indent=3%>Gut gegen schwer gepanzerte Einheiten</indent>\n\nGewährt Fähigkeit:\n• <indent=3%><b>Überladenes Plasma</b></indent>"
+   "• <indent=3%>Tauscht die Bewaffnung eines Mitglieds</indent>\n• <indent=3%>Gut gegen Panzerung</indent>\n\nGewährt Fähigkeit:\n• <indent=3%><b>Überladenes Plasma</b></indent>"
   ],
   "upg_spm_chflibruniq_smite_ability_name": [
    "28e783d5",
@@ -717,7 +829,7 @@
   ],
   "upg_spm_dreadnoughtrdm_plasmainci_description": [
    "3efd80d2",
-   "• <indent=3%>Gut gegen schwer gepanzerte Einheiten</indent>\n• <indent=3%>Gut gegen Fahrzeuge</indent>\n\nGewährt Fähigkeit:\n• <indent=3%><b>Ionen-Überladung</b></indent>"
+   "• <indent=3%>Gut gegen Panzerung</indent>\n• <indent=3%>Gut gegen Fahrzeuge</indent>\n\nGewährt Fähigkeit:\n• <indent=3%><b>Ionen-Überladung</b></indent>"
   ],
   "upg_spm_infiltrat_cp_description": [
    "cfd9ce1d",
@@ -729,7 +841,7 @@
   ],
   "upg_spm_intercessorsgt_hmrplasma_description": [
    "2fb7b8a9",
-   "• <indent=3%>Tauscht die Bewaffnung eines Mitglieds</indent>\n• <indent=3%>Gut gegen schwer gepanzerte Einheiten</indent>\n\nGewährt Fähigkeit:\n• <indent=3%><b>Überladenes Plasma</b></indent>"
+   "• <indent=3%>Tauscht die Bewaffnung eines Mitglieds</indent>\n• <indent=3%>Gut gegen Panzerung</indent>\n\nGewährt Fähigkeit:\n• <indent=3%><b>Überladenes Plasma</b></indent>"
   ],
   "upg_spm_invictor_fragstormgrenadelauncher_name": [
    "0b28a76d",
@@ -789,7 +901,7 @@
   ],
   "upg_spm_repulsorexec_plasmainci_description": [
    "c7a77455",
-   "• <indent=3%>Gut gegen gepanzerte Einheiten</indent>\n• <indent=3%>Verursacht Flächenschaden</indent>\n\nGewährt Fähigkeit:\n• <indent=3%><b>Ionen-Überladung</b></indent>"
+   "• <indent=3%>Gut gegen gepanzerte Einheiten</indent>\n• <indent=3%>Flächenschaden</indent>\n\nGewährt Fähigkeit:\n• <indent=3%><b>Ionen-Überladung</b></indent>"
   ],
   "upg_spm_repulsorexec_plasmainci_overcharge_name": [
    "9dee9188",

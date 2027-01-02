@@ -15,12 +15,12 @@
   "Yield": "Urobek",
   "A Kindred fights for what the ground holds. Every point taken and every post kept is entered in the ledger.": "Ród walczy o to, co kryje ziemia. Każdy zajęty punkt i każdy utrzymany posterunek trafia do księgi.",
   "Short-Range Infantry": "Piechota Krótkiego Zasięgu",
-  "• <indent=3%>Effective at short range</indent>\n• <indent=3%>Burns whole squads</indent>\n• <indent=3%>Good versus infantry</indent>": "• <indent=3%>Skuteczność na krótki dystans</indent>\n• <indent=3%>Pali całe oddziały</indent>\n• <indent=3%>Dobra skuteczność przeciwko piechocie</indent>",
+  "• <indent=3%>Effective at short range</indent>\n• <indent=3%>Burns whole squads</indent>\n• <indent=3%>Good versus infantry</indent>": "• <indent=3%>Dobre na krótki zasięg</indent>\n• <indent=3%>Pali całe oddziały</indent>\n• <indent=3%>Dobre na piechotę</indent>",
   "Gravitic Grenades": "Granaty Grawityczne",
   "Weak Point Found": "Znaleziony Słaby Punkt",
   "Redeployment Time": "Czas do ponownego rozmieszczenia",
   "Kindred Lord": "Władca Rodu",
-  "• <indent=3%>Good versus heavy armour</indent>\n• <indent=3%>Good versus vehicles</indent>\n\nGrants ability:\n• <indent=3%><b>Volkanite Overcharge</b></indent>": "• <indent=3%>Dobra skuteczność przeciwko ciężko opancerzonym celom</indent>\n• <indent=3%>Dobra skuteczność przeciwko pojazdom</indent>\n\nZapewnia zdolność:\n• <indent=3%><b>Przeciążenie Wolkanitu</b></indent>",
+  "• <indent=3%>Good versus heavy armour</indent>\n• <indent=3%>Good versus vehicles</indent>\n\nGrants ability:\n• <indent=3%><b>Volkanite Overcharge</b></indent>": "• <indent=3%>Dobre na pancerz</indent>\n• <indent=3%>Dobre na pojazdy</indent>\n\nZapewnia zdolność:\n• <indent=3%><b>Przeciążenie Wolkanitu</b></indent>",
   "Judged Wanting": "Osądzeni i Winni",
   "Enemies in range take more damage for a duration. Several squads with it count once.": "Przez pewien czas wrogowie w zasięgu odnoszą większe obrażenia. Efekty kilku takich oddziałów nie sumują się.",
   "Stimm Surge": "Przypływ Stymulantów",
@@ -56,11 +56,11 @@
   "Salvage Rights": "Prawo Odzysku",
   "Ancestral Wrath: Lightning": "Gniew Przodków: Błyskawica",
   "Fast Skimmers": "Szybkie Ślizgacze",
-  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Very high mobility</indent>\n• <indent=3%>Reveals hidden enemies</indent>": "• <indent=3%>Dobra skuteczność przeciwko piechocie</indent>\n• <indent=3%>Bardzo wysoka mobilność</indent>\n• <indent=3%>Ujawnia ukrytych wrogów</indent>",
-  "• <indent=3%>Excels in melee</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Shatters enemy armour</indent>": "• <indent=3%>Wyjątkowa skuteczność w walce wręcz</indent>\n• <indent=3%>Dobra skuteczność przeciwko wszystkim celom</indent>\n• <indent=3%>Kruszy pancerz wrogów</indent>",
-  "• <indent=3%>Effective in melee</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Can be traded for Salvagers</indent>": "• <indent=3%>Skuteczność w walce wręcz</indent>\n• <indent=3%>Dobra skuteczność przeciwko piechocie</indent>\n• <indent=3%>Może zostać wymieniona na Zbieraczy</indent>",
+  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Very high mobility</indent>\n• <indent=3%>Reveals hidden enemies</indent>": "• <indent=3%>Dobre na piechotę</indent>\n• <indent=3%>Ogromna mobilność</indent>\n• <indent=3%>Ujawnia ukrytych</indent>",
+  "• <indent=3%>Excels in melee</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Shatters enemy armour</indent>": "• <indent=3%>Świetne w zwarciu</indent>\n• <indent=3%>Dobre na każdy cel</indent>\n• <indent=3%>Kruszy pancerz wrogów</indent>",
+  "• <indent=3%>Effective in melee</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Can be traded for Salvagers</indent>": "• <indent=3%>Dobre w zwarciu</indent>\n• <indent=3%>Dobre na piechotę</indent>\n• <indent=3%>Wymienne na Zbieraczy</indent>",
   "• <indent=3%>Trades the unit for Salvagers</indent>\n• <indent=3%>Increases maximum HP</indent>\n\nGrants ability:\n• <indent=3%><b>Jump Packs</b></indent>": "• <indent=3%>Wymienia jednostkę na Zbieraczy</indent>\n• <indent=3%>Zwiększa maksymalną liczbę PZ</indent>\n\nZapewnia zdolność:\n• <indent=3%><b>Plecak Odrzutowy</b></indent>",
-  "• <indent=3%>High-damage marksman</indent>\n• <indent=3%>Effective at range</indent>\n• <indent=3%>Repairs vehicles</indent>": "• <indent=3%>Strzelec o dużej sile rażenia</indent>\n• <indent=3%>Skuteczność na dystans</indent>\n• <indent=3%>Naprawia pojazdy</indent>",
+  "• <indent=3%>High-damage marksman</indent>\n• <indent=3%>Effective at range</indent>\n• <indent=3%>Repairs vehicles</indent>": "• <indent=3%>Zabójczy strzelec</indent>\n• <indent=3%>Dobre na dystans</indent>\n• <indent=3%>Naprawia pojazdy</indent>",
   "Grenade Launchers": "Granatniki",
   "Swift Hearthguard Muster": "Szybki Zaciąg Gwardii Ogniska",
   "Volkanite Overcharge": "Przeciążenie Wolkanitu",
@@ -289,7 +289,7 @@
  "borrowed": {
   "bdg_spm_droppod_stormbolter_s1_description": [
    "8e8a0ea7",
-   "• <indent=3%>Ma Działo Boltowe</indent>\n• <indent=3%>Dobra skuteczność przeciwko piechocie</indent>\n• <indent=3%>Niska wytrzymałość</indent>"
+   "• <indent=3%>Ma Działo Boltowe</indent>\n• <indent=3%>Dobre na piechotę</indent>\n• <indent=3%>Niska wytrzymałość</indent>"
   ],
   "bdg_spm_droppod_stormbolter_s1_name": [
    "914db1bc",
@@ -583,6 +583,14 @@
    "c4873e68",
    "Cthoniańscy Berserkowie"
   ],
+  "unit_spm_asintercessor_chainswd_default_role": [
+   "f7486c99",
+   "Piechota do zwarcia"
+  ],
+  "unit_spm_asintjumppack_jump_description": [
+   "497dbcdd",
+   "• <indent=3%>Dobre w zwarciu</indent>\n• <indent=3%>Dobre na piechotę</indent>\n• <indent=3%>Pokonuje przeszkody</indent>"
+  ],
   "unit_spm_asintjumppack_jump_name": [
    "c4873e68",
    "Cthoniańscy Berserkowie"
@@ -591,69 +599,149 @@
    "c4873e68",
    "Cthoniańscy Berserkowie"
   ],
+  "unit_spm_bladeguard_default_role": [
+   "f7486c99",
+   "Piechota do zwarcia"
+  ],
+  "unit_spm_chaplainuniq_default_description": [
+   "5c853be3",
+   "• <indent=3%>Zwinny dowódca</indent>\n• <indent=3%>Dobre w zwarciu</indent>\n• <indent=3%>Wzmacnia swoich</indent>"
+  ],
   "unit_spm_chaplainuniq_default_name": [
    "aea7adf5",
    "Mistrz Szlaku Hernkyn"
+  ],
+  "unit_spm_chflibruniq_default_description": [
+   "5053206b",
+   "• <indent=3%>Potężny psionik</indent>\n• <indent=3%>Dobre na dystans</indent>\n• <indent=3%>Wzmacnia swoich</indent>"
   ],
   "unit_spm_chflibruniq_default_name": [
    "831fb589",
    "Grimnyr"
   ],
+  "unit_spm_dreadnoughtrdm_onsgatling_default_description": [
+   "6b22a0c2",
+   "• <indent=3%>Na każdy dystans</indent>\n• <indent=3%>Dobre na piechotę</indent>\n• <indent=3%>Wystrzeliwuje granaty</indent>"
+  ],
   "unit_spm_dreadnoughtrdm_onsgatling_default_name": [
    "fa89671c",
    "Steeljack Ironkin (Działa)"
+  ],
+  "unit_spm_dreadnoughtrdm_onsgatling_default_role": [
+   "838bc293",
+   "Maszyna Krocząca"
+  ],
+  "unit_spm_dreadnoughtrdm_plasmainci_description": [
+   "622f3fb5",
+   "• <indent=3%>Na każdy dystans</indent>\n• <indent=3%>Dobre na pojazdy</indent>\n• <indent=3%>Może przeciążyć broń</indent>"
   ],
   "unit_spm_dreadnoughtrdm_plasmainci_name": [
    "fa89671c",
    "Steeljack Ironkin (Działa)"
   ],
+  "unit_spm_dreadnoughtrdm_plasmainci_role": [
+   "838bc293",
+   "Maszyna Krocząca"
+  ],
   "unit_spm_droppod_stormbolter_description": [
    "8e8a0ea7",
-   "• <indent=3%>Ma Działo Boltowe</indent>\n• <indent=3%>Dobra skuteczność przeciwko piechocie</indent>\n• <indent=3%>Niska wytrzymałość</indent>"
+   "• <indent=3%>Ma Działo Boltowe</indent>\n• <indent=3%>Dobre na piechotę</indent>\n• <indent=3%>Niska wytrzymałość</indent>"
   ],
   "unit_spm_droppod_stormbolter_name": [
    "914db1bc",
    "Kapsuła Desantowa z Działem Boltowym"
   ],
+  "unit_spm_eliminator_boltsniper_default_description": [
+   "8b1e5287",
+   "• <indent=3%>Dobre na długi dystans</indent>\n• <indent=3%>Niewidoczne z daleka</indent>\n• <indent=3%>Strzela tylko z miejsca</indent>"
+  ],
   "unit_spm_eliminator_boltsniper_default_name": [
    "574be71c",
    "Hearthkyn z Karabinami Szynowymi"
+  ],
+  "unit_spm_eliminator_boltsniper_one_shot_description": [
+   "8b1e5287",
+   "• <indent=3%>Dobre na długi dystans</indent>\n• <indent=3%>Niewidoczne z daleka</indent>\n• <indent=3%>Strzela tylko z miejsca</indent>"
   ],
   "unit_spm_eliminator_boltsniper_one_shot_name": [
    "574be71c",
    "Hearthkyn z Karabinami Szynowymi"
   ],
+  "unit_spm_eradic_meltarifle_default_description": [
+   "6295b891",
+   "• <indent=3%>Dobre na dystans</indent>\n• <indent=3%>Świetne na pancerz</indent>\n• <indent=3%>Dobre na pojazdy</indent>"
+  ],
   "unit_spm_eradic_meltarifle_default_name": [
    "c1f57c30",
    "Thunderkyn Brôkhyr"
+  ],
+  "unit_spm_eradic_meltarifle_default_role": [
+   "f7c288c1",
+   "Piechota na pancerz"
+  ],
+  "unit_spm_gladiator_reaper_default_description": [
+   "8bca0371",
+   "• <indent=3%>Dobre na dystans</indent>\n• <indent=3%>Świetne na piechotę</indent>\n• <indent=3%>Duża wytrzymałość</indent>"
   ],
   "unit_spm_gladiator_reaper_default_name": [
    "28010cb3",
    "Sagitaur (Działo Automatyczne)"
   ],
+  "unit_spm_gladiator_valiant_description": [
+   "4f4f1058",
+   "• <indent=3%>Dobre na dystans</indent>\n• <indent=3%>Świetne na pojazdy</indent>\n• <indent=3%>Duża wytrzymałość</indent>"
+  ],
   "unit_spm_gladiator_valiant_name": [
    "18b6b1ee",
    "Sagitaur (Emiter)"
+  ],
+  "unit_spm_infiltrat_boltcarbine_default_description": [
+   "4a1f450d",
+   "• <indent=3%>Dobre na dystans</indent>\n• <indent=3%>Wysoka mobilność</indent>\n• <indent=3%>Niewidoczne z daleka</indent>"
   ],
   "unit_spm_infiltrat_boltcarbine_default_name": [
    "f8651909",
    "Zbieracze Hearthkyn"
   ],
+  "unit_spm_intercessor_auxgrenade_description": [
+   "a10b8689",
+   "• <indent=3%>Dobre na dystans</indent>\n• <indent=3%>Dobre na piechotę</indent>\n• <indent=3%>Może rzucać granaty</indent>"
+  ],
   "unit_spm_intercessor_auxgrenade_name": [
    "c9d9c1d3",
    "Wojownicy Hearthkyn"
+  ],
+  "unit_spm_intercessor_boltrifle_default_description": [
+   "a10b8689",
+   "• <indent=3%>Dobre na dystans</indent>\n• <indent=3%>Dobre na piechotę</indent>\n• <indent=3%>Może rzucać granaty</indent>"
   ],
   "unit_spm_intercessor_boltrifle_default_name": [
    "c9d9c1d3",
    "Wojownicy Hearthkyn"
   ],
+  "unit_spm_invictor_incendium_default_description": [
+   "642e2f75",
+   "• <indent=3%>Świetne na piechotę</indent>\n• <indent=3%>Obrażenia obszarowe</indent>\n• <indent=3%>Wysoka mobilność</indent>"
+  ],
   "unit_spm_invictor_incendium_default_name": [
    "3b6c297d",
    "Steeljack Ironkin (Rękawice)"
   ],
+  "unit_spm_invictor_incendium_default_role": [
+   "b41da2c0",
+   "Kroczący na piechotę"
+  ],
+  "unit_spm_invictor_twinautocannon_description": [
+   "f68976bf",
+   "• <indent=3%>Dobre na pancerz</indent>\n• <indent=3%>Dobre na pojazdy</indent>\n• <indent=3%>Wysoka mobilność</indent>"
+  ],
   "unit_spm_invictor_twinautocannon_name": [
    "3b6c297d",
    "Steeljack Ironkin (Rękawice)"
+  ],
+  "unit_spm_invictor_twinautocannon_role": [
+   "838bc293",
+   "Maszyna Krocząca"
   ],
   "unit_spm_outrider_standard_default_name": [
    "c65cacd0",
@@ -663,25 +751,53 @@
    "ba954f4b",
    "Mistrz Żelaza Brôkhyr"
   ],
+  "unit_spm_primarch_lion_description": [
+   "22bb0c54",
+   "• <indent=3%>Nie do powstrzymania</indent>\n• <indent=3%>Świetne na każdy cel</indent>\n• <indent=3%>Wielka wytrzymałość</indent>"
+  ],
+  "unit_spm_repulsorexec_lasdestroyer_description": [
+   "ceaf2784",
+   "• <indent=3%>Świetne na każdy cel</indent>\n• <indent=3%>Wystrzeliwuje granaty</indent>\n• <indent=3%>Wielka wytrzymałość</indent>"
+  ],
   "unit_spm_repulsorexec_lasdestroyer_name": [
    "c55cd117",
    "Lądowa Forteca Hekaton"
+  ],
+  "unit_spm_repulsorexec_plasmainci_default_description": [
+   "ceaf2784",
+   "• <indent=3%>Świetne na każdy cel</indent>\n• <indent=3%>Wystrzeliwuje granaty</indent>\n• <indent=3%>Wielka wytrzymałość</indent>"
   ],
   "unit_spm_repulsorexec_plasmainci_default_name": [
    "c55cd117",
    "Lądowa Forteca Hekaton"
   ],
+  "unit_spm_termcptuniq_assaultcannon_description": [
+   "d0fa7c6a",
+   "• <indent=3%>Wszechstronne</indent>\n• <indent=3%>Duża wytrzymałość</indent>\n• <indent=3%>Niska mobilność</indent>"
+  ],
   "unit_spm_termcptuniq_assaultcannon_name": [
    "558655fc",
    "Czempion Einhyr"
+  ],
+  "unit_spm_termcptuniq_default_description": [
+   "d0fa7c6a",
+   "• <indent=3%>Wszechstronne</indent>\n• <indent=3%>Duża wytrzymałość</indent>\n• <indent=3%>Niska mobilność</indent>"
   ],
   "unit_spm_termcptuniq_default_name": [
    "558655fc",
    "Czempion Einhyr"
   ],
+  "unit_spm_termcptuniq_hammer_description": [
+   "d0fa7c6a",
+   "• <indent=3%>Wszechstronne</indent>\n• <indent=3%>Duża wytrzymałość</indent>\n• <indent=3%>Niska mobilność</indent>"
+  ],
   "unit_spm_termcptuniq_hammer_name": [
    "558655fc",
    "Czempion Einhyr"
+  ],
+  "unit_spm_terminator_stormbolter_default_description": [
+   "8f5c7abb",
+   "• <indent=3%>Dobre na każdy cel</indent>\n• <indent=3%>Wielka wytrzymałość</indent>\n• <indent=3%>Niska mobilność</indent>"
   ],
   "unit_spm_terminator_stormbolter_default_name": [
    "13b250b3",
@@ -689,7 +805,7 @@
   ],
   "upg_spm_asintercessorsgt_hmrplasma_description": [
    "2fb7b8a9",
-   "• <indent=3%>Zamienia uzbrojenie jednego członka</indent>\n• <indent=3%>Dobra skuteczność przeciwko ciężko opancerzonym celom</indent>\n\nZapewnia zdolność:\n• <indent=3%><b>Przeciążona Plazma</b></indent>"
+   "• <indent=3%>Zamienia uzbrojenie jednego członka</indent>\n• <indent=3%>Dobre na pancerz</indent>\n\nZapewnia zdolność:\n• <indent=3%><b>Przeciążona Plazma</b></indent>"
   ],
   "upg_spm_asintjumppack_chainswd_description": [
    "051a68e0",
@@ -697,7 +813,7 @@
   ],
   "upg_spm_asintjumppacksgt_hmrplasma_description": [
    "2fb7b8a9",
-   "• <indent=3%>Zamienia uzbrojenie jednego członka</indent>\n• <indent=3%>Dobra skuteczność przeciwko ciężko opancerzonym celom</indent>\n\nZapewnia zdolność:\n• <indent=3%><b>Przeciążona Plazma</b></indent>"
+   "• <indent=3%>Zamienia uzbrojenie jednego członka</indent>\n• <indent=3%>Dobre na pancerz</indent>\n\nZapewnia zdolność:\n• <indent=3%><b>Przeciążona Plazma</b></indent>"
   ],
   "upg_spm_chflibruniq_smite_ability_name": [
    "28e783d5",
@@ -713,11 +829,11 @@
   ],
   "upg_spm_dreadnoughtrdm_onsgatling_description": [
    "2a5cc489",
-   "• <indent=3%>Dobra skuteczność przeciwko piechocie</indent>\n• <indent=3%>Ignoruje osłony i garnizony</indent>\n\nZapewnia zdolność:\n• <indent=3%><b>Granatniki</b></indent>"
+   "• <indent=3%>Dobre na piechotę</indent>\n• <indent=3%>Ignoruje osłony i garnizony</indent>\n\nZapewnia zdolność:\n• <indent=3%><b>Granatniki</b></indent>"
   ],
   "upg_spm_dreadnoughtrdm_plasmainci_description": [
    "3efd80d2",
-   "• <indent=3%>Dobra skuteczność przeciwko ciężko opancerzonym celom</indent>\n• <indent=3%>Dobra skuteczność przeciwko pojazdom</indent>\n\nZapewnia zdolność:\n• <indent=3%><b>Przeciążenie Jonowe</b></indent>"
+   "• <indent=3%>Dobre na pancerz</indent>\n• <indent=3%>Dobre na pojazdy</indent>\n\nZapewnia zdolność:\n• <indent=3%><b>Przeciążenie Jonowe</b></indent>"
   ],
   "upg_spm_infiltrat_cp_description": [
    "cfd9ce1d",
@@ -729,7 +845,7 @@
   ],
   "upg_spm_intercessorsgt_hmrplasma_description": [
    "2fb7b8a9",
-   "• <indent=3%>Zamienia uzbrojenie jednego członka</indent>\n• <indent=3%>Dobra skuteczność przeciwko ciężko opancerzonym celom</indent>\n\nZapewnia zdolność:\n• <indent=3%><b>Przeciążona Plazma</b></indent>"
+   "• <indent=3%>Zamienia uzbrojenie jednego członka</indent>\n• <indent=3%>Dobre na pancerz</indent>\n\nZapewnia zdolność:\n• <indent=3%><b>Przeciążona Plazma</b></indent>"
   ],
   "upg_spm_invictor_fragstormgrenadelauncher_name": [
    "0b28a76d",
@@ -753,11 +869,11 @@
   ],
   "upg_spm_phoboscptuniq_weapon_default_description": [
    "a52d3748",
-   "• <indent=3%>Dobra skuteczność przeciwko piechocie</indent>\n• <indent=3%>Daleki zasięg</indent>\n\nZapewnia zdolność:\n• <indent=3%><b>Strzał Grawitonowy</b></indent>"
+   "• <indent=3%>Dobre na piechotę</indent>\n• <indent=3%>Daleki zasięg</indent>\n\nZapewnia zdolność:\n• <indent=3%><b>Strzał Grawitonowy</b></indent>"
   ],
   "upg_spm_phoboscptuniq_weapon_plasma_description": [
    "c77a92d2",
-   "• <indent=3%>Dobra skuteczność przeciwko pojazdom</indent>\n• <indent=3%>Zwiększa prędkość ruchu</indent>\n\nZapewnia zdolność:\n• <indent=3%><b>Konwersja Plazmy: Przeciążenie</b></indent>"
+   "• <indent=3%>Dobre na pojazdy</indent>\n• <indent=3%>Zwiększa prędkość ruchu</indent>\n\nZapewnia zdolność:\n• <indent=3%><b>Konwersja Plazmy: Przeciążenie</b></indent>"
   ],
   "upg_spm_powergenerator1_name": [
    "652ca782",
@@ -789,7 +905,7 @@
   ],
   "upg_spm_repulsorexec_plasmainci_description": [
    "c7a77455",
-   "• <indent=3%>Dobra skuteczność przeciwko opancerzonym celom</indent>\n• <indent=3%>Zadaje obrażenia obszarowe</indent>\n\nZapewnia zdolność:\n• <indent=3%><b>Przeciążenie Jonowe</b></indent>"
+   "• <indent=3%>Dobra skuteczność przeciwko opancerzonym celom</indent>\n• <indent=3%>Obrażenia obszarowe</indent>\n\nZapewnia zdolność:\n• <indent=3%><b>Przeciążenie Jonowe</b></indent>"
   ],
   "upg_spm_repulsorexec_plasmainci_overcharge_name": [
    "9dee9188",

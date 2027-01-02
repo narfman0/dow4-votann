@@ -57,10 +57,10 @@
   "Ancestral Wrath: Lightning": "선조의 분노: 번개",
   "Fast Skimmers": "고속 스키머",
   "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Very high mobility</indent>\n• <indent=3%>Reveals hidden enemies</indent>": "• <indent=3%>보병을 상대로 좋음</indent>\n• <indent=3%>매우 높은 기동성</indent>\n• <indent=3%>숨은 적을 드러냄</indent>",
-  "• <indent=3%>Excels in melee</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Shatters enemy armour</indent>": "• <indent=3%>근접전에 매우 뛰어남</indent>\n• <indent=3%>모든 대상을 상대로 좋음</indent>\n• <indent=3%>적의 장갑을 산산이 부숨</indent>",
+  "• <indent=3%>Excels in melee</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Shatters enemy armour</indent>": "• <indent=3%>근접전에 매우 뛰어남</indent>\n• <indent=3%>모든 대상에 강함</indent>\n• <indent=3%>적의 장갑을 산산이 부숨</indent>",
   "• <indent=3%>Effective in melee</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Can be traded for Salvagers</indent>": "• <indent=3%>근접전에 효과적임</indent>\n• <indent=3%>보병을 상대로 좋음</indent>\n• <indent=3%>샐비저로 교체 가능</indent>",
   "• <indent=3%>Trades the unit for Salvagers</indent>\n• <indent=3%>Increases maximum HP</indent>\n\nGrants ability:\n• <indent=3%><b>Jump Packs</b></indent>": "• <indent=3%>유닛을 샐비저로 교체함</indent>\n• <indent=3%>최대 체력이 증가함</indent>\n\n능력 부여:\n• <indent=3%><b>점프 팩</b></indent>",
-  "• <indent=3%>High-damage marksman</indent>\n• <indent=3%>Effective at range</indent>\n• <indent=3%>Repairs vehicles</indent>": "• <indent=3%>높은 피해를 주는 저격수</indent>\n• <indent=3%>원거리에서 효과적임</indent>\n• <indent=3%>차량을 수리함</indent>",
+  "• <indent=3%>High-damage marksman</indent>\n• <indent=3%>Effective at range</indent>\n• <indent=3%>Repairs vehicles</indent>": "• <indent=3%>치명적인 저격수</indent>\n• <indent=3%>원거리에서 효과적임</indent>\n• <indent=3%>차량을 수리함</indent>",
   "Grenade Launchers": "유탄 발사기",
   "Swift Hearthguard Muster": "신속한 하스가드 소집",
   "Volkanite Overcharge": "볼카나이트 과충전",
@@ -583,6 +583,10 @@
    "c4873e68",
    "크토니안 광전사"
   ],
+  "unit_spm_asintjumppack_jump_description": [
+   "497dbcdd",
+   "• <indent=3%>근접전에 효과적임</indent>\n• <indent=3%>보병을 상대로 좋음</indent>\n• <indent=3%>장애물 도약 가능</indent>"
+  ],
   "unit_spm_asintjumppack_jump_name": [
    "c4873e68",
    "크토니안 광전사"
@@ -599,9 +603,17 @@
    "831fb589",
    "그림니르"
   ],
+  "unit_spm_dreadnoughtrdm_onsgatling_default_description": [
+   "6b22a0c2",
+   "• <indent=3%>모든 거리에 효과적</indent>\n• <indent=3%>보병을 상대로 좋음</indent>\n• <indent=3%>유탄 발사 가능</indent>"
+  ],
   "unit_spm_dreadnoughtrdm_onsgatling_default_name": [
    "fa89671c",
    "아이언킨 스틸잭(화기)"
+  ],
+  "unit_spm_dreadnoughtrdm_plasmainci_description": [
+   "622f3fb5",
+   "• <indent=3%>모든 거리에 효과적</indent>\n• <indent=3%>차량을 상대로 좋음</indent>\n• <indent=3%>무기 과충전 가능</indent>"
   ],
   "unit_spm_dreadnoughtrdm_plasmainci_name": [
    "fa89671c",
@@ -615,21 +627,41 @@
    "914db1bc",
    "볼트 캐논 드랍 캡슐"
   ],
+  "unit_spm_eliminator_boltsniper_default_description": [
+   "8b1e5287",
+   "• <indent=3%>장거리에서 효과적임</indent>\n• <indent=3%>먼 거리에서 보이지 않음</indent>\n• <indent=3%>이동 중 사격 불가</indent>"
+  ],
   "unit_spm_eliminator_boltsniper_default_name": [
    "574be71c",
    "하스킨 레일 라이플"
+  ],
+  "unit_spm_eliminator_boltsniper_one_shot_description": [
+   "8b1e5287",
+   "• <indent=3%>장거리에서 효과적임</indent>\n• <indent=3%>먼 거리에서 보이지 않음</indent>\n• <indent=3%>이동 중 사격 불가</indent>"
   ],
   "unit_spm_eliminator_boltsniper_one_shot_name": [
    "574be71c",
    "하스킨 레일 라이플"
   ],
+  "unit_spm_eradic_meltarifle_default_description": [
+   "6295b891",
+   "• <indent=3%>원거리에서 효과적임</indent>\n• <indent=3%>중장갑에 매우 강함</indent>\n• <indent=3%>차량을 상대로 좋음</indent>"
+  ],
   "unit_spm_eradic_meltarifle_default_name": [
    "c1f57c30",
    "브로키르 썬더킨"
   ],
+  "unit_spm_gladiator_reaper_default_description": [
+   "8bca0371",
+   "• <indent=3%>원거리에서 효과적임</indent>\n• <indent=3%>보병에 매우 강함</indent>\n• <indent=3%>내구도 높음</indent>"
+  ],
   "unit_spm_gladiator_reaper_default_name": [
    "28010cb3",
    "사지타우르(오토캐논)"
+  ],
+  "unit_spm_gladiator_valiant_description": [
+   "4f4f1058",
+   "• <indent=3%>원거리에서 효과적임</indent>\n• <indent=3%>차량에 매우 강함</indent>\n• <indent=3%>내구도 높음</indent>"
   ],
   "unit_spm_gladiator_valiant_name": [
    "18b6b1ee",
@@ -647,6 +679,10 @@
    "c9d9c1d3",
    "하스킨 워리어"
   ],
+  "unit_spm_invictor_incendium_default_description": [
+   "642e2f75",
+   "• <indent=3%>보병에 매우 강함</indent>\n• <indent=3%>광역 피해를 줌</indent>\n• <indent=3%>높은 기동성</indent>"
+  ],
   "unit_spm_invictor_incendium_default_name": [
    "3b6c297d",
    "아이언킨 스틸잭(건틀릿)"
@@ -663,25 +699,53 @@
    "ba954f4b",
    "브로키르 아이언마스터"
   ],
+  "unit_spm_primarch_lion_description": [
+   "22bb0c54",
+   "• <indent=3%>근접전에 출중함</indent>\n• <indent=3%>모든 대상에 매우 강함</indent>\n• <indent=3%>내구도 매우 높음</indent>"
+  ],
+  "unit_spm_repulsorexec_lasdestroyer_description": [
+   "ceaf2784",
+   "• <indent=3%>모든 대상에 매우 강함</indent>\n• <indent=3%>유탄 발사 가능</indent>\n• <indent=3%>내구도 매우 높음</indent>"
+  ],
   "unit_spm_repulsorexec_lasdestroyer_name": [
    "c55cd117",
    "헤카톤 랜드 포트리스"
+  ],
+  "unit_spm_repulsorexec_plasmainci_default_description": [
+   "ceaf2784",
+   "• <indent=3%>모든 대상에 매우 강함</indent>\n• <indent=3%>유탄 발사 가능</indent>\n• <indent=3%>내구도 매우 높음</indent>"
   ],
   "unit_spm_repulsorexec_plasmainci_default_name": [
    "c55cd117",
    "헤카톤 랜드 포트리스"
   ],
+  "unit_spm_termcptuniq_assaultcannon_description": [
+   "d0fa7c6a",
+   "• <indent=3%>다재다능한 만능 유닛</indent>\n• <indent=3%>내구도 높음</indent>\n• <indent=3%>낮은 기동성</indent>"
+  ],
   "unit_spm_termcptuniq_assaultcannon_name": [
    "558655fc",
    "에인히르 챔피언"
+  ],
+  "unit_spm_termcptuniq_default_description": [
+   "d0fa7c6a",
+   "• <indent=3%>다재다능한 만능 유닛</indent>\n• <indent=3%>내구도 높음</indent>\n• <indent=3%>낮은 기동성</indent>"
   ],
   "unit_spm_termcptuniq_default_name": [
    "558655fc",
    "에인히르 챔피언"
   ],
+  "unit_spm_termcptuniq_hammer_description": [
+   "d0fa7c6a",
+   "• <indent=3%>다재다능한 만능 유닛</indent>\n• <indent=3%>내구도 높음</indent>\n• <indent=3%>낮은 기동성</indent>"
+  ],
   "unit_spm_termcptuniq_hammer_name": [
    "558655fc",
    "에인히르 챔피언"
+  ],
+  "unit_spm_terminator_stormbolter_default_description": [
+   "8f5c7abb",
+   "• <indent=3%>모든 대상에 강함</indent>\n• <indent=3%>내구도 매우 높음</indent>\n• <indent=3%>낮은 기동성</indent>"
   ],
   "unit_spm_terminator_stormbolter_default_name": [
    "13b250b3",
