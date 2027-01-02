@@ -57,10 +57,16 @@
   "Ancestral Wrath: Lightning": "Ira ancestral: Relámpago",
   "Fast Skimmers": "Gravíticos rápidos",
   "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Very high mobility</indent>\n• <indent=3%>Reveals hidden enemies</indent>": "• <indent=3%>Bueno: infantería</indent>\n• <indent=3%>Movilidad muy alta</indent>\n• <indent=3%>Revela enemigos ocultos</indent>",
-  "• <indent=3%>Excels in melee</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Shatters enemy armour</indent>": "• <indent=3%>Demoledor de cerca</indent>\n• <indent=3%>Bueno contra todo</indent>\n• <indent=3%>Destroza blindajes</indent>",
+  "• <indent=3%>Excels in melee</indent>\n• <indent=3%>Good versus all foes</indent>\n• <indent=3%>Shatters enemy armour</indent>": "• <indent=3%>Demoledor de cerca</indent>\n• <indent=3%>Bueno contra todo</indent>\n• <indent=3%>Destroza blindajes</indent>",
   "• <indent=3%>Effective in melee</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Can be traded for Salvagers</indent>": "• <indent=3%>Eficaz de cerca</indent>\n• <indent=3%>Bueno: infantería</indent>\n• <indent=3%>Cambiable: Recuperadores</indent>",
   "• <indent=3%>Trades the unit for Salvagers</indent>\n• <indent=3%>Increases maximum HP</indent>\n\nGrants ability:\n• <indent=3%><b>Jump Packs</b></indent>": "• <indent=3%>Cambia la unidad por Recuperadores</indent>\n• <indent=3%>Aumenta la salud máxima</indent>\n\nOtorga la habilidad:\n• <indent=3%><b>Propulsores de salto</b></indent>",
   "• <indent=3%>High-damage marksman</indent>\n• <indent=3%>Effective at range</indent>\n• <indent=3%>Repairs vehicles</indent>": "• <indent=3%>Tirador de alto daño</indent>\n• <indent=3%>Eficaz a distancia</indent>\n• <indent=3%>Repara vehículos</indent>",
+  "• <indent=3%>Effective at all ranges</indent>\n• <indent=3%>Good versus vehicles</indent>\n• <indent=3%>Can supercharge gun</indent>": "• <indent=3%>Eficaz a todo alcance</indent>\n• <indent=3%>Bueno: vehículos</indent>\n• <indent=3%>Sobrecarga su arma</indent>",
+  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Destroys heavy armour</indent>\n• <indent=3%>Good versus vehicles</indent>": "• <indent=3%>Eficaz a distancia</indent>\n• <indent=3%>Demoledor: blindaje</indent>\n• <indent=3%>Bueno: vehículos</indent>",
+  "• <indent=3%>Breaks heavy armour</indent>\n• <indent=3%>Good versus vehicles</indent>\n• <indent=3%>High mobility</indent>": "• <indent=3%>Bueno contra blindaje</indent>\n• <indent=3%>Bueno: vehículos</indent>\n• <indent=3%>Movilidad alta</indent>",
+  "• <indent=3%>Unstoppable in melee</indent>\n• <indent=3%>Excels versus all foes</indent>\n• <indent=3%>Very high durability</indent>": "• <indent=3%>Imparable de cerca</indent>\n• <indent=3%>Demoledor con todo</indent>\n• <indent=3%>Resistencia muy alta</indent>",
+  "• <indent=3%>Excels versus all foes</indent>\n• <indent=3%>Can launch grenades</indent>\n• <indent=3%>Very high durability</indent>": "• <indent=3%>Demoledor con todo</indent>\n• <indent=3%>Lanza granadas</indent>\n• <indent=3%>Resistencia muy alta</indent>",
+  "• <indent=3%>Good versus all foes</indent>\n• <indent=3%>Very high durability</indent>\n• <indent=3%>Low mobility</indent>": "• <indent=3%>Bueno contra todo</indent>\n• <indent=3%>Resistencia muy alta</indent>\n• <indent=3%>Movilidad baja</indent>",
   "Grenade Launchers": "Lanzagranadas",
   "Swift Hearthguard Muster": "Movilización de la Guardia del Hogar",
   "Volkanite Overcharge": "Sobrecarga de volkanita",
@@ -627,10 +633,6 @@
    "fa89671c",
    "Steeljack Ironkin (armas)"
   ],
-  "unit_spm_dreadnoughtrdm_plasmainci_description": [
-   "622f3fb5",
-   "• <indent=3%>Eficaz a todo alcance</indent>\n• <indent=3%>Bueno: vehículos</indent>\n• <indent=3%>Sobrecarga su arma</indent>"
-  ],
   "unit_spm_dreadnoughtrdm_plasmainci_name": [
    "fa89671c",
    "Steeljack Ironkin (armas)"
@@ -658,10 +660,6 @@
   "unit_spm_eliminator_boltsniper_one_shot_name": [
    "574be71c",
    "Hearthkyn con rifles de riel"
-  ],
-  "unit_spm_eradic_meltarifle_default_description": [
-   "6295b891",
-   "• <indent=3%>Eficaz a distancia</indent>\n• <indent=3%>Demoledor: blindaje</indent>\n• <indent=3%>Bueno: vehículos</indent>"
   ],
   "unit_spm_eradic_meltarifle_default_name": [
    "c1f57c30",
@@ -723,10 +721,6 @@
    "3b6c297d",
    "Steeljack Ironkin (guanteletes)"
   ],
-  "unit_spm_invictor_twinautocannon_description": [
-   "f68976bf",
-   "• <indent=3%>Bueno contra blindaje</indent>\n• <indent=3%>Bueno: vehículos</indent>\n• <indent=3%>Movilidad alta</indent>"
-  ],
   "unit_spm_invictor_twinautocannon_name": [
    "3b6c297d",
    "Steeljack Ironkin (guanteletes)"
@@ -743,17 +737,9 @@
    "22bb0c54",
    "• <indent=3%>Imparable de cerca</indent>\n• <indent=3%>Demoledor con todo</indent>\n• <indent=3%>Resistencia muy alta</indent>"
   ],
-  "unit_spm_repulsorexec_lasdestroyer_description": [
-   "ceaf2784",
-   "• <indent=3%>Demoledor con todo</indent>\n• <indent=3%>Lanza granadas</indent>\n• <indent=3%>Resistencia muy alta</indent>"
-  ],
   "unit_spm_repulsorexec_lasdestroyer_name": [
    "c55cd117",
    "Fortaleza Terrestre Hekaton"
-  ],
-  "unit_spm_repulsorexec_plasmainci_default_description": [
-   "ceaf2784",
-   "• <indent=3%>Demoledor con todo</indent>\n• <indent=3%>Lanza granadas</indent>\n• <indent=3%>Resistencia muy alta</indent>"
   ],
   "unit_spm_repulsorexec_plasmainci_default_name": [
    "c55cd117",
@@ -770,10 +756,6 @@
   "unit_spm_termcptuniq_hammer_name": [
    "558655fc",
    "Campeón Einhyr"
-  ],
-  "unit_spm_terminator_stormbolter_default_description": [
-   "8f5c7abb",
-   "• <indent=3%>Bueno contra todo</indent>\n• <indent=3%>Resistencia muy alta</indent>\n• <indent=3%>Movilidad baja</indent>"
   ],
   "unit_spm_terminator_stormbolter_default_name": [
    "13b250b3",

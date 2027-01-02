@@ -57,10 +57,16 @@
   "Ancestral Wrath: Lightning": "先祖の憤怒：稲妻",
   "Fast Skimmers": "高速スキマー",
   "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Very high mobility</indent>\n• <indent=3%>Reveals hidden enemies</indent>": "• <indent=3%>歩兵に有効</indent>\n• <indent=3%>機動力が非常に高い</indent>\n• <indent=3%>隠れた敵を暴く</indent>",
-  "• <indent=3%>Excels in melee</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Shatters enemy armour</indent>": "• <indent=3%>近接攻撃が大の得意</indent>\n• <indent=3%>すべての対象に有効</indent>\n• <indent=3%>敵のアーマーを打ち砕く</indent>",
+  "• <indent=3%>Excels in melee</indent>\n• <indent=3%>Good versus all foes</indent>\n• <indent=3%>Shatters enemy armour</indent>": "• <indent=3%>近接攻撃が大の得意</indent>\n• <indent=3%>すべての対象に有効</indent>\n• <indent=3%>敵のアーマーを打ち砕く</indent>",
   "• <indent=3%>Effective in melee</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Can be traded for Salvagers</indent>": "• <indent=3%>近接攻撃を得意とする</indent>\n• <indent=3%>歩兵に有効</indent>\n• <indent=3%>サルヴェイジャーに交換可能</indent>",
   "• <indent=3%>Trades the unit for Salvagers</indent>\n• <indent=3%>Increases maximum HP</indent>\n\nGrants ability:\n• <indent=3%><b>Jump Packs</b></indent>": "• <indent=3%>ユニットがサルヴェイジャーに入れ替わる</indent>\n• <indent=3%>最大HPが増加する</indent>\n\nアビリティを付与：\n• <indent=3%><b>ジャンプパック</b></indent>",
   "• <indent=3%>High-damage marksman</indent>\n• <indent=3%>Effective at range</indent>\n• <indent=3%>Repairs vehicles</indent>": "• <indent=3%>高火力の狙撃手</indent>\n• <indent=3%>遠隔攻撃を得意とする</indent>\n• <indent=3%>ビークルを修理する</indent>",
+  "• <indent=3%>Effective at all ranges</indent>\n• <indent=3%>Good versus vehicles</indent>\n• <indent=3%>Can supercharge gun</indent>": "• <indent=3%>どの距離でも有効</indent>\n• <indent=3%>ビークルに有効</indent>\n• <indent=3%>武器の過充填が可能</indent>",
+  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Destroys heavy armour</indent>\n• <indent=3%>Good versus vehicles</indent>": "• <indent=3%>遠隔攻撃を得意とする</indent>\n• <indent=3%>重装甲にきわめて有効</indent>\n• <indent=3%>ビークルに有効</indent>",
+  "• <indent=3%>Breaks heavy armour</indent>\n• <indent=3%>Good versus vehicles</indent>\n• <indent=3%>High mobility</indent>": "• <indent=3%>ヘヴィアーマーに有効</indent>\n• <indent=3%>ビークルに有効</indent>\n• <indent=3%>機動力が高い</indent>",
+  "• <indent=3%>Unstoppable in melee</indent>\n• <indent=3%>Excels versus all foes</indent>\n• <indent=3%>Very high durability</indent>": "• <indent=3%>近接攻撃で無類の強さ</indent>\n• <indent=3%>全対象にきわめて有効</indent>\n• <indent=3%>耐久力が非常に高い</indent>",
+  "• <indent=3%>Excels versus all foes</indent>\n• <indent=3%>Can launch grenades</indent>\n• <indent=3%>Very high durability</indent>": "• <indent=3%>全対象にきわめて有効</indent>\n• <indent=3%>グレネードを投擲可能</indent>\n• <indent=3%>耐久力が非常に高い</indent>",
+  "• <indent=3%>Good versus all foes</indent>\n• <indent=3%>Very high durability</indent>\n• <indent=3%>Low mobility</indent>": "• <indent=3%>すべての対象に有効</indent>\n• <indent=3%>耐久力が非常に高い</indent>\n• <indent=3%>機動力が低い</indent>",
   "Grenade Launchers": "グレネードランチャー",
   "Swift Hearthguard Muster": "ハースガード迅速召集",
   "Volkanite Overcharge": "ヴォルカナイト・オーバーチャージ",
@@ -619,10 +625,6 @@
    "fa89671c",
    "スティールジャック（銃）"
   ],
-  "unit_spm_dreadnoughtrdm_plasmainci_description": [
-   "622f3fb5",
-   "• <indent=3%>どの距離でも有効</indent>\n• <indent=3%>ビークルに有効</indent>\n• <indent=3%>武器の過充填が可能</indent>"
-  ],
   "unit_spm_dreadnoughtrdm_plasmainci_name": [
    "fa89671c",
    "スティールジャック（銃）"
@@ -642,10 +644,6 @@
   "unit_spm_eliminator_boltsniper_one_shot_name": [
    "574be71c",
    "ハースキン・レールライフル"
-  ],
-  "unit_spm_eradic_meltarifle_default_description": [
-   "6295b891",
-   "• <indent=3%>遠隔攻撃を得意とする</indent>\n• <indent=3%>重装甲にきわめて有効</indent>\n• <indent=3%>ビークルに有効</indent>"
   ],
   "unit_spm_eradic_meltarifle_default_name": [
    "c1f57c30",
@@ -695,17 +693,9 @@
    "22bb0c54",
    "• <indent=3%>近接攻撃で無類の強さ</indent>\n• <indent=3%>全対象にきわめて有効</indent>\n• <indent=3%>耐久力が非常に高い</indent>"
   ],
-  "unit_spm_repulsorexec_lasdestroyer_description": [
-   "ceaf2784",
-   "• <indent=3%>全対象にきわめて有効</indent>\n• <indent=3%>グレネードを投擲可能</indent>\n• <indent=3%>耐久力が非常に高い</indent>"
-  ],
   "unit_spm_repulsorexec_lasdestroyer_name": [
    "c55cd117",
    "ヘカトン・ランドフォートレス"
-  ],
-  "unit_spm_repulsorexec_plasmainci_default_description": [
-   "ceaf2784",
-   "• <indent=3%>全対象にきわめて有効</indent>\n• <indent=3%>グレネードを投擲可能</indent>\n• <indent=3%>耐久力が非常に高い</indent>"
   ],
   "unit_spm_repulsorexec_plasmainci_default_name": [
    "c55cd117",

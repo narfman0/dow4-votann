@@ -84,11 +84,18 @@
   "tooltip_abi_vot_chflibruniq_smite_lightning_title": "Ancestral Wrath: Lightning",
   "unit_vot_outrider_standard_default_role": "Fast Skimmers",
   "unit_vot_outrider_standard_default_description": "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Very high mobility</indent>\n• <indent=3%>Reveals hidden enemies</indent>",
-  "unit_vot_bladeguard_default_description": "• <indent=3%>Excels in melee</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Shatters enemy armour</indent>",
+  "unit_vot_bladeguard_default_description": "• <indent=3%>Excels in melee</indent>\n• <indent=3%>Good versus all foes</indent>\n• <indent=3%>Shatters enemy armour</indent>",
   "unit_vot_asintercessor_chainswd_default_description": "• <indent=3%>Effective in melee</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Can be traded for Salvagers</indent>",
   "upg_vot_asintjumppack_chainswd_description": "• <indent=3%>Trades the unit for Salvagers</indent>\n• <indent=3%>Increases maximum HP</indent>\n\nGrants ability:\n• <indent=3%><b>Jump Packs</b></indent>",
   "unit_vot_iron_master_description": "• <indent=3%>High-damage marksman</indent>\n• <indent=3%>Effective at range</indent>\n• <indent=3%>Repairs vehicles</indent>",
-  "unit_vot_phoboscptuniq_default_description": "• <indent=3%>High-damage marksman</indent>\n• <indent=3%>Effective at range</indent>\n• <indent=3%>Repairs vehicles</indent>"
+  "unit_vot_phoboscptuniq_default_description": "• <indent=3%>High-damage marksman</indent>\n• <indent=3%>Effective at range</indent>\n• <indent=3%>Repairs vehicles</indent>",
+  "unit_vot_dreadnoughtrdm_plasmainci_description": "• <indent=3%>Effective at all ranges</indent>\n• <indent=3%>Good versus vehicles</indent>\n• <indent=3%>Can supercharge gun</indent>",
+  "unit_vot_eradic_meltarifle_default_description": "• <indent=3%>Effective at range</indent>\n• <indent=3%>Destroys heavy armour</indent>\n• <indent=3%>Good versus vehicles</indent>",
+  "unit_vot_invictor_twinautocannon_description": "• <indent=3%>Breaks heavy armour</indent>\n• <indent=3%>Good versus vehicles</indent>\n• <indent=3%>High mobility</indent>",
+  "unit_vot_high_kahl_description": "• <indent=3%>Unstoppable in melee</indent>\n• <indent=3%>Excels versus all foes</indent>\n• <indent=3%>Very high durability</indent>",
+  "unit_vot_repulsorexec_lasdestroyer_description": "• <indent=3%>Excels versus all foes</indent>\n• <indent=3%>Can launch grenades</indent>\n• <indent=3%>Very high durability</indent>",
+  "unit_vot_repulsorexec_plasmainci_default_description": "• <indent=3%>Excels versus all foes</indent>\n• <indent=3%>Can launch grenades</indent>\n• <indent=3%>Very high durability</indent>",
+  "unit_vot_terminator_stormbolter_default_description": "• <indent=3%>Good versus all foes</indent>\n• <indent=3%>Very high durability</indent>\n• <indent=3%>Low mobility</indent>"
  },
  "prefixes": {
   "unit_vot_infiltrat": "Hearthkyn Salvagers",
