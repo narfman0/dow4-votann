@@ -99,7 +99,11 @@ Upgrades, research, stratagems and abilities have pictures of the pack's own; no
 
 **New in 0.9.0:** the Hearthkyn Muster Hall shows what it does. It is set down piece by piece under welding sparks; while it makes a squad or a walker its fans speed up, the skylights glow
 like a forge, two chimneys steam and the lamps beside the gate fill up with the progress; during an upgrade the skylights pulse in cyan; the gate opens with steam and warm light. Looks only,
-the other buildings are as before (`OwnEffects = false` in the plugin's config turns it off).
+(`OwnEffects = false` in the plugin's config turns the steam, sparks and light off).
+
+**New in 0.9.1:** the other twelve do it too. All thirteen buildings go up piece by piece. The Brôkhyr Forge, the Einhyr Armoury and the Hearthhold have a gate that opens for what they make, and
+their stacks steam while they work; the Forge keeps its gate shut until a tank has come up on the lift behind it. Upgrades and research glow in cyan. The Forge is larger than before, so that the
+Hekaton Land Fortress fits through its gate. Looks only, the rules are unchanged. This version needs the plugin 0.9.1, which is in the zip.
 
 ![Hearthkyn Muster Hall: under construction, making a squad, the gate open for it, during an upgrade](docs/muster-hall.jpg)
 
@@ -196,4 +200,4 @@ is by KING Art Games.
 - **Known:** muzzle flashes of the infantry sit where the Space Marine unit's gun would be; Steeljacks and vehicles fire from their own barrels
   since 0.6.0. Some weapons dip into the ground in a swing. There is no advisor voice.
 
-Not tested: voices by ear. Loading a save works: one made in 0.5.0 loaded in 0.6.0 on 2026-12-31.
+Not tested: voices by ear.
