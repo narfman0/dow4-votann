@@ -101,9 +101,11 @@ Upgrades, research, stratagems and abilities have pictures of the pack's own; no
 like a forge, two chimneys steam and the lamps beside the gate fill up with the progress; during an upgrade the skylights pulse in cyan; the gate opens with steam and warm light. Looks only,
 (`OwnEffects = false` in the plugin's config turns the steam, sparks and light off).
 
-**New in 0.9.1:** the other twelve do it too. All thirteen buildings go up piece by piece. The Brôkhyr Forge, the Einhyr Armoury and the Hearthhold have a gate that opens for what they make, and
+**New in 0.9.1:** the other buildings do it too. Every building goes up piece by piece. The Brôkhyr Forge, the Einhyr Armoury and the Hearthhold have a gate that opens for what they make, and
 their stacks steam while they work; the Forge keeps its gate shut until a tank has come up on the lift behind it. Upgrades and research glow in cyan. The Forge is larger than before, so that the
 Hekaton Land Fortress fits through its gate. Looks only, the rules are unchanged. This version needs the plugin 0.9.1, which is in the zip.
+
+![Brôkhyr Forge under construction; a Hekaton Land Fortress leaves it; Einhyr Armoury; Hearthhold with its gate open](docs/gates.jpg)
 
 ![Hearthkyn Muster Hall: under construction, making a squad, the gate open for it, during an upgrade](docs/muster-hall.jpg)
 

@@ -2,14 +2,8 @@
  "pack": "vot",
  "run": "votu-1",
  "base": {
-  "run": "bs4-vot",
-  "shot": "base_14",
-  "crop": [
-   330,
-   60,
-   1365,
-   780
-  ]
+  "run": "rel091-vot",
+  "shot": "usual"
  },
  "match": {
   "run": "votf-c",
