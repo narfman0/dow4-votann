@@ -1,0 +1,903 @@
+{
+ "_comment": "Translation into tr-TR, made by machine; corrections are welcome. See docs/pack-authoring.md of dow4-factions, \"Other languages\".",
+ "own": {
+  "Leagues of Votann": "Votann Birlikleri",
+  "High Kâhl": "Yüce Kâhl",
+  "Lord of a whole Kindred, axe in hand and shielded by the ancestors' craft.": "Bütün bir Soy'un lordu; elinde baltası, üzerinde ataların işçiliğinden bir kalkan.",
+  "Einhyr Champion": "Einhyr Şampiyonu",
+  "Hearthguard veteran in the heaviest exo-armour, first through the breach.": "En ağır ekzo zırhı kuşanan kıdemli Ocakmuhafızı, gedikten ilk geçen.",
+  "Grimnyr": "Grimnyr",
+  "Living Ancestor who speaks with the Votann and bends the storm.": "Votann ile konuşan ve fırtınaya hükmeden Yaşayan Ata.",
+  "Brôkhyr Iron-master": "Brôkhyr Demir Ustası",
+  "Guild smith who sees every weak point.": "Her zayıf noktayı gören lonca demircisi.",
+  "Hernkyn Trailmaster": "Hernkyn İz Ustası",
+  "Leads the Pioneers from the saddle of a magna-coil trike.": "Magnabobinli motorunun eyerinden Öncülere önderlik eder.",
+  "Yield": "Hasılat",
+  "A Kindred fights for what the ground holds. Every point taken and every post kept is entered in the ledger.": "Soy, toprağın bağrındakiler için savaşır. Alınan her nokta ve elde tutulan her karakol deftere işlenir.",
+  "Short-Range Infantry": "Kısa Menzilli Piyade",
+  "• <indent=3%>Effective at short range</indent>\n• <indent=3%>Burns whole squads</indent>\n• <indent=3%>Good versus infantry</indent>": "• <indent=3%>Kısa mesafede etkili</indent>\n• <indent=3%>Mangaları topyekûn yakar</indent>\n• <indent=3%>Piyadeye etkili</indent>",
+  "Gravitic Grenades": "Gravitik El Bombaları",
+  "Weak Point Found": "Zayıf Nokta Bulundu",
+  "Redeployment Time": "Yeniden Konuşlandırma Süresi",
+  "Kindred Lord": "Soy Lordu",
+  "• <indent=3%>Good versus heavy armour</indent>\n• <indent=3%>Good versus vehicles</indent>\n\nGrants ability:\n• <indent=3%><b>Volkanite Overcharge</b></indent>": "• <indent=3%>Ağır zırha etkili</indent>\n• <indent=3%>Araçlara etkili</indent>\n\nŞu kabiliyeti kazandırır:\n• <indent=3%><b>Volkanit Aşırı Yüklemesi</b></indent>",
+  "Judged Wanting": "Yargılandı ve Eksik Bulundu",
+  "Enemies in range take more damage for a duration. Several squads with it count once.": "Menzildeki düşmanlar bir süreliğine daha fazla hasar alır. Bu kabiliyete sahip birden fazla manga bir kez sayılır.",
+  "Stimm Surge": "Uyarıcı Dalgası",
+  "Deals more damage and takes less damage for a duration.": "Bir süreliğine daha fazla hasar verir ve daha az hasar alır.",
+  "Shattering Blows": "Parçalayan Darbeler",
+  "Enemies nearby take damage over time and lose Armour. Several squads with it count once.": "Yakındaki düşmanlar zamanla hasar alır ve zırh kaybeder. Bu kabiliyete sahip birden fazla manga bir kez sayılır.",
+  "Steady Aim": "Sabit Nişan",
+  "Deals more damage and pierces armour better for a duration.": "Bir süreliğine daha fazla hasar verir ve zırhı daha iyi deler.",
+  "Braced Fire": "Destekli Ateş",
+  "Fires faster and pierces armour better for a duration. Moves much slower meanwhile.": "Bir süreliğine daha hızlı ateş eder ve zırhı daha iyi deler. Bu sırada çok daha yavaş hareket eder.",
+  "Teleport Strike": "Işınlanma Saldırısı",
+  "Vanish and appear at target location in range. An attached Commander stays behind.": "Gözden kaybolur ve menzildeki hedef konumda belirir. Bağlı Komutan geride kalır.",
+  "Pan-spectral Scanner": "Pan Spektral Tarayıcı",
+  "Reveals enemies with Stealth in range.": "Menzildeki Gizlilik sahibi düşmanları açığa çıkarır.",
+  "Redline": "Son Devir",
+  "Greatly increases attack speed for a duration. Takes more damage meanwhile.": "Bir süreliğine saldırı hızını büyük ölçüde artırır. Bu sırada daha fazla hasar alır.",
+  "Breaching Charge": "Gedik Açan Hücum",
+  "Charge towards target location, dealing damage to enemies hit and knocking them down.": "Hedef konuma hücum eder, çarptığı düşmanlara hasar verir ve onları yere serer.",
+  "Hit and Run": "Vur Kaç",
+  "Moves much faster and takes less damage for a duration.": "Bir süreliğine çok daha hızlı hareket eder ve daha az hasar alır.",
+  "Rolling Bastion": "Yürüyen Burç",
+  "Kin nearby take less damage. Several vehicles with it count once.": "Yakındaki Soydaşlar daha az hasar alır. Bu kabiliyete sahip birden fazla araç bir kez sayılır.",
+  "High Kâhl's Example": "Yüce Kâhl'ın Örneği",
+  "Kin nearby deal more damage and take less damage.": "Yakındaki Soydaşlar daha fazla hasar verir ve daha az hasar alır.",
+  "Field Repair": "Saha Onarımı",
+  "Restore HP to target vehicle or structure over time. Faster the longer it takes. Not while in melee. Not while he has joined a squad.": "Hedef aracın veya yapının canını zamanla yeniler. Sürdükçe hızlanır. Yakın dövüşteyken veya bir mangaya katılmışken kullanılamaz.",
+  "Forge-tuned Guns": "Demirhane Ayarlı Silahlar",
+  "Units in range attack faster for a duration.": "Menzildeki birimler bir süreliğine daha hızlı saldırır.",
+  "Increases all damage dealt by the Commander and attached unit.": "Komutan'ın ve bağlı birimin verdiği tüm hasarı artırır.",
+  "Increases damage dealt by units in range for a duration.": "Menzildeki birimlerin verdiği hasarı bir süreliğine artırır.",
+  "Increases damage dealt by the Commander.": "Komutan'ın verdiği hasarı artırır.",
+  "Ironkin Repairs": "Demirsoy Onarımları",
+  "Salvage Rights": "Hurda Hakkı",
+  "Ancestral Wrath: Lightning": "Ataların Gazabı: Yıldırım",
+  "Fast Skimmers": "Hızlı Süzülücüler",
+  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Very high mobility</indent>\n• <indent=3%>Reveals hidden enemies</indent>": "• <indent=3%>Piyadeye etkili</indent>\n• <indent=3%>Çok hareketli</indent>\n• <indent=3%>Gizlenenleri gösterir</indent>",
+  "• <indent=3%>Excels in melee</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Shatters enemy armour</indent>": "• <indent=3%>Yakın dövüşte çok iyi</indent>\n• <indent=3%>Her hedefe etkili</indent>\n• <indent=3%>Düşman zırhını parçalar</indent>",
+  "• <indent=3%>Effective in melee</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Can be traded for Salvagers</indent>": "• <indent=3%>Yakın dövüşte etkili</indent>\n• <indent=3%>Piyadeye etkili</indent>\n• <indent=3%>Hurdacılarla takas edilebilir</indent>",
+  "• <indent=3%>Trades the unit for Salvagers</indent>\n• <indent=3%>Increases maximum HP</indent>\n\nGrants ability:\n• <indent=3%><b>Jump Packs</b></indent>": "• <indent=3%>Birimi Hurdacılarla takas eder</indent>\n• <indent=3%>Maksimum canı artırır</indent>\n\nŞu kabiliyeti kazandırır:\n• <indent=3%><b>Zıplama Çantaları</b></indent>",
+  "• <indent=3%>High-damage marksman</indent>\n• <indent=3%>Effective at range</indent>\n• <indent=3%>Repairs vehicles</indent>": "• <indent=3%>Ölümcül nişancı</indent>\n• <indent=3%>Uzaktan etkili</indent>\n• <indent=3%>Araçları onarır</indent>",
+  "Grenade Launchers": "Bomba Atarlar",
+  "Swift Hearthguard Muster": "Süratli Ocakmuhafızı İçtiması",
+  "Volkanite Overcharge": "Volkanit Aşırı Yüklemesi",
+  "Guild Foresight": "Lonca Öngörüsü",
+  "Overcharged Plasma": "Aşırı Yüklü Plazma",
+  "Iron-master's Crew": "Demir Ustasının Ekibi",
+  "Ion Overcharge": "İyon Aşırı Yüklemesi",
+  "Skyfire Missile Pod": "Gök Ateşi Füze Kapsülü",
+  "Champion's Oathguard": "Şampiyonun Yemin Muhafızı",
+  "Oathguard: Unyielding": "Yemin Muhafızı: Boyun Eğmez",
+  "Mining Charge": "Maden Patlayıcısı",
+  "Graviton Shot": "Graviton Atışı",
+  "Autoch-pattern Combi-gun": "Autoch Tasarımı Kombi Silah",
+  "Beserk Leader: Cutter and Plasma Pistol": "Beserk Lideri: Kesici ve Plazma Tabancası",
+  "Theyn: Knife and Plasma Pistol": "Theyn: Bıçak ve Plazma Tabancası",
+  "Leader: Ion Carbine": "Lider: İyon Karabinası",
+  "Improved Graviton Shot": "Geliştirilmiş Graviton Atışı",
+  "Plasma Conversion: Overcharge": "Plazma Dönüşümü: Aşırı Yükleme",
+  "Too Stubborn to Fall": "Düşmeyecek Kadar İnatçı",
+  "Ancestral Ward Stave": "Ata Tılsımlı Asa",
+  "Theyn: Plasma Axe": "Theyn: Plazma Baltası",
+  "Ward: Ancestors' Fury": "Tılsım: Ataların Öfkesi",
+  "Trailmaster's Crew": "İz Ustasının Ekibi",
+  "Dust in Their Eyes": "Gözlerine Kum",
+  "Ion Blasters": "İyon Patlar Tüfekleri",
+  "Graviton Rifle": "Graviton Tüfeği",
+  "Emergency Teleport Crest": "Acil Işınlanma Arması",
+  "Grimnyr's Ward": "Grimnyr'in Tılsımı",
+  "Medipack": "Sağlık Çantası",
+  "Bolt Shotgun": "Bulon Pompalısı",
+  "Plasma Conversion": "Plazma Dönüşümü",
+  "Theyn: Concussion Gauntlet": "Theyn: Sarsıntı Eldiveni",
+  "Tracer Graviton Rifle": "İz Süren Graviton Tüfeği",
+  "Hold the Trail": "İzi Koru",
+  "Outrun and Outgun": "Daha Hızlı, Daha Silahlı",
+  "Mass Driver Stance": "Kütle Fırlatıcı Duruşu",
+  "Beserk Leader: Concussion Maul and Plasma Pistol": "Beserk Lideri: Sarsıntı Topuzu ve Plazma Tabancası",
+  "Theyn: Concussion Gauntlet and Plasma Pistol": "Theyn: Sarsıntı Eldiveni ve Plazma Tabancası",
+  "Theyn: Plasma Axe and Plasma Pistol": "Theyn: Plazma Baltası ve Plazma Tabancası",
+  "Exemplar of the Einhyr": "Einhyr Örneği",
+  "Darkstar Axe": "Karayıldız Baltası",
+  "Hotter Forge Fuel": "Daha Kızgın Ocak Yakıtı",
+  "Weight of Grudges": "Kinlerin Ağırlığı",
+  "Beserk Leader: Plasma Axe and Hand Flamer": "Beserk Lideri: Plazma Baltası ve El Alevsaçanı",
+  "Theyn: Plasma Axe and Hand Flamer": "Theyn: Plazma Baltası ve El Alevsaçanı",
+  "Coil Overdrive": "Bobin Zorlaması",
+  "Ancestral Wrath": "Ataların Gazabı",
+  "Rotary Cannon": "Döner Top",
+  "Heavy Volkanite Disintegrator": "Ağır Volkanit Parçalayıcı",
+  "Rapid-fire Bolters": "Seri Atışlı Bulonatarlar",
+  "Heavy Magna-rail Cannon": "Ağır Magnaray Topu",
+  "Weavefield Crest": "Örgü Alanı Arması",
+  "Weight of Vengeance": "İntikamın Ağırlığı",
+  "Mass Hammer and Shield": "Kütle Çekici ve Kalkan",
+  "Einhyr Grit": "Einhyr Metaneti",
+  "Close the Claim": "Hakkını Al",
+  "Beserk Leader: Concussion Maul and Bolt Pistol": "Beserk Lideri: Sarsıntı Topuzu ve Bulon Tabancası",
+  "Beserk Leader: Plasma Axe and Bolt Pistol": "Beserk Lideri: Plazma Baltası ve Bulon Tabancası",
+  "Theyn: Concussion Gauntlet and Bolt Pistol": "Theyn: Sarsıntı Eldiveni ve Bulon Tabancası",
+  "Theyn: Plasma Axe and Bolt Pistol": "Theyn: Plazma Baltası ve Bulon Tabancası",
+  "Exo-armour Grenade Launcher": "Ekzo Zırh Bomba Atarı",
+  "Twin Beamer Mount": "İkiz Işın Silahı Montajı",
+  "Braced Stance": "Destekli Duruş",
+  "Jump Packs": "Zıplama Çantaları",
+  "Grudge Kept": "Tutulan Kin",
+  "Blasters": "Patlar Tüfekler",
+  "Magna-coil Autocannon": "Magnabobin Otomatik Topu",
+  "Prospect Marker Reinforcement": "Maden İşaretçisi Takviyesi",
+  "Cyclic Ion Cannon": "Döngüsel İyon Topu",
+  "Forge Flamer Mount": "Ocak Alevsaçanı Montajı",
+  "Bulwark Plating I": "Siper Kaplaması I",
+  "Bulwark Plating II": "Siper Kaplaması II",
+  "Hardened Markers I": "Sağlamlaştırılmış İşaretçiler I",
+  "Hardened Markers II": "Sağlamlaştırılmış İşaretçiler II",
+  "Hardened Markers III": "Sağlamlaştırılmış İşaretçiler III",
+  "Veteran Crews": "Kıdemli Mürettebat",
+  "Rail Rifle Reinforcements": "Ray Tüfeği Takviyeleri",
+  "Hearthguard by Teleport Crest": "Işınlanma Armasıyla Ocakmuhafızları",
+  "Storm of the Fane": "Tapınağın Fırtınası",
+  "Call the Salvagers": "Hurdacıları Çağır",
+  "Ancestral Wrath: Stunning": "Ataların Gazabı: Sersemletici",
+  "Heavy Graviton Blast Cannons": "Ağır Graviton Patlama Topları",
+  "Missile Launcher": "Füzeatar",
+  "Prospect Marker Upgrade I": "Maden İşaretçisi Geliştirmesi I",
+  "Prospect Marker Upgrade II": "Maden İşaretçisi Geliştirmesi II",
+  "Deep Foundations": "Derin Temeller",
+  "Void Armour I": "Hiçlik Zırhı I",
+  "Void Armour II": "Hiçlik Zırhı II",
+  "Void Armour III": "Hiçlik Zırhı III",
+  "Pioneers' Momentum": "Öncülerin İvmesi",
+  "Eye of the Ancestors": "Ataların Gözü",
+  "Weavefield Shroud": "Örgü Alanı Örtüsü",
+  "Brôkhyr-tuned Arms": "Brôkhyr Ayarlı Silahlar",
+  "Brôkhyr-tuned Arms II": "Brôkhyr Ayarlı Silahlar II",
+  "Brôkhyr-tuned Arms III": "Brôkhyr Ayarlı Silahlar III",
+  "Einhyr Drill": "Einhyr Talimi",
+  "Prospect Armour": "Maden Zırhı",
+  "Rapid Muster": "Seri İçtima",
+  "Trail Kinship": "İz Kardeşliği",
+  "Mining Laser from Orbit": "Yörüngeden Maden Lazeri",
+  "Pioneer Reinforcements": "Öncü Takviyeleri",
+  "Grounding Field": "Topraklama Alanı",
+  "Spectral Scan": "Spektral Tarama",
+  "Muster Hall Upgrade": "Toplanma Salonu Geliştirmesi",
+  "Brôkhyr Forge Upgrade": "Brôkhyr Demirhanesi Geliştirmesi",
+  "Einhyr Armoury Upgrade": "Einhyr Cephaneliği Geliştirmesi",
+  "Volkanite Disintegrator": "Volkanit Parçalayıcı",
+  "Wider Crest Array": "Daha Geniş Arma Dizilimi",
+  "Prospect Barrage": "Maden Bombardımanı",
+  "Seismic Survey": "Sismik Etüt",
+  "Coil Surge": "Bobin Dalgası",
+  "Magna-rail Rifle": "Magnaray Tüfeği",
+  "Teleport Crest": "Işınlanma Arması",
+  "Sagitaur (Beamer)": "Sagitaur (Işın Silahlı)",
+  "Fortify": "Tahkim Et",
+  "Forge Flamer": "Ocak Alevsaçanı",
+  "Reinforced Drop Pods": "Güçlendirilmiş İndirme Kapsülleri",
+  "Weavefield Cloaks": "Örgü Alanı Pelerinleri",
+  "Names in the Ledger": "Defterdeki İsimler",
+  "Ironkin Fortitude": "Demirsoy Metaneti",
+  "Sagitaur (Autocannon)": "Sagitaur (Otomatik Toplu)",
+  "Interface Echo": "Arayüz Yankısı",
+  "Armed Drop Pods": "Silahlı İndirme Kapsülleri",
+  "Layered Hull I": "Katmanlı Gövde I",
+  "Layered Hull II": "Katmanlı Gövde II",
+  "Ancestors' Reckoning": "Ataların Hesabı",
+  "Fire on the Advance": "İlerlerken Ateş",
+  "Void Shields": "Uçsuz Kalkanları",
+  "Hardened Plate": "Sertleştirilmiş Levha Zırh",
+  "Salvager Plate II": "Hurdacı Zırhı II",
+  "Ironkin Chassis I": "Demirsoy Şasisi I",
+  "Ironkin Chassis II": "Demirsoy Şasisi II",
+  "Ironkin Steeljack (Guns)": "Demirsoy Çelikkol (Silahlı)",
+  "Generator Output I": "Jeneratör Verimi I",
+  "Generator Output II": "Jeneratör Verimi II",
+  "Generator Output III": "Jeneratör Verimi III",
+  "Expanded Reserves": "Genişletilmiş İhtiyat Kuvvetleri",
+  "Cthonian Beserks (Axes)": "Cthonialı Beserkler (Baltalı)",
+  "Hearthkyn Salvagers (Jump Packs)": "Hearthkyn Hurdacıları (Zıplama Çantalı)",
+  "Fane of the Ancestors": "Ataların Tapınağı",
+  "Core Generator": "Çekirdek Jeneratörü",
+  "Kindred's Command": "Soy'un Emri",
+  "Swift Claim": "Süratli Sahiplenme",
+  "Swift Claim II": "Süratli Sahiplenme II",
+  "Rich Seam I": "Zengin Damar I",
+  "Rich Seam II": "Zengin Damar II",
+  "Rich Seam III": "Zengin Damar III",
+  "Rapid Reserves": "Seri İhtiyat Kuvvetleri",
+  "Hekaton Land Fortress": "Hekaton Kara Kalesi",
+  "Prospect Marker": "Maden İşaretçisi",
+  "Hearthkyn Warriors": "Hearthkyn Savaşçıları",
+  "Teleport Crest Array": "Işınlanma Arması Dizilimi",
+  "Cthonian Beserks (Gauntlets)": "Cthonialı Beserkler (Eldivenli)",
+  "Hearthkyn Rail Rifles": "Hearthkyn Ray Tüfekçileri",
+  "Einhyr Hearthguard": "Einhyr Ocakmuhafızları",
+  "Hearthkyn Muster Hall": "Hearthkyn Toplanma Salonu",
+  "Brôkhyr Forge": "Brôkhyr Demirhanesi",
+  "Einhyr Armoury": "Einhyr Cephaneliği",
+  "Sentry Gun": "Gözcü Topu",
+  "Bulwark Emplacement": "Siper Mevzisi",
+  "Lead from the Front": "Ön Saftan Yönet",
+  "Long Grudges": "Uzun Kinler",
+  "Hearthkyn Salvagers": "Hearthkyn Hurdacıları",
+  "Hearthkyn Warriors (Blasters)": "Hearthkyn Savaşçıları (Patlar Tüfekli)",
+  "Hernkyn Pioneers": "Hernkyn Öncüleri",
+  "Ironkin Steeljack (Gauntlets)": "Demirsoy Çelikkol (Eldivenli)",
+  "Seam Tap": "Damar Sondajı",
+  "Theyns": "Theynler",
+  "Bolt Cannon Drop Capsule": "Bulon Topu İndirme Kapsülü",
+  "Brôkhyr Thunderkyn": "Brôkhyr Thunderkyn",
+  "Hearthhold": "Ocakhisar",
+  "Forge Ember": "Ocak Koru",
+  "Deep Teal": "Koyu Turkuaz",
+  "Red Seam": "Kızıl Damar",
+  "Void Black": "Hiçlik Karası",
+  "Frost Vein": "Ayaz Damarı",
+  "Old Copper": "Eski Bakır",
+  "Moss Slate": "Yosunlu Arduvaz",
+  "Sulphur": "Kükürt Sarısı",
+  "Hearthkyn": "Hearthkyn",
+  "Hearthkyn Blaster": "Patlar Tüfekli Hearthkyn",
+  "Salvager": "Hurdacı",
+  "Hearthkyn Rail": "Ray Tüfekli Hearthkyn",
+  "Salvager Jump": "Zıplama Çantalı Hurdacı",
+  "Beserk": "Beserk",
+  "Beserk Gauntlet": "Eldivenli Beserk",
+  "Thunderkyn": "Thunderkyn",
+  "Hearthguard": "Ocakmuhafızı",
+  "Pioneer": "Öncü",
+  "Steeljack": "Çelikkol",
+  "Steeljack Gauntlet": "Eldivenli Çelikkol",
+  "Sagitaur": "Sagitaur",
+  "Sagitaur Beamer": "Işın Silahlı Sagitaur",
+  "Hekaton": "Hekaton",
+  "High Kahl": "Yüce Kâhl",
+  "Iron Master": "Demir Ustası",
+  "Trailmaster": "İz Ustası",
+  "Headquarters": "Karargâh",
+  "Barracks": "Kışla",
+  "Machine Shrine": "Makine Mabedi",
+  "Hall": "Salon",
+  "Librarium": "Kütüphane",
+  "Teleporter": "Işınlayıcı",
+  "Listening Post": "Dinleme Karakolu",
+  "Generator": "Jeneratör",
+  "Powernode": "Güç Nodu",
+  "Turret": "Taret",
+  "Bunker": "Sığınak",
+  "Hearthguard Hesyr": "Ocakmuhafızı Hesyr",
+  "Hearthguard Heavy": "Ağır Ocakmuhafızı",
+  "Theyn": "Theyn",
+  "Listening Post 2": "Dinleme Karakolu 2",
+  "Listening Post 3": "Dinleme Karakolu 3",
+  "Einhyr Champion Axe": "Baltalı Einhyr Şampiyonu",
+  "Einhyr Champion Hammer": "Çekiçli Einhyr Şampiyonu",
+  "Theyn Gauntlet": "Eldivenli Theyn",
+  "Salvager Jump Gauntlet": "Zıplama Çantalı Eldivenli Hurdacı",
+  "Hearthkyn Missile": "Füzeli Hearthkyn",
+  "Hearthkyn Rapid": "Seri Atışlı Hearthkyn",
+  "Hearthkyn Ion": "İyonlu Hearthkyn",
+  "Beserk Maul": "Topuzlu Beserk",
+  "Thunderkyn Heavy": "Ağır Thunderkyn",
+  "Steeljack Disintegrator": "Parçalayıcılı Çelikkol",
+  "Hekaton Rail": "Ray Toplu Hekaton"
+ },
+ "borrowed": {
+  "bdg_spm_droppod_stormbolter_s1_description": [
+   "8e8a0ea7",
+   "• <indent=3%>Bulon Topu kullanır</indent>\n• <indent=3%>Piyadeye etkili</indent>\n• <indent=3%>Düşük dayanıklılık</indent>"
+  ],
+  "bdg_spm_droppod_stormbolter_s1_name": [
+   "914db1bc",
+   "Bulon Topu İndirme Kapsülü"
+  ],
+  "bdg_spm_hq_s1_name": [
+   "1c21ab55",
+   "Ocakhisar"
+  ],
+  "bdg_spm_listeningpost_s1_name": [
+   "58a6a62d",
+   "Maden İşaretçisi I"
+  ],
+  "bdg_spm_listeningpost_s2_description": [
+   "a4a1ec1a",
+   "• <indent=3%>İkmal sağlar</indent>\n• <indent=3%>Düşmanın ele geçirmesini önler</indent>\n• <indent=3%>İkiz Bulon Topu kullanır</indent>"
+  ],
+  "bdg_spm_listeningpost_s2_name": [
+   "1112b884",
+   "Maden İşaretçisi II"
+  ],
+  "bdg_spm_listeningpost_s3_description": [
+   "f058b0fc",
+   "• <indent=3%>İkmal sağlar</indent>\n• <indent=3%>Düşmanın ele geçirmesini önler</indent>\n• <indent=3%>İkiz Işın Silahı kullanır</indent>"
+  ],
+  "bdg_spm_listeningpost_s3_name": [
+   "227af60b",
+   "Maden İşaretçisi III"
+  ],
+  "bdg_spm_powergenerator_s1_name": [
+   "652ca782",
+   "Çekirdek Jeneratörü"
+  ],
+  "bdg_spm_production1_s1_name": [
+   "4aed0ff9",
+   "Hearthkyn Toplanma Salonu"
+  ],
+  "bdg_spm_production1_s2_name": [
+   "4aed0ff9",
+   "Hearthkyn Toplanma Salonu"
+  ],
+  "bdg_spm_production2_s1_name": [
+   "71d6af95",
+   "Brôkhyr Demirhanesi"
+  ],
+  "bdg_spm_production2_s2_name": [
+   "71d6af95",
+   "Brôkhyr Demirhanesi"
+  ],
+  "bdg_spm_production3_s1_name": [
+   "95f50112",
+   "Einhyr Cephaneliği"
+  ],
+  "bdg_spm_production3_s2_name": [
+   "95f50112",
+   "Einhyr Cephaneliği"
+  ],
+  "bdg_spm_redeployment_s1_name": [
+   "d39d7480",
+   "Işınlanma Arması Dizilimi"
+  ],
+  "bdg_spm_researchcenter_s1_name": [
+   "3acece92",
+   "Ataların Tapınağı"
+  ],
+  "bdg_spm_turretlarge_base_s1_name": [
+   "77d112e8",
+   "Siper Mevzisi"
+  ],
+  "bdg_spm_turretlarge_heavyflamer_s1_name": [
+   "77d112e8",
+   "Siper Mevzisi"
+  ],
+  "bdg_spm_turretsmall_base_s1_name": [
+   "1685c766",
+   "Gözcü Topu"
+  ],
+  "bdg_spm_turretsmall_twinlastalon_s1_name": [
+   "1685c766",
+   "Gözcü Topu"
+  ],
+  "condition_override_spm_has_advanced_production3_description": [
+   "6fac2d01",
+   "Geliştirilmiş yapı gerektirir: Einhyr Cephaneliği"
+  ],
+  "rec_spm_build_production1": [
+   "9ac09004",
+   "Hearthkyn Toplanma Salonu İnşa Et"
+  ],
+  "rec_spm_build_production2": [
+   "54f2245f",
+   "Brôkhyr Demirhanesi İnşa Et"
+  ],
+  "rec_spm_build_production3": [
+   "ad48a2aa",
+   "Einhyr Cephaneliği İnşa Et"
+  ],
+  "rec_spm_build_production3_plain": [
+   "36260278",
+   "Soy'un seçkinlerini üretmek için inşa et"
+  ],
+  "rec_spm_build_redeployment": [
+   "5d099a13",
+   "Işınlanma Arması Dizilimi İnşa Et"
+  ],
+  "rec_spm_build_researchcenter": [
+   "5337acaf",
+   "Ataların Tapınağı'nı İnşa Et"
+  ],
+  "rec_spm_research_production1_s1": [
+   "490f6d4d",
+   "Araştırma Mevcut: Hearthkyn Toplanma Salonu"
+  ],
+  "rec_spm_research_production1_s2": [
+   "490f6d4d",
+   "Araştırma Mevcut: Hearthkyn Toplanma Salonu"
+  ],
+  "rec_spm_research_production2_s1": [
+   "cb16337d",
+   "Araştırma Mevcut: Brôkhyr Demirhanesi"
+  ],
+  "rec_spm_research_production2_s2": [
+   "cb16337d",
+   "Araştırma Mevcut: Brôkhyr Demirhanesi"
+  ],
+  "rec_spm_research_production3_s1": [
+   "9a12988e",
+   "Araştırma Mevcut: Einhyr Cephaneliği"
+  ],
+  "rec_spm_research_production3_s2": [
+   "9a12988e",
+   "Araştırma Mevcut: Einhyr Cephaneliği"
+  ],
+  "rec_spm_research_researchcenter": [
+   "77c4723f",
+   "Araştırma Mevcut: Ataların Tapınağı"
+  ],
+  "rec_spm_upgrade_production1": [
+   "0315db1b",
+   "Geliştirme Mevcut: Hearthkyn Toplanma Salonu"
+  ],
+  "rec_spm_upgrade_production2": [
+   "0092a5ab",
+   "Geliştirme Mevcut: Brôkhyr Demirhanesi"
+  ],
+  "rec_spm_upgrade_production3": [
+   "80310598",
+   "Geliştirme Mevcut: Einhyr Cephaneliği"
+  ],
+  "res_spm_advancedprod_damage_1_description": [
+   "5630374f",
+   "Einhyr Cephaneliklerinde üretilen birimlerin verdiği hasarı artırır."
+  ],
+  "res_spm_outrider_meleedamage_1_description": [
+   "2407a140",
+   "Hernkyn Öncülerinin verdiği yakın dövüş hasarını artırır."
+  ],
+  "res_spm_production2_productionspeed_terminator_description": [
+   "eb244aa5",
+   "Einhyr Ocakmuhafızlarının üretim süresini ve İhtiyat Kuvvetleri üretim süresini önemli ölçüde kısaltır."
+  ],
+  "res_spm_production3_xp_buff_1_description": [
+   "5d87918c",
+   "Einhyr Cephaneliklerinde üretilen birimlerin tecrübe kazancını artırır."
+  ],
+  "res_spm_productionspeed_prod1_description": [
+   "e0242d1f",
+   "Hearthkyn Toplanma Salonunda üretilen birimlerin üretim süresini kısaltır."
+  ],
+  "res_spm_redeployment_slots_1_description": [
+   "9c0b508f",
+   "Işınlanma Arması Dizilimlerinin maksimum kapasitesini artırır."
+  ],
+  "res_spm_reservespeed_skipmarker_1_description": [
+   "595e16d9",
+   "İhtiyat Kuvvetleri'nden ve Işınlanma Arması Diziliminden gelen birimlerin konuşlandırma süresini kısaltır.\n\nOcakhisar menzili dışındaki yapıların ek konuşlandırma süresini kaldırır."
+  ],
+  "res_spm_startingunits_armor_1_description": [
+   "7a562fa5",
+   "Şu birimlerin zırhını artırır:\n• <indent=3%>Hearthkyn Hurdacıları</indent>\n• <indent=3%>Hearthkyn Savaşçıları</indent>"
+  ],
+  "res_spm_tank_invulsave_1_description": [
+   "f864277a",
+   "Şu birimlerin Korunmasız Kurtarışını artırır:\n• <indent=3%>Demirsoy Çelikkol (Silahlı)</indent>\n• <indent=3%>Sagitaur</indent>\n• <indent=3%>Hekaton Kara Kalesi</indent>"
+  ],
+  "res_spm_vanguard_armor_1_description": [
+   "e1fd993c",
+   "Şu birimlerin maksimum canını artırır:\n• <indent=3%>Hearthkyn Hurdacıları</indent>\n• <indent=3%>Hearthkyn Ray Tüfekçileri</indent>\n• <indent=3%>Demirsoy Çelikkol (Eldivenli)</indent>"
+  ],
+  "res_spm_vehicle_listeningpost_toughness_1_description": [
+   "2300d488",
+   "Maden İşaretçilerinin ve araçların maksimum canını artırır."
+  ],
+  "res_spm_veterancy_common_1_description": [
+   "5cba0757",
+   "Hearthkyn Toplanma Salonunda ve Einhyr Cephaneliklerinde üretilen tüm birimler 1. seviye Kıdemle başlar.\n\nAşağıdakiler için geçersizdir:\n• <indent=3%>Demirsoy Çelikkol (Silahlı)</indent>"
+  ],
+  "res_spm_veterancy_production2_1_description": [
+   "ba36b189",
+   "Brôkhyr Demirhanelerinde üretilen tüm birimler 1. seviye Kıdemle başlar."
+  ],
+  "res_spm_walker_toughness_1_description": [
+   "11a3091a",
+   "Şu birimlerin maksimum canını artırır:\n• <indent=3%>Demirsoy Çelikkol (Eldivenli)</indent>\n• <indent=3%>Demirsoy Çelikkol (Silahlı)</indent>"
+  ],
+  "tooltip_abi_spm_asintercessor_rocketjump_title": [
+   "9f7e09df",
+   "Zıplama Çantaları"
+  ],
+  "tooltip_abi_spm_asintercessorsgt_plasma_overcharge_title": [
+   "952a5d2d",
+   "Aşırı Yüklü Plazma"
+  ],
+  "tooltip_abi_spm_asintercessorsgt_plasma_supercharge_title": [
+   "952a5d2d",
+   "Aşırı Yüklü Plazma"
+  ],
+  "tooltip_abi_spm_chflibruniq_smite_title": [
+   "28e783d5",
+   "Ataların Gazabı"
+  ],
+  "tooltip_abi_spm_dreadnought_fragstorm_attack_title": [
+   "0b28a76d",
+   "Bomba Atarlar"
+  ],
+  "tooltip_abi_spm_dreadnoughtrdm_macroplasma_overcharge_title": [
+   "9dee9188",
+   "İyon Aşırı Yüklemesi"
+  ],
+  "tooltip_abi_spm_infiltrat_cp_buff_content": [
+   "cfd9ce1d",
+   "Hasılat kazancını artırır."
+  ],
+  "tooltip_abi_spm_infiltrat_cp_buff_title": [
+   "0db850be",
+   "Hearthkyn Hurdacısı İletişim Ağı"
+  ],
+  "tooltip_abi_spm_intercessorsgt_plasma_overcharge_title": [
+   "952a5d2d",
+   "Aşırı Yüklü Plazma"
+  ],
+  "tooltip_abi_spm_invictor_fragstorm_attack_title": [
+   "0b28a76d",
+   "Bomba Atarlar"
+  ],
+  "tooltip_abi_spm_lion_passive_content": [
+   "f6a9d728",
+   "Tüm Soydaş birimlerinin verdiği hasarı artırır ve aldığı hasarı azaltır."
+  ],
+  "tooltip_abi_spm_phoboscptuniq_global_offense_cp_buff_content": [
+   "1efddf76",
+   "Hasılat kazancını ve tüm birimlerin verdiği tüm hasarı artırır."
+  ],
+  "tooltip_abi_spm_phoboscptuniq_shot_plasma_test_title": [
+   "8b666dee",
+   "Plazma Dönüşümü: Aşırı Yükleme"
+  ],
+  "tooltip_abi_spm_phoboscptuniq_shot_plasma_title": [
+   "8b666dee",
+   "Plazma Dönüşümü: Aşırı Yükleme"
+  ],
+  "tooltip_abi_spm_phoboscptuniq_snipershot_title": [
+   "e68d772d",
+   "Graviton Atışı"
+  ],
+  "tooltip_abi_spm_repulsorexec_fragstorm_attack_title": [
+   "0b28a76d",
+   "Bomba Atarlar"
+  ],
+  "tooltip_abi_spm_repulsorexec_plasmainci_overcharge_title": [
+   "9dee9188",
+   "İyon Aşırı Yüklemesi"
+  ],
+  "tooltip_strat_spm_attack_bombingrun_content": [
+   "2d4a1a34",
+   "Soy'a ait bir hücum gemisi, hedef konumu bombalar ve menzildeki her şeye hasar verir."
+  ],
+  "tooltip_strat_spm_reinforce_terminator_content": [
+   "9942fd40",
+   "Hedef konuma Einhyr Ocakmuhafızları konuşlandır."
+  ],
+  "tooltip_vet_spm_content": [
+   "70c66d20",
+   "Birimler çatışmadan tecrübe kazanır. Belirli tecrübe eşiklerinde Kıdem elde edilir.\n\nHer Kıdem seviyesi, birimin maksimum canını artırır.\n\nSoydaş birimlerinin verdiği hasar da her Kıdem seviyesiyle artar."
+  ],
+  "tooltip_vet_spm_title": [
+   "25c79ee8",
+   "Soydaş Kıdemi"
+  ],
+  "unit_spm_asintercessor_chainswd_default_name": [
+   "c4873e68",
+   "Cthonialı Beserkler"
+  ],
+  "unit_spm_asintercessor_chainswd_default_role": [
+   "f7486c99",
+   "Yakın Dövüşçüler"
+  ],
+  "unit_spm_asintjumppack_jump_description": [
+   "497dbcdd",
+   "• <indent=3%>Yakın dövüşte etkili</indent>\n• <indent=3%>Piyadeye etkili</indent>\n• <indent=3%>Engellerden atlar</indent>"
+  ],
+  "unit_spm_asintjumppack_jump_name": [
+   "c4873e68",
+   "Cthonialı Beserkler"
+  ],
+  "unit_spm_bladeguard_default_name": [
+   "c4873e68",
+   "Cthonialı Beserkler"
+  ],
+  "unit_spm_bladeguard_default_role": [
+   "f7486c99",
+   "Yakın Dövüşçüler"
+  ],
+  "unit_spm_chaplainuniq_default_description": [
+   "5c853be3",
+   "• <indent=3%>Çok hareketli lider</indent>\n• <indent=3%>Yakın dövüşte etkili</indent>\n• <indent=3%>Müttefikleri güçlendirir</indent>"
+  ],
+  "unit_spm_chaplainuniq_default_name": [
+   "aea7adf5",
+   "Hernkyn İz Ustası"
+  ],
+  "unit_spm_chflibruniq_default_description": [
+   "5053206b",
+   "• <indent=3%>Güçlü bir ruhsezerdir</indent>\n• <indent=3%>Uzaktan etkili</indent>\n• <indent=3%>Müttefikleri güçlendirir</indent>"
+  ],
+  "unit_spm_chflibruniq_default_name": [
+   "831fb589",
+   "Grimnyr"
+  ],
+  "unit_spm_dreadnoughtrdm_onsgatling_default_description": [
+   "6b22a0c2",
+   "• <indent=3%>Her mesafede etkili</indent>\n• <indent=3%>Piyadeye etkili</indent>\n• <indent=3%>El bombası fırlatabilir</indent>"
+  ],
+  "unit_spm_dreadnoughtrdm_onsgatling_default_name": [
+   "fa89671c",
+   "Demirsoy Çelikkol (Silahlı)"
+  ],
+  "unit_spm_dreadnoughtrdm_plasmainci_description": [
+   "622f3fb5",
+   "• <indent=3%>Her mesafede etkili</indent>\n• <indent=3%>Araçlara etkili</indent>\n• <indent=3%>Silahını aşırı yükler</indent>"
+  ],
+  "unit_spm_dreadnoughtrdm_plasmainci_name": [
+   "fa89671c",
+   "Demirsoy Çelikkol (Silahlı)"
+  ],
+  "unit_spm_droppod_stormbolter_description": [
+   "8e8a0ea7",
+   "• <indent=3%>Bulon Topu kullanır</indent>\n• <indent=3%>Piyadeye etkili</indent>\n• <indent=3%>Düşük dayanıklılık</indent>"
+  ],
+  "unit_spm_droppod_stormbolter_name": [
+   "914db1bc",
+   "Bulon Topu İndirme Kapsülü"
+  ],
+  "unit_spm_eliminator_boltsniper_default_description": [
+   "8b1e5287",
+   "• <indent=3%>Uzun mesafede etkili</indent>\n• <indent=3%>Uzaktan görülemez</indent>\n• <indent=3%>Yalnız dururken ateş</indent>"
+  ],
+  "unit_spm_eliminator_boltsniper_default_name": [
+   "574be71c",
+   "Hearthkyn Ray Tüfekçileri"
+  ],
+  "unit_spm_eliminator_boltsniper_one_shot_description": [
+   "8b1e5287",
+   "• <indent=3%>Uzun mesafede etkili</indent>\n• <indent=3%>Uzaktan görülemez</indent>\n• <indent=3%>Yalnız dururken ateş</indent>"
+  ],
+  "unit_spm_eliminator_boltsniper_one_shot_name": [
+   "574be71c",
+   "Hearthkyn Ray Tüfekçileri"
+  ],
+  "unit_spm_eradic_meltarifle_default_description": [
+   "6295b891",
+   "• <indent=3%>Uzaktan etkili</indent>\n• <indent=3%>Ağır zırha çok etkili</indent>\n• <indent=3%>Araçlara etkili</indent>"
+  ],
+  "unit_spm_eradic_meltarifle_default_name": [
+   "c1f57c30",
+   "Brôkhyr Thunderkyn"
+  ],
+  "unit_spm_gladiator_reaper_default_description": [
+   "8bca0371",
+   "• <indent=3%>Uzaktan etkili</indent>\n• <indent=3%>Piyadeye çok etkili</indent>\n• <indent=3%>Yüksek dayanıklılık</indent>"
+  ],
+  "unit_spm_gladiator_reaper_default_name": [
+   "28010cb3",
+   "Sagitaur (Otomatik Toplu)"
+  ],
+  "unit_spm_gladiator_valiant_description": [
+   "4f4f1058",
+   "• <indent=3%>Uzaktan etkili</indent>\n• <indent=3%>Araçlara çok etkili</indent>\n• <indent=3%>Yüksek dayanıklılık</indent>"
+  ],
+  "unit_spm_gladiator_valiant_name": [
+   "18b6b1ee",
+   "Sagitaur (Işın Silahlı)"
+  ],
+  "unit_spm_infiltrat_boltcarbine_default_description": [
+   "4a1f450d",
+   "• <indent=3%>Uzaktan etkili</indent>\n• <indent=3%>Yüksek hareketlilik</indent>\n• <indent=3%>Uzaktan görülemez</indent>"
+  ],
+  "unit_spm_infiltrat_boltcarbine_default_name": [
+   "f8651909",
+   "Hearthkyn Hurdacıları"
+  ],
+  "unit_spm_intercessor_auxgrenade_description": [
+   "a10b8689",
+   "• <indent=3%>Uzaktan etkili</indent>\n• <indent=3%>Piyadeye etkili</indent>\n• <indent=3%>El bombası fırlatabilir</indent>"
+  ],
+  "unit_spm_intercessor_auxgrenade_name": [
+   "c9d9c1d3",
+   "Hearthkyn Savaşçıları"
+  ],
+  "unit_spm_intercessor_boltrifle_default_description": [
+   "a10b8689",
+   "• <indent=3%>Uzaktan etkili</indent>\n• <indent=3%>Piyadeye etkili</indent>\n• <indent=3%>El bombası fırlatabilir</indent>"
+  ],
+  "unit_spm_intercessor_boltrifle_default_name": [
+   "c9d9c1d3",
+   "Hearthkyn Savaşçıları"
+  ],
+  "unit_spm_invictor_incendium_default_description": [
+   "642e2f75",
+   "• <indent=3%>Piyadeye çok etkili</indent>\n• <indent=3%>Alan hasarı verir</indent>\n• <indent=3%>Yüksek hareketlilik</indent>"
+  ],
+  "unit_spm_invictor_incendium_default_name": [
+   "3b6c297d",
+   "Demirsoy Çelikkol (Eldivenli)"
+  ],
+  "unit_spm_invictor_incendium_default_role": [
+   "b41da2c0",
+   "Piyade Avcısı"
+  ],
+  "unit_spm_invictor_twinautocannon_description": [
+   "f68976bf",
+   "• <indent=3%>Ağır zırha etkili</indent>\n• <indent=3%>Araçlara etkili</indent>\n• <indent=3%>Yüksek hareketlilik</indent>"
+  ],
+  "unit_spm_invictor_twinautocannon_name": [
+   "3b6c297d",
+   "Demirsoy Çelikkol (Eldivenli)"
+  ],
+  "unit_spm_outrider_standard_default_name": [
+   "c65cacd0",
+   "Hernkyn Öncüleri"
+  ],
+  "unit_spm_phoboscptuniq_default_name": [
+   "ba954f4b",
+   "Brôkhyr Demir Ustası"
+  ],
+  "unit_spm_primarch_lion_description": [
+   "22bb0c54",
+   "• <indent=3%>Dövüşte durdurulamaz</indent>\n• <indent=3%>Her hedefe çok etkili</indent>\n• <indent=3%>Çok dayanıklı</indent>"
+  ],
+  "unit_spm_repulsorexec_lasdestroyer_description": [
+   "ceaf2784",
+   "• <indent=3%>Her hedefe çok etkili</indent>\n• <indent=3%>El bombası fırlatabilir</indent>\n• <indent=3%>Çok dayanıklı</indent>"
+  ],
+  "unit_spm_repulsorexec_lasdestroyer_name": [
+   "c55cd117",
+   "Hekaton Kara Kalesi"
+  ],
+  "unit_spm_repulsorexec_plasmainci_default_description": [
+   "ceaf2784",
+   "• <indent=3%>Her hedefe çok etkili</indent>\n• <indent=3%>El bombası fırlatabilir</indent>\n• <indent=3%>Çok dayanıklı</indent>"
+  ],
+  "unit_spm_repulsorexec_plasmainci_default_name": [
+   "c55cd117",
+   "Hekaton Kara Kalesi"
+  ],
+  "unit_spm_termcptuniq_assaultcannon_description": [
+   "d0fa7c6a",
+   "• <indent=3%>Becerikli, çok yönlü</indent>\n• <indent=3%>Yüksek dayanıklılık</indent>\n• <indent=3%>Düşük hareketlilik</indent>"
+  ],
+  "unit_spm_termcptuniq_assaultcannon_name": [
+   "558655fc",
+   "Einhyr Şampiyonu"
+  ],
+  "unit_spm_termcptuniq_default_description": [
+   "d0fa7c6a",
+   "• <indent=3%>Becerikli, çok yönlü</indent>\n• <indent=3%>Yüksek dayanıklılık</indent>\n• <indent=3%>Düşük hareketlilik</indent>"
+  ],
+  "unit_spm_termcptuniq_default_name": [
+   "558655fc",
+   "Einhyr Şampiyonu"
+  ],
+  "unit_spm_termcptuniq_hammer_description": [
+   "d0fa7c6a",
+   "• <indent=3%>Becerikli, çok yönlü</indent>\n• <indent=3%>Yüksek dayanıklılık</indent>\n• <indent=3%>Düşük hareketlilik</indent>"
+  ],
+  "unit_spm_termcptuniq_hammer_name": [
+   "558655fc",
+   "Einhyr Şampiyonu"
+  ],
+  "unit_spm_terminator_stormbolter_default_description": [
+   "8f5c7abb",
+   "• <indent=3%>Her hedefe etkili</indent>\n• <indent=3%>Çok dayanıklı</indent>\n• <indent=3%>Düşük hareketlilik</indent>"
+  ],
+  "unit_spm_terminator_stormbolter_default_name": [
+   "13b250b3",
+   "Einhyr Ocakmuhafızları"
+  ],
+  "upg_spm_asintercessorsgt_hmrplasma_description": [
+   "2fb7b8a9",
+   "• <indent=3%>Bir üyenin silahını değişir</indent>\n• <indent=3%>Ağır zırha etkili</indent>\n\nŞu kabiliyeti kazandırır:\n• <indent=3%><b>Aşırı Yüklü Plazma</b></indent>"
+  ],
+  "upg_spm_asintjumppack_chainswd_description": [
+   "051a68e0",
+   "• <indent=3%>Birimin ekipmanını geliştirir</indent>\n• <indent=3%>Maksimum canı artırır</indent>\n\nŞu kabiliyeti kazandırır:\n• <indent=3%><b>Zıplama Çantaları</b></indent>"
+  ],
+  "upg_spm_asintjumppacksgt_hmrplasma_description": [
+   "2fb7b8a9",
+   "• <indent=3%>Bir üyenin silahını değişir</indent>\n• <indent=3%>Ağır zırha etkili</indent>\n\nŞu kabiliyeti kazandırır:\n• <indent=3%><b>Aşırı Yüklü Plazma</b></indent>"
+  ],
+  "upg_spm_chflibruniq_smite_ability_name": [
+   "28e783d5",
+   "Ataların Gazabı"
+  ],
+  "upg_spm_chflibruniq_smite_lightning_swap_description": [
+   "3878d357",
+   "<b>Ataların Gazabı</b> kabiliyetini <b>Ataların Gazabı: Yıldırım</b> olarak geliştirir. Etki alanını genişletir."
+  ],
+  "upg_spm_dreadnoughtrdm_fragstormgrenadelauncher_name": [
+   "0b28a76d",
+   "Bomba Atarlar"
+  ],
+  "upg_spm_dreadnoughtrdm_onsgatling_description": [
+   "2a5cc489",
+   "• <indent=3%>Piyadeye etkili</indent>\n• <indent=3%>Siperleri ve garnizonları yadsır</indent>\n\nŞu kabiliyeti kazandırır:\n• <indent=3%><b>Bomba Atarlar</b></indent>"
+  ],
+  "upg_spm_dreadnoughtrdm_plasmainci_description": [
+   "3efd80d2",
+   "• <indent=3%>Ağır zırha etkili</indent>\n• <indent=3%>Araçlara etkili</indent>\n\nŞu kabiliyeti kazandırır:\n• <indent=3%><b>İyon Aşırı Yüklemesi</b></indent>"
+  ],
+  "upg_spm_infiltrat_cp_description": [
+   "cfd9ce1d",
+   "Hasılat kazancını artırır."
+  ],
+  "upg_spm_infiltrat_cp_name": [
+   "0db850be",
+   "Hearthkyn Hurdacısı İletişim Ağı"
+  ],
+  "upg_spm_intercessorsgt_hmrplasma_description": [
+   "2fb7b8a9",
+   "• <indent=3%>Bir üyenin silahını değişir</indent>\n• <indent=3%>Ağır zırha etkili</indent>\n\nŞu kabiliyeti kazandırır:\n• <indent=3%><b>Aşırı Yüklü Plazma</b></indent>"
+  ],
+  "upg_spm_invictor_fragstormgrenadelauncher_name": [
+   "0b28a76d",
+   "Bomba Atarlar"
+  ],
+  "upg_spm_listeningpost_name": [
+   "58a6a62d",
+   "Maden İşaretçisi I"
+  ],
+  "upg_spm_listeningpost_upgrade1_name": [
+   "1112b884",
+   "Maden İşaretçisi II"
+  ],
+  "upg_spm_listeningpost_upgrade2_name": [
+   "227af60b",
+   "Maden İşaretçisi III"
+  ],
+  "upg_spm_phoboscptuniq_strategist_description": [
+   "1efddf76",
+   "Hasılat kazancını ve tüm birimlerin verdiği tüm hasarı artırır."
+  ],
+  "upg_spm_phoboscptuniq_weapon_default_description": [
+   "a52d3748",
+   "• <indent=3%>Piyadeye etkili</indent>\n• <indent=3%>Uzun mesafelidir</indent>\n\nŞu kabiliyeti kazandırır:\n• <indent=3%><b>Graviton Atışı</b></indent>"
+  ],
+  "upg_spm_phoboscptuniq_weapon_plasma_description": [
+   "c77a92d2",
+   "• <indent=3%>Araçlara etkili</indent>\n• <indent=3%>Hareket hızını artırır</indent>\n\nŞu kabiliyeti kazandırır:\n• <indent=3%><b>Plazma Dönüşümü: Aşırı Yükleme</b></indent>"
+  ],
+  "upg_spm_powergenerator1_name": [
+   "652ca782",
+   "Çekirdek Jeneratörü"
+  ],
+  "upg_spm_powergenerator2_name": [
+   "652ca782",
+   "Çekirdek Jeneratörü"
+  ],
+  "upg_spm_powergenerator3_name": [
+   "652ca782",
+   "Çekirdek Jeneratörü"
+  ],
+  "upg_spm_production1_upgrade1_description": [
+   "1c843036",
+   "Hearthkyn Ray Tüfekçilerini, Demirsoy Çelikkolları (Eldivenli) ve daha fazla araştırmayı açar."
+  ],
+  "upg_spm_production2_upgrade1_description": [
+   "3a0d21bb",
+   "Sagitaurları (Otomatik Toplu), Hekaton Kara Kalelerini ve daha fazla araştırmayı açar."
+  ],
+  "upg_spm_production3_upgrade1_description": [
+   "7a3a1da3",
+   "Einhyr Ocakmuhafızlarını, Demirsoy Çelikkolları (Silahlı) ve daha fazla araştırmayı açar."
+  ],
+  "upg_spm_repulsorexec_fragstormgrenadelauncher_name": [
+   "0b28a76d",
+   "Bomba Atarlar"
+  ],
+  "upg_spm_repulsorexec_plasmainci_description": [
+   "c7a77455",
+   "• <indent=3%>Zırhlara karşı etkilidir</indent>\n• <indent=3%>Alan hasarı verir</indent>\n\nŞu kabiliyeti kazandırır:\n• <indent=3%><b>İyon Aşırı Yüklemesi</b></indent>"
+  ],
+  "upg_spm_repulsorexec_plasmainci_overcharge_name": [
+   "9dee9188",
+   "İyon Aşırı Yüklemesi"
+  ],
+  "upg_spm_termcptuniq_weapon_default_name": [
+   "a6336d0d",
+   "Bulon Topu/Güç Kılıcı"
+  ]
+ }
+}

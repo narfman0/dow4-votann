@@ -145,6 +145,13 @@ The units are fan sculpts made for 3D printing, thinned, coloured, rigged and an
 own designs. Skeletons and most infantry animations are converted from Ultimate Apocalypse. The voices are generated. Makers and pages are in
 [CREDITS.md](CREDITS.md). The converted sculpts are for non-commercial use only.
 
+## Languages
+
+After version 0.9.1 the faction follows the language of the game's texts: English, German, French, Italian,
+Spanish, Polish, Brazilian Portuguese, Russian, Turkish, Japanese, Korean, Simplified and Traditional Chinese. Voices are English. The translations (`pack/lang/`) are machine-made.
+Corrections are welcome, as an issue or a pull request:
+[how to change one](https://github.com/narfman0/dow4-factions/blob/main/docs/pack-authoring.md#other-languages).
+
 ## What is in this repository
 
 Data tables (`pack/*.json`), the voice lines (`voices/`) and the scripts that build the art (`art/`), MIT licence. Models, pictures and audio will be
