@@ -1,0 +1,803 @@
+{
+ "_comment": "Translation into ru-RU, made by machine; corrections are welcome. See docs/pack-authoring.md of dow4-factions, \"Other languages\".",
+ "own": {
+  "Leagues of Votann": "Лиги Вотанна",
+  "High Kâhl": "Верховный каль",
+  "Lord of a whole Kindred, axe in hand and shielded by the ancestors' craft.": "Владыка целого рода с топором в руке, защищенный мастерством предков.",
+  "Einhyr Champion": "Чемпион эйнхиров",
+  "Hearthguard veteran in the heaviest exo-armour, first through the breach.": "Ветеран хартгвардии в тяжелейшей экзоброне, первым входящий в пролом.",
+  "Grimnyr": "Гримнир",
+  "Living Ancestor who speaks with the Votann and bends the storm.": "Живой предок, что говорит с Вотаннами и повелевает бурей.",
+  "Brôkhyr Iron-master": "Железный мастер брокхиров",
+  "Guild smith who sees every weak point.": "Кузнец гильдии, видящий каждое слабое место.",
+  "Hernkyn Trailmaster": "Проводник хернкинов",
+  "Leads the Pioneers from the saddle of a magna-coil trike.": "Ведет пионеров из седла магнакатушечного трайка.",
+  "Yield": "Добыча",
+  "A Kindred fights for what the ground holds. Every point taken and every post kept is entered in the ledger.": "Род сражается за то, что хранит земля. Каждая взятая точка и каждый удержанный пост вносятся в гроссбух.",
+  "Short-Range Infantry": "Пехота ближнего действия",
+  "• <indent=3%>Effective at short range</indent>\n• <indent=3%>Burns whole squads</indent>\n• <indent=3%>Good versus infantry</indent>": "• <indent=3%>Хорошо показывают себя на близкой дистанции.</indent>\n• <indent=3%>Сжигает целые отделения.</indent>\n• <indent=3%>Эффективны против пехоты.</indent>",
+  "Gravitic Grenades": "Гравитационные гранаты",
+  "Weak Point Found": "Слабое место найдено",
+  "Redeployment Time": "Время повторного развертывания",
+  "Kindred Lord": "Владыка рода",
+  "• <indent=3%>Good versus heavy armour</indent>\n• <indent=3%>Good versus vehicles</indent>\n\nGrants ability:\n• <indent=3%><b>Volkanite Overcharge</b></indent>": "• <indent=3%>Эффективен против тяжелой брони.</indent>\n• <indent=3%>Эффективен против техники.</indent>\n\nДает способность:\n• <indent=3%><b>Перегрузка волканита</b></indent>",
+  "Judged Wanting": "Признаны недостойными",
+  "Enemies in range take more damage for a duration. Several squads with it count once.": "Враги в области действия на время получают больше урона. Эффект нескольких таких отделений не складывается.",
+  "Stimm Surge": "Прилив стимуляторов",
+  "Deals more damage and takes less damage for a duration.": "На время увеличивает наносимый и снижает получаемый урон.",
+  "Shattering Blows": "Сокрушающие удары",
+  "Enemies nearby take damage over time and lose Armour. Several squads with it count once.": "Враги поблизости получают длительный урон и теряют броню. Эффект нескольких таких отделений не складывается.",
+  "Steady Aim": "Твердая рука",
+  "Deals more damage and pierces armour better for a duration.": "На время увеличивает наносимый урон и бронебойность.",
+  "Braced Fire": "Огонь с упора",
+  "Fires faster and pierces armour better for a duration. Moves much slower meanwhile.": "На время увеличивает скорострельность и бронебойность. При этом сильно замедляет передвижение.",
+  "Teleport Strike": "Телепортационный удар",
+  "Vanish and appear at target location in range. An attached Commander stays behind.": "Исчезает и появляется в указанном месте в пределах области действия. Прикрепленный командир остается на месте.",
+  "Pan-spectral Scanner": "Панспектральный сканер",
+  "Reveals enemies with Stealth in range.": "Раскрывает скрытых врагов в области действия.",
+  "Redline": "На пределе",
+  "Greatly increases attack speed for a duration. Takes more damage meanwhile.": "На время значительно увеличивает скорость атаки. При этом увеличивает получаемый урон.",
+  "Breaching Charge": "Прорывной натиск",
+  "Charge towards target location, dealing damage to enemies hit and knocking them down.": "Совершает рывок в указанное место, нанося урон врагам на пути и сбивая их с ног.",
+  "Hit and Run": "Бей и беги",
+  "Moves much faster and takes less damage for a duration.": "На время значительно увеличивает скорость передвижения и снижает получаемый урон.",
+  "Rolling Bastion": "Катящийся бастион",
+  "Kin nearby take less damage. Several vehicles with it count once.": "Родичи поблизости получают меньше урона. Эффект нескольких таких машин не складывается.",
+  "High Kâhl's Example": "Пример верховного каля",
+  "Kin nearby deal more damage and take less damage.": "Родичи поблизости наносят больше урона и получают меньше урона.",
+  "Field Repair": "Полевой ремонт",
+  "Restore HP to target vehicle or structure over time. Faster the longer it takes. Not while in melee. Not while he has joined a squad.": "Постепенно восстанавливает здоровье указанной машины или строения. Чем дольше, тем быстрее. Недоступно в ближнем бою и пока он прикреплен к отделению.",
+  "Forge-tuned Guns": "Отлаженные в кузне орудия",
+  "Units in range attack faster for a duration.": "Боевые единицы в области действия на время атакуют быстрее.",
+  "Increases all damage dealt by the Commander and attached unit.": "Увеличивает весь урон, наносимый командиром и прикрепленной боевой единицей.",
+  "Increases damage dealt by units in range for a duration.": "На время увеличивает урон, наносимый боевыми единицами в области действия.",
+  "Increases damage dealt by the Commander.": "Увеличивает наносимый командиром урон.",
+  "Ironkin Repairs": "Железнородные ремонтники",
+  "Salvage Rights": "Право на трофеи",
+  "Ancestral Wrath: Lightning": "Гнев предков: Молния",
+  "Fast Skimmers": "Быстрые скиммеры",
+  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Very high mobility</indent>\n• <indent=3%>Reveals hidden enemies</indent>": "• <indent=3%>Эффективны против пехоты.</indent>\n• <indent=3%>Очень высокая мобильность.</indent>\n• <indent=3%>Раскрывает скрытых врагов.</indent>",
+  "• <indent=3%>Excels in melee</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Shatters enemy armour</indent>": "• <indent=3%>Очень эффективны в ближнем бою.</indent>\n• <indent=3%>Эффективен против всех целей.</indent>\n• <indent=3%>Сокрушает вражескую броню.</indent>",
+  "• <indent=3%>Effective in melee</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Can be traded for Salvagers</indent>": "• <indent=3%>Хорошо показывает себя в ближнем бою.</indent>\n• <indent=3%>Эффективны против пехоты.</indent>\n• <indent=3%>Можно обменять на сборщиков.</indent>",
+  "• <indent=3%>Trades the unit for Salvagers</indent>\n• <indent=3%>Increases maximum HP</indent>\n\nGrants ability:\n• <indent=3%><b>Jump Packs</b></indent>": "• <indent=3%>Обменивает боевую единицу на сборщиков.</indent>\n• <indent=3%>Увеличивает максимальную прочность.</indent>\n\nДает способность:\n• <indent=3%><b>Прыжковые ранцы</b></indent>",
+  "• <indent=3%>High-damage marksman</indent>\n• <indent=3%>Effective at range</indent>\n• <indent=3%>Repairs vehicles</indent>": "• <indent=3%>Снайпер с высоким уроном.</indent>\n• <indent=3%>Хорошо показывает себя в дальнем бою.</indent>\n• <indent=3%>Ремонтирует технику.</indent>",
+  "Grenade Launchers": "Гранатометы",
+  "Swift Hearthguard Muster": "Быстрый сбор хартгвардии",
+  "Volkanite Overcharge": "Перегрузка волканита",
+  "Guild Foresight": "Прозорливость гильдии",
+  "Overcharged Plasma": "Перегрузка плазмы",
+  "Iron-master's Crew": "Бригада железного мастера",
+  "Ion Overcharge": "Ионная перегрузка",
+  "Skyfire Missile Pod": "Ракетный блок «Небесный огонь»",
+  "Champion's Oathguard": "Клятвенная стража чемпиона",
+  "Oathguard: Unyielding": "Клятвенная стража: Непреклонность",
+  "Mining Charge": "Шахтный заряд",
+  "Graviton Shot": "Гравитонный выстрел",
+  "Autoch-pattern Combi-gun": "Комбиоружие модели «Аутох»",
+  "Beserk Leader: Cutter and Plasma Pistol": "Лидер берсерков: Резак и плазменный пистолет",
+  "Theyn: Knife and Plasma Pistol": "Тейн: Нож и плазменный пистолет",
+  "Leader: Ion Carbine": "Предводитель: Ионный карабин",
+  "Improved Graviton Shot": "Улучшенный гравитонный выстрел",
+  "Plasma Conversion: Overcharge": "Плазменное преобразование: Перегрузка",
+  "Too Stubborn to Fall": "Слишком упрям, чтобы пасть",
+  "Ancestral Ward Stave": "Посох-оберег предков",
+  "Theyn: Plasma Axe": "Тейн: Плазменный топор",
+  "Ward: Ancestors' Fury": "Оберег: Ярость предков",
+  "Trailmaster's Crew": "Бригада проводника",
+  "Dust in Their Eyes": "Пыль в глаза",
+  "Ion Blasters": "Ионные бластеры",
+  "Graviton Rifle": "Гравитонная винтовка",
+  "Emergency Teleport Crest": "Экстренный телепортационный гребень",
+  "Grimnyr's Ward": "Оберег гримнира",
+  "Medipack": "Медицинский комплект",
+  "Bolt Shotgun": "Болт-дробовик",
+  "Plasma Conversion": "Плазменное преобразование",
+  "Theyn: Concussion Gauntlet": "Тейн: Ударная перчатка",
+  "Tracer Graviton Rifle": "Трассирующая гравитонная винтовка",
+  "Hold the Trail": "Удержать тропу",
+  "Outrun and Outgun": "Быстрее и метче",
+  "Mass Driver Stance": "Стойка «Масс-драйвер»",
+  "Beserk Leader: Concussion Maul and Plasma Pistol": "Лидер берсерков: Ударная булава и плазменный пистолет",
+  "Theyn: Concussion Gauntlet and Plasma Pistol": "Тейн: Ударная перчатка и плазменный пистолет",
+  "Theyn: Plasma Axe and Plasma Pistol": "Тейн: Плазменный топор и плазменный пистолет",
+  "Exemplar of the Einhyr": "Образец эйнхиров",
+  "Darkstar Axe": "Топор «Темная звезда»",
+  "Hotter Forge Fuel": "Жаркое топливо для кузни",
+  "Weight of Grudges": "Бремя обид",
+  "Beserk Leader: Plasma Axe and Hand Flamer": "Лидер берсерков: Плазменный топор и ручной огнемёт",
+  "Theyn: Plasma Axe and Hand Flamer": "Тейн: Плазменный топор и ручной огнемёт",
+  "Coil Overdrive": "Форсаж катушек",
+  "Ancestral Wrath": "Гнев предков",
+  "Rotary Cannon": "Роторная пушка",
+  "Heavy Volkanite Disintegrator": "Тяжелый волканитовый дезинтегратор",
+  "Rapid-fire Bolters": "Скорострельные болтеры",
+  "Heavy Magna-rail Cannon": "Тяжелая магнарельсовая пушка",
+  "Weavefield Crest": "Гребень плетеного поля",
+  "Weight of Vengeance": "Бремя мести",
+  "Mass Hammer and Shield": "Масс-молот и щит",
+  "Einhyr Grit": "Упорство эйнхиров",
+  "Close the Claim": "Застолбить участок",
+  "Beserk Leader: Concussion Maul and Bolt Pistol": "Лидер берсерков: Ударная булава и болт-пистолет",
+  "Beserk Leader: Plasma Axe and Bolt Pistol": "Лидер берсерков: Плазменный топор и болт-пистолет",
+  "Theyn: Concussion Gauntlet and Bolt Pistol": "Тейн: Ударная перчатка и болт-пистолет",
+  "Theyn: Plasma Axe and Bolt Pistol": "Тейн: Плазменный топор и болт-пистолет",
+  "Exo-armour Grenade Launcher": "Гранатомет экзоброни",
+  "Twin Beamer Mount": "Установка спаренного лучевика",
+  "Braced Stance": "Устойчивая стойка",
+  "Jump Packs": "Прыжковые ранцы",
+  "Grudge Kept": "Незабытая обида",
+  "Blasters": "Бластеры",
+  "Magna-coil Autocannon": "Магнакатушечная автопушка",
+  "Prospect Marker Reinforcement": "Укрепление старательского маяка",
+  "Cyclic Ion Cannon": "Циклическая ионная пушка",
+  "Forge Flamer Mount": "Установка кузнечного огнемёта",
+  "Bulwark Plating I": "Обшивка «Бастион» I",
+  "Bulwark Plating II": "Обшивка «Бастион» II",
+  "Hardened Markers I": "Укрепленные маяки I",
+  "Hardened Markers II": "Укрепленные маяки II",
+  "Hardened Markers III": "Укрепленные маяки III",
+  "Veteran Crews": "Экипажи-ветераны",
+  "Rail Rifle Reinforcements": "Подкрепление: рельсовые винтовки",
+  "Hearthguard by Teleport Crest": "Телепортация хартгвардии",
+  "Storm of the Fane": "Буря святилища",
+  "Call the Salvagers": "Призвать сборщиков",
+  "Ancestral Wrath: Stunning": "Гнев предков: Оглушение",
+  "Heavy Graviton Blast Cannons": "Тяжелые гравитонные взрывные пушки",
+  "Missile Launcher": "Ракетная установка",
+  "Prospect Marker Upgrade I": "Улучшение старательского маяка I",
+  "Prospect Marker Upgrade II": "Улучшение старательского маяка II",
+  "Deep Foundations": "Глубокий фундамент",
+  "Void Armour I": "Пустотная броня I",
+  "Void Armour II": "Пустотная броня II",
+  "Void Armour III": "Пустотная броня III",
+  "Pioneers' Momentum": "Напор пионеров",
+  "Eye of the Ancestors": "Око предков",
+  "Weavefield Shroud": "Покров плетеного поля",
+  "Brôkhyr-tuned Arms": "Отлаженное брокхирами оружие",
+  "Brôkhyr-tuned Arms II": "Отлаженное брокхирами оружие II",
+  "Brôkhyr-tuned Arms III": "Отлаженное брокхирами оружие III",
+  "Einhyr Drill": "Муштра эйнхиров",
+  "Prospect Armour": "Старательская броня",
+  "Rapid Muster": "Быстрый сбор",
+  "Trail Kinship": "Братство тропы",
+  "Mining Laser from Orbit": "Шахтный лазер с орбиты",
+  "Pioneer Reinforcements": "Подкрепление: пионеры",
+  "Grounding Field": "Заземляющее поле",
+  "Spectral Scan": "Спектральное сканирование",
+  "Muster Hall Upgrade": "Улучшение зала сбора",
+  "Brôkhyr Forge Upgrade": "Улучшение кузницы брокхиров",
+  "Einhyr Armoury Upgrade": "Улучшение оружейной эйнхиров",
+  "Volkanite Disintegrator": "Волканитовый дезинтегратор",
+  "Wider Crest Array": "Расширенный комплекс гребней",
+  "Prospect Barrage": "Старательский обстрел",
+  "Seismic Survey": "Сейсмическая разведка",
+  "Coil Surge": "Скачок тока в катушках",
+  "Magna-rail Rifle": "Магнарельсовая винтовка",
+  "Teleport Crest": "Телепортационный гребень",
+  "Sagitaur (Beamer)": "«Сагитавр» (лучевик)",
+  "Fortify": "Окопаться",
+  "Forge Flamer": "Кузнечный огнемёт",
+  "Reinforced Drop Pods": "Укрепленные десантные капсулы",
+  "Weavefield Cloaks": "Плащи плетеного поля",
+  "Names in the Ledger": "Имена в гроссбухе",
+  "Ironkin Fortitude": "Стойкость железнородных",
+  "Sagitaur (Autocannon)": "«Сагитавр» (автопушка)",
+  "Interface Echo": "Эхо интерфейса",
+  "Armed Drop Pods": "Вооруженные десантные капсулы",
+  "Layered Hull I": "Многослойный корпус I",
+  "Layered Hull II": "Многослойный корпус II",
+  "Ancestors' Reckoning": "Расплата предков",
+  "Fire on the Advance": "Огонь в наступлении",
+  "Void Shields": "Пустотные щиты",
+  "Hardened Plate": "Закаленные доспехи",
+  "Salvager Plate II": "Доспехи сборщиков II",
+  "Ironkin Chassis I": "Шасси железнородных I",
+  "Ironkin Chassis II": "Шасси железнородных II",
+  "Ironkin Steeljack (Guns)": "Железнородные стилджеки (орудия)",
+  "Generator Output I": "Мощность генератора I",
+  "Generator Output II": "Мощность генератора II",
+  "Generator Output III": "Мощность генератора III",
+  "Expanded Reserves": "Расширенные резервы",
+  "Cthonian Beserks (Axes)": "Хтонийские берсерки (топоры)",
+  "Hearthkyn Salvagers (Jump Packs)": "Сборщики харткинов (прыжковые ранцы)",
+  "Fane of the Ancestors": "Святилище предков",
+  "Core Generator": "Центральный генератор",
+  "Kindred's Command": "Приказ рода",
+  "Swift Claim": "Быстрый захват",
+  "Swift Claim II": "Быстрый захват II",
+  "Rich Seam I": "Богатая жила I",
+  "Rich Seam II": "Богатая жила II",
+  "Rich Seam III": "Богатая жила III",
+  "Rapid Reserves": "Ускоренные резервы",
+  "Hekaton Land Fortress": "Сухопутная крепость «Гекатон»",
+  "Prospect Marker": "Старательский маяк",
+  "Hearthkyn Warriors": "Воины-харткины",
+  "Teleport Crest Array": "Комплекс телепортационных гребней",
+  "Cthonian Beserks (Gauntlets)": "Хтонийские берсерки (перчатки)",
+  "Hearthkyn Rail Rifles": "Харткины с рельсовыми винтовками",
+  "Einhyr Hearthguard": "Хартгвардия эйнхиров",
+  "Hearthkyn Muster Hall": "Зал сбора харткинов",
+  "Brôkhyr Forge": "Кузница брокхиров",
+  "Einhyr Armoury": "Оружейная эйнхиров",
+  "Sentry Gun": "Сторожевое орудие",
+  "Bulwark Emplacement": "Огневая точка «Бастион»",
+  "Lead from the Front": "Командование с передовой",
+  "Long Grudges": "Давние обиды",
+  "Hearthkyn Salvagers": "Сборщики харткинов",
+  "Hearthkyn Warriors (Blasters)": "Воины-харткины (бластеры)",
+  "Hernkyn Pioneers": "Пионеры хернкинов",
+  "Ironkin Steeljack (Gauntlets)": "Железнородные стилджеки (перчатки)",
+  "Seam Tap": "Вскрытая жила",
+  "Theyns": "Тейны",
+  "Bolt Cannon Drop Capsule": "Десантная капсула с болт-пушкой",
+  "Brôkhyr Thunderkyn": "Тандеркины брокхиров",
+  "Hearthhold": "Твердыня очага",
+  "Forge Ember": "Уголь Кузни",
+  "Deep Teal": "Глубокая Бирюза",
+  "Red Seam": "Красная Жила",
+  "Void Black": "Чернота Пустоты",
+  "Frost Vein": "Морозная Жила",
+  "Old Copper": "Старая Медь",
+  "Moss Slate": "Мшистый Сланец",
+  "Sulphur": "Сера",
+  "Hearthkyn": "Харткин",
+  "Hearthkyn Blaster": "Харткин с бластером",
+  "Salvager": "Сборщик",
+  "Hearthkyn Rail": "Харткин с рельсовой винтовкой",
+  "Salvager Jump": "Сборщик с прыжковым ранцем",
+  "Beserk": "Берсерк",
+  "Beserk Gauntlet": "Берсерк с перчаткой",
+  "Thunderkyn": "Тандеркин",
+  "Hearthguard": "Хартгвардеец",
+  "Pioneer": "Пионер",
+  "Steeljack": "Стилджек",
+  "Steeljack Gauntlet": "Стилджек с перчаткой",
+  "Sagitaur": "«Сагитавр»",
+  "Sagitaur Beamer": "«Сагитавр» с лучевиком",
+  "Hekaton": "«Гекатон»",
+  "High Kahl": "Верховный каль",
+  "Iron Master": "Железный мастер",
+  "Trailmaster": "Проводник",
+  "Headquarters": "Штаб",
+  "Barracks": "Казарма",
+  "Machine Shrine": "Святилище машин",
+  "Hall": "Зал",
+  "Librarium": "Либрариум",
+  "Teleporter": "Телепортер",
+  "Listening Post": "Пост прослушивания",
+  "Generator": "Генератор",
+  "Powernode": "Энергетический узел",
+  "Turret": "Турель",
+  "Bunker": "Бункер",
+  "Hearthguard Hesyr": "Хезир хартгвардии",
+  "Hearthguard Heavy": "Хартгвардеец с тяжелым оружием",
+  "Theyn": "Тейн",
+  "Listening Post 2": "Пост прослушивания 2",
+  "Listening Post 3": "Пост прослушивания 3",
+  "Einhyr Champion Axe": "Чемпион эйнхиров с топором",
+  "Einhyr Champion Hammer": "Чемпион эйнхиров с молотом",
+  "Theyn Gauntlet": "Тейн с перчаткой",
+  "Salvager Jump Gauntlet": "Сборщик с ранцем и перчаткой",
+  "Hearthkyn Missile": "Харткин с ракетной установкой",
+  "Hearthkyn Rapid": "Харткин со скорострельным болтером",
+  "Hearthkyn Ion": "Харткин с ионным бластером",
+  "Beserk Maul": "Берсерк с булавой",
+  "Thunderkyn Heavy": "Тандеркин с тяжелым оружием",
+  "Steeljack Disintegrator": "Стилджек с дезинтегратором",
+  "Hekaton Rail": "«Гекатон» с рельсовой пушкой"
+ },
+ "borrowed": {
+  "bdg_spm_droppod_stormbolter_s1_description": [
+   "8e8a0ea7",
+   "• <indent=3%>Имеет болт-пушку.</indent>\n• <indent=3%>Эффективны против пехоты.</indent>\n• <indent=3%>Низкая прочность.</indent>"
+  ],
+  "bdg_spm_droppod_stormbolter_s1_name": [
+   "914db1bc",
+   "Десантная капсула с болт-пушкой"
+  ],
+  "bdg_spm_hq_s1_name": [
+   "1c21ab55",
+   "Твердыня очага"
+  ],
+  "bdg_spm_listeningpost_s1_name": [
+   "58a6a62d",
+   "Старательский маяк I"
+  ],
+  "bdg_spm_listeningpost_s2_description": [
+   "a4a1ec1a",
+   "• <indent=3%>Производит снабжение.</indent>\n• <indent=3%>Защищает от захвата врагом.</indent>\n• <indent=3%>Имеет спаренную болт-пушку.</indent>"
+  ],
+  "bdg_spm_listeningpost_s2_name": [
+   "1112b884",
+   "Старательский маяк II"
+  ],
+  "bdg_spm_listeningpost_s3_description": [
+   "f058b0fc",
+   "• <indent=3%>Производит снабжение.</indent>\n• <indent=3%>Защищает от захвата врагом.</indent>\n• <indent=3%>Имеет спаренный лучевик.</indent>"
+  ],
+  "bdg_spm_listeningpost_s3_name": [
+   "227af60b",
+   "Старательский маяк III"
+  ],
+  "bdg_spm_powergenerator_s1_name": [
+   "652ca782",
+   "Центральный генератор"
+  ],
+  "bdg_spm_production1_s1_name": [
+   "4aed0ff9",
+   "Зал сбора харткинов"
+  ],
+  "bdg_spm_production1_s2_name": [
+   "4aed0ff9",
+   "Зал сбора харткинов"
+  ],
+  "bdg_spm_production2_s1_name": [
+   "71d6af95",
+   "Кузница брокхиров"
+  ],
+  "bdg_spm_production2_s2_name": [
+   "71d6af95",
+   "Кузница брокхиров"
+  ],
+  "bdg_spm_production3_s1_name": [
+   "95f50112",
+   "Оружейная эйнхиров"
+  ],
+  "bdg_spm_production3_s2_name": [
+   "95f50112",
+   "Оружейная эйнхиров"
+  ],
+  "bdg_spm_redeployment_s1_name": [
+   "d39d7480",
+   "Комплекс телепортационных гребней"
+  ],
+  "bdg_spm_researchcenter_s1_name": [
+   "3acece92",
+   "Святилище предков"
+  ],
+  "bdg_spm_turretlarge_base_s1_name": [
+   "77d112e8",
+   "Огневая точка «Бастион»"
+  ],
+  "bdg_spm_turretlarge_heavyflamer_s1_name": [
+   "77d112e8",
+   "Огневая точка «Бастион»"
+  ],
+  "bdg_spm_turretsmall_base_s1_name": [
+   "1685c766",
+   "Сторожевое орудие"
+  ],
+  "bdg_spm_turretsmall_twinlastalon_s1_name": [
+   "1685c766",
+   "Сторожевое орудие"
+  ],
+  "condition_override_spm_has_advanced_production3_description": [
+   "6fac2d01",
+   "Требуется улучшенное строение: Оружейная эйнхиров"
+  ],
+  "rec_spm_build_production1": [
+   "9ac09004",
+   "Постройте зал сбора харткинов"
+  ],
+  "rec_spm_build_production2": [
+   "54f2245f",
+   "Постройте кузницу брокхиров"
+  ],
+  "rec_spm_build_production3": [
+   "ad48a2aa",
+   "Постройте оружейную эйнхиров"
+  ],
+  "rec_spm_build_production3_plain": [
+   "36260278",
+   "Здесь можно производить элиту рода"
+  ],
+  "rec_spm_build_redeployment": [
+   "5d099a13",
+   "Постройте комплекс телепортационных гребней"
+  ],
+  "rec_spm_build_researchcenter": [
+   "5337acaf",
+   "Постройте святилище предков"
+  ],
+  "rec_spm_research_production1_s1": [
+   "490f6d4d",
+   "Доступно исследование: Зал сбора харткинов"
+  ],
+  "rec_spm_research_production1_s2": [
+   "490f6d4d",
+   "Доступно исследование: Зал сбора харткинов"
+  ],
+  "rec_spm_research_production2_s1": [
+   "cb16337d",
+   "Доступно исследование: Кузница брокхиров"
+  ],
+  "rec_spm_research_production2_s2": [
+   "cb16337d",
+   "Доступно исследование: Кузница брокхиров"
+  ],
+  "rec_spm_research_production3_s1": [
+   "9a12988e",
+   "Доступно исследование: Оружейная эйнхиров"
+  ],
+  "rec_spm_research_production3_s2": [
+   "9a12988e",
+   "Доступно исследование: Оружейная эйнхиров"
+  ],
+  "rec_spm_research_researchcenter": [
+   "77c4723f",
+   "Доступно исследование: Святилище предков"
+  ],
+  "rec_spm_upgrade_production1": [
+   "0315db1b",
+   "Доступно улучшение: Зал сбора харткинов"
+  ],
+  "rec_spm_upgrade_production2": [
+   "0092a5ab",
+   "Доступно улучшение: Кузница брокхиров"
+  ],
+  "rec_spm_upgrade_production3": [
+   "80310598",
+   "Доступно улучшение: Оружейная эйнхиров"
+  ],
+  "res_spm_advancedprod_damage_1_description": [
+   "5630374f",
+   "Увеличивает урон, наносимый боевыми единицами из оружейных эйнхиров."
+  ],
+  "res_spm_outrider_meleedamage_1_description": [
+   "2407a140",
+   "Увеличивает урон, наносимый пионерами хернкинов в ближнем бою."
+  ],
+  "res_spm_production2_productionspeed_terminator_description": [
+   "eb244aa5",
+   "Значительно сокращает время производства хартгвардии эйнхиров, в том числе в резерве."
+  ],
+  "res_spm_production3_xp_buff_1_description": [
+   "5d87918c",
+   "Увеличивает количество опыта, получаемого боевыми единицами из оружейных эйнхиров."
+  ],
+  "res_spm_productionspeed_prod1_description": [
+   "e0242d1f",
+   "Сокращает время производства боевых единиц из зала сбора харткинов."
+  ],
+  "res_spm_redeployment_slots_1_description": [
+   "9c0b508f",
+   "Увеличивает максимальную вместимость комплексов телепортационных гребней."
+  ],
+  "res_spm_reservespeed_skipmarker_1_description": [
+   "595e16d9",
+   "Сокращает время развертывания боевых единиц из резерва и комплекса телепортационных гребней.\n\nОтменяет дополнительное время развертывания строений за пределами области действия твердыни очага."
+  ],
+  "res_spm_startingunits_armor_1_description": [
+   "7a562fa5",
+   "Увеличивает броню боевых единиц:\n• <indent=3%>Сборщики харткинов</indent>\n• <indent=3%>Воины-харткины</indent>"
+  ],
+  "res_spm_tank_invulsave_1_description": [
+   "f864277a",
+   "Увеличивает «Спасительную неуязвимость» боевых единиц:\n• <indent=3%>Железнородные стилджеки (орудия)</indent>\n• <indent=3%>«Сагитавр»</indent>\n• <indent=3%>Сухопутная крепость «Гекатон»</indent>"
+  ],
+  "res_spm_vanguard_armor_1_description": [
+   "e1fd993c",
+   "Увеличивает максимальное здоровье боевых единиц:\n• <indent=3%>Сборщики харткинов</indent>\n• <indent=3%>Харткины с рельсовыми винтовками</indent>\n• <indent=3%>Железнородные стилджеки (перчатки)</indent>"
+  ],
+  "res_spm_vehicle_listeningpost_toughness_1_description": [
+   "2300d488",
+   "Увеличивает максимальное здоровье старательских маяков и техники."
+  ],
+  "res_spm_veterancy_common_1_description": [
+   "5cba0757",
+   "Все боевые единицы из зала сбора харткинов и оружейных эйнхиров начинают с 1 уровнем ветеранства.\n\nНе распространяется на:\n• <indent=3%>Железнородные стилджеки (орудия)</indent>"
+  ],
+  "res_spm_veterancy_production2_1_description": [
+   "ba36b189",
+   "Все боевые единицы из кузниц брокхиров начинают с 1 уровнем ветеранства."
+  ],
+  "res_spm_walker_toughness_1_description": [
+   "11a3091a",
+   "Увеличивает максимальное здоровье боевых единиц:\n• <indent=3%>Железнородные стилджеки (перчатки)</indent>\n• <indent=3%>Железнородные стилджеки (орудия)</indent>"
+  ],
+  "tooltip_abi_spm_asintercessor_rocketjump_title": [
+   "9f7e09df",
+   "Прыжковые ранцы"
+  ],
+  "tooltip_abi_spm_asintercessorsgt_plasma_overcharge_title": [
+   "952a5d2d",
+   "Перегрузка плазмы"
+  ],
+  "tooltip_abi_spm_asintercessorsgt_plasma_supercharge_title": [
+   "952a5d2d",
+   "Перегрузка плазмы"
+  ],
+  "tooltip_abi_spm_chflibruniq_smite_title": [
+   "28e783d5",
+   "Гнев предков"
+  ],
+  "tooltip_abi_spm_dreadnought_fragstorm_attack_title": [
+   "0b28a76d",
+   "Гранатометы"
+  ],
+  "tooltip_abi_spm_dreadnoughtrdm_macroplasma_overcharge_title": [
+   "9dee9188",
+   "Ионная перегрузка"
+  ],
+  "tooltip_abi_spm_infiltrat_cp_buff_content": [
+   "cfd9ce1d",
+   "Увеличивает поступление добычи."
+  ],
+  "tooltip_abi_spm_infiltrat_cp_buff_title": [
+   "0db850be",
+   "Комплекс связи сборщиков харткинов"
+  ],
+  "tooltip_abi_spm_intercessorsgt_plasma_overcharge_title": [
+   "952a5d2d",
+   "Перегрузка плазмы"
+  ],
+  "tooltip_abi_spm_invictor_fragstorm_attack_title": [
+   "0b28a76d",
+   "Гранатометы"
+  ],
+  "tooltip_abi_spm_lion_passive_content": [
+   "f6a9d728",
+   "Увеличивает наносимый и снижает получаемый урон всех боевых единиц родичей."
+  ],
+  "tooltip_abi_spm_phoboscptuniq_global_offense_cp_buff_content": [
+   "1efddf76",
+   "Увеличивает поступление добычи и весь урон, наносимый всеми боевыми единицами."
+  ],
+  "tooltip_abi_spm_phoboscptuniq_shot_plasma_test_title": [
+   "8b666dee",
+   "Плазменное преобразование: Перегрузка"
+  ],
+  "tooltip_abi_spm_phoboscptuniq_shot_plasma_title": [
+   "8b666dee",
+   "Плазменное преобразование: Перегрузка"
+  ],
+  "tooltip_abi_spm_phoboscptuniq_snipershot_title": [
+   "e68d772d",
+   "Гравитонный выстрел"
+  ],
+  "tooltip_abi_spm_repulsorexec_fragstorm_attack_title": [
+   "0b28a76d",
+   "Гранатометы"
+  ],
+  "tooltip_abi_spm_repulsorexec_plasmainci_overcharge_title": [
+   "9dee9188",
+   "Ионная перегрузка"
+  ],
+  "tooltip_strat_spm_attack_bombingrun_content": [
+   "2d4a1a34",
+   "Штурмовой корабль рода бомбит указанное место, нанося урон всем целям в области поражения."
+  ],
+  "tooltip_strat_spm_reinforce_terminator_content": [
+   "9942fd40",
+   "Телепортирует в указанное место хартгвардию эйнхиров."
+  ],
+  "tooltip_vet_spm_content": [
+   "70c66d20",
+   "Боевые единицы получают опыт в бою. Ветеранство присваивается при достижении определенного количества опыта.\n\nКаждый уровень ветеранства увеличивает максимальное здоровье боевой единицы.\n\nКаждый уровень ветеранства также увеличивает урон, наносимый боевыми единицами родичей."
+  ],
+  "tooltip_vet_spm_title": [
+   "25c79ee8",
+   "Ветеранство родичей"
+  ],
+  "unit_spm_asintercessor_chainswd_default_name": [
+   "c4873e68",
+   "Хтонийские берсерки"
+  ],
+  "unit_spm_asintjumppack_jump_name": [
+   "c4873e68",
+   "Хтонийские берсерки"
+  ],
+  "unit_spm_bladeguard_default_name": [
+   "c4873e68",
+   "Хтонийские берсерки"
+  ],
+  "unit_spm_chaplainuniq_default_name": [
+   "aea7adf5",
+   "Проводник хернкинов"
+  ],
+  "unit_spm_chflibruniq_default_name": [
+   "831fb589",
+   "Гримнир"
+  ],
+  "unit_spm_dreadnoughtrdm_onsgatling_default_name": [
+   "fa89671c",
+   "Железнородные стилджеки (орудия)"
+  ],
+  "unit_spm_dreadnoughtrdm_plasmainci_name": [
+   "fa89671c",
+   "Железнородные стилджеки (орудия)"
+  ],
+  "unit_spm_droppod_stormbolter_description": [
+   "8e8a0ea7",
+   "• <indent=3%>Имеет болт-пушку.</indent>\n• <indent=3%>Эффективны против пехоты.</indent>\n• <indent=3%>Низкая прочность.</indent>"
+  ],
+  "unit_spm_droppod_stormbolter_name": [
+   "914db1bc",
+   "Десантная капсула с болт-пушкой"
+  ],
+  "unit_spm_eliminator_boltsniper_default_name": [
+   "574be71c",
+   "Харткины с рельсовыми винтовками"
+  ],
+  "unit_spm_eliminator_boltsniper_one_shot_name": [
+   "574be71c",
+   "Харткины с рельсовыми винтовками"
+  ],
+  "unit_spm_eradic_meltarifle_default_name": [
+   "c1f57c30",
+   "Тандеркины брокхиров"
+  ],
+  "unit_spm_gladiator_reaper_default_name": [
+   "28010cb3",
+   "«Сагитавр» (автопушка)"
+  ],
+  "unit_spm_gladiator_valiant_name": [
+   "18b6b1ee",
+   "«Сагитавр» (лучевик)"
+  ],
+  "unit_spm_infiltrat_boltcarbine_default_name": [
+   "f8651909",
+   "Сборщики харткинов"
+  ],
+  "unit_spm_intercessor_auxgrenade_name": [
+   "c9d9c1d3",
+   "Воины-харткины"
+  ],
+  "unit_spm_intercessor_boltrifle_default_name": [
+   "c9d9c1d3",
+   "Воины-харткины"
+  ],
+  "unit_spm_invictor_incendium_default_name": [
+   "3b6c297d",
+   "Железнородные стилджеки (перчатки)"
+  ],
+  "unit_spm_invictor_twinautocannon_name": [
+   "3b6c297d",
+   "Железнородные стилджеки (перчатки)"
+  ],
+  "unit_spm_outrider_standard_default_name": [
+   "c65cacd0",
+   "Пионеры хернкинов"
+  ],
+  "unit_spm_phoboscptuniq_default_name": [
+   "ba954f4b",
+   "Железный мастер брокхиров"
+  ],
+  "unit_spm_repulsorexec_lasdestroyer_name": [
+   "c55cd117",
+   "Сухопутная крепость «Гекатон»"
+  ],
+  "unit_spm_repulsorexec_plasmainci_default_name": [
+   "c55cd117",
+   "Сухопутная крепость «Гекатон»"
+  ],
+  "unit_spm_termcptuniq_assaultcannon_name": [
+   "558655fc",
+   "Чемпион эйнхиров"
+  ],
+  "unit_spm_termcptuniq_default_name": [
+   "558655fc",
+   "Чемпион эйнхиров"
+  ],
+  "unit_spm_termcptuniq_hammer_name": [
+   "558655fc",
+   "Чемпион эйнхиров"
+  ],
+  "unit_spm_terminator_stormbolter_default_name": [
+   "13b250b3",
+   "Хартгвардия эйнхиров"
+  ],
+  "upg_spm_asintercessorsgt_hmrplasma_description": [
+   "2fb7b8a9",
+   "• <indent=3%>Заменяет оружие бойца.</indent>\n• <indent=3%>Эффективен против тяжелой брони.</indent>\n\nДает способность:\n• <indent=3%><b>Перегрузка плазмы</b></indent>"
+  ],
+  "upg_spm_asintjumppack_chainswd_description": [
+   "051a68e0",
+   "• <indent=3%>Улучшает экипировку боевой единицы.</indent>\n• <indent=3%>Увеличивает максимальную прочность.</indent>\n\nДает способность:\n• <indent=3%><b>Прыжковые ранцы</b></indent>"
+  ],
+  "upg_spm_asintjumppacksgt_hmrplasma_description": [
+   "2fb7b8a9",
+   "• <indent=3%>Заменяет оружие бойца.</indent>\n• <indent=3%>Эффективен против тяжелой брони.</indent>\n\nДает способность:\n• <indent=3%><b>Перегрузка плазмы</b></indent>"
+  ],
+  "upg_spm_chflibruniq_smite_ability_name": [
+   "28e783d5",
+   "Гнев предков"
+  ],
+  "upg_spm_chflibruniq_smite_lightning_swap_description": [
+   "3878d357",
+   "Улучшает способность <b>«Гнев предков»</b> до <b>«Гнев предков: Молния»</b>. Увеличивает область действия."
+  ],
+  "upg_spm_dreadnoughtrdm_fragstormgrenadelauncher_name": [
+   "0b28a76d",
+   "Гранатометы"
+  ],
+  "upg_spm_dreadnoughtrdm_onsgatling_description": [
+   "2a5cc489",
+   "• <indent=3%>Эффективны против пехоты.</indent>\n• <indent=3%>Игнорирует укрытия и гарнизоны.</indent>\n\nДает способность:\n• <indent=3%><b>Гранатометы</b></indent>"
+  ],
+  "upg_spm_dreadnoughtrdm_plasmainci_description": [
+   "3efd80d2",
+   "• <indent=3%>Эффективен против тяжелой брони.</indent>\n• <indent=3%>Эффективен против техники.</indent>\n\nДает способность:\n• <indent=3%><b>Ионная перегрузка</b></indent>"
+  ],
+  "upg_spm_infiltrat_cp_description": [
+   "cfd9ce1d",
+   "Увеличивает поступление добычи."
+  ],
+  "upg_spm_infiltrat_cp_name": [
+   "0db850be",
+   "Комплекс связи сборщиков харткинов"
+  ],
+  "upg_spm_intercessorsgt_hmrplasma_description": [
+   "2fb7b8a9",
+   "• <indent=3%>Заменяет оружие бойца.</indent>\n• <indent=3%>Эффективен против тяжелой брони.</indent>\n\nДает способность:\n• <indent=3%><b>Перегрузка плазмы</b></indent>"
+  ],
+  "upg_spm_invictor_fragstormgrenadelauncher_name": [
+   "0b28a76d",
+   "Гранатометы"
+  ],
+  "upg_spm_listeningpost_name": [
+   "58a6a62d",
+   "Старательский маяк I"
+  ],
+  "upg_spm_listeningpost_upgrade1_name": [
+   "1112b884",
+   "Старательский маяк II"
+  ],
+  "upg_spm_listeningpost_upgrade2_name": [
+   "227af60b",
+   "Старательский маяк III"
+  ],
+  "upg_spm_phoboscptuniq_strategist_description": [
+   "1efddf76",
+   "Увеличивает поступление добычи и весь урон, наносимый всеми боевыми единицами."
+  ],
+  "upg_spm_phoboscptuniq_weapon_default_description": [
+   "a52d3748",
+   "• <indent=3%>Эффективны против пехоты.</indent>\n• <indent=3%>Высокая дальность.</indent>\n\nДает способность:\n• <indent=3%><b>Гравитонный выстрел</b></indent>"
+  ],
+  "upg_spm_phoboscptuniq_weapon_plasma_description": [
+   "c77a92d2",
+   "• <indent=3%>Эффективен против техники.</indent>\n• <indent=3%>Увеличивает скорость передвижения.</indent>\n\nДает способность:\n• <indent=3%><b>Плазменное преобразование: Перегрузка</b></indent>"
+  ],
+  "upg_spm_powergenerator1_name": [
+   "652ca782",
+   "Центральный генератор"
+  ],
+  "upg_spm_powergenerator2_name": [
+   "652ca782",
+   "Центральный генератор"
+  ],
+  "upg_spm_powergenerator3_name": [
+   "652ca782",
+   "Центральный генератор"
+  ],
+  "upg_spm_production1_upgrade1_description": [
+   "1c843036",
+   "Открывает харткинов с рельсовыми винтовками, железнородных стилджеков (перчатки) и дополнительные исследования."
+  ],
+  "upg_spm_production2_upgrade1_description": [
+   "3a0d21bb",
+   "Открывает «Сагитавры» (автопушка), сухопутные крепости «Гекатон» и дополнительные исследования."
+  ],
+  "upg_spm_production3_upgrade1_description": [
+   "7a3a1da3",
+   "Открывает хартгвардию эйнхиров, железнородных стилджеков (орудия) и дополнительные исследования."
+  ],
+  "upg_spm_repulsorexec_fragstormgrenadelauncher_name": [
+   "0b28a76d",
+   "Гранатометы"
+  ],
+  "upg_spm_repulsorexec_plasmainci_description": [
+   "c7a77455",
+   "• <indent=3%>Эффективен против брони.</indent>\n• <indent=3%>Наносит урон по области.</indent>\n\nДает способность:\n• <indent=3%><b>Ионная перегрузка</b></indent>"
+  ],
+  "upg_spm_repulsorexec_plasmainci_overcharge_name": [
+   "9dee9188",
+   "Ионная перегрузка"
+  ],
+  "upg_spm_termcptuniq_weapon_default_name": [
+   "a6336d0d",
+   "Болт-пушка и силовой меч"
+  ]
+ }
+}

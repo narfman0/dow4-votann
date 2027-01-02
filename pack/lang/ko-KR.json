@@ -1,0 +1,803 @@
+{
+ "_comment": "Translation into ko-KR, made by machine; corrections are welcome. See docs/pack-authoring.md of dow4-factions, \"Other languages\".",
+ "own": {
+  "Leagues of Votann": "보탄 연맹",
+  "High Kâhl": "하이 칼",
+  "Lord of a whole Kindred, axe in hand and shielded by the ancestors' craft.": "킨드레드 전체를 다스리는 군주. 손에는 도끼를, 몸에는 선조의 기술로 만든 보호막을 둘렀다.",
+  "Einhyr Champion": "에인히르 챔피언",
+  "Hearthguard veteran in the heaviest exo-armour, first through the breach.": "가장 무거운 엑소 아머를 입은 하스가드 베테랑. 돌파구에 가장 먼저 들어선다.",
+  "Grimnyr": "그림니르",
+  "Living Ancestor who speaks with the Votann and bends the storm.": "보탄과 대화하며 폭풍을 부리는 살아있는 선조.",
+  "Brôkhyr Iron-master": "브로키르 아이언마스터",
+  "Guild smith who sees every weak point.": "모든 약점을 꿰뚫어 보는 길드의 대장장이.",
+  "Hernkyn Trailmaster": "헤른킨 트레일마스터",
+  "Leads the Pioneers from the saddle of a magna-coil trike.": "마그나 코일 트라이크 안장 위에서 파이오니어를 이끈다.",
+  "Yield": "수익",
+  "A Kindred fights for what the ground holds. Every point taken and every post kept is entered in the ledger.": "킨드레드는 땅이 품은 것을 위해 싸운다. 빼앗은 거점과 지켜 낸 초소는 모두 장부에 기록된다.",
+  "Short-Range Infantry": "근거리 보병",
+  "• <indent=3%>Effective at short range</indent>\n• <indent=3%>Burns whole squads</indent>\n• <indent=3%>Good versus infantry</indent>": "• <indent=3%>근거리에서 효과적임</indent>\n• <indent=3%>분대 전체를 불태움</indent>\n• <indent=3%>보병을 상대로 좋음</indent>",
+  "Gravitic Grenades": "중력 수류탄",
+  "Weak Point Found": "약점 발견",
+  "Redeployment Time": "재배치 시간",
+  "Kindred Lord": "킨드레드 군주",
+  "• <indent=3%>Good versus heavy armour</indent>\n• <indent=3%>Good versus vehicles</indent>\n\nGrants ability:\n• <indent=3%><b>Volkanite Overcharge</b></indent>": "• <indent=3%>중장갑을 상대로 좋음</indent>\n• <indent=3%>차량을 상대로 좋음</indent>\n\n능력 부여:\n• <indent=3%><b>볼카나이트 과충전</b></indent>",
+  "Judged Wanting": "심판의 낙인",
+  "Enemies in range take more damage for a duration. Several squads with it count once.": "일정 시간 동안 범위 내에 있는 적이 받는 피해량이 증가합니다. 같은 능력을 지닌 분대가 여럿이어도 한 번만 적용됩니다.",
+  "Stimm Surge": "자극제 투여",
+  "Deals more damage and takes less damage for a duration.": "일정 시간 동안 주는 피해량이 증가하고 받는 피해량이 감소합니다.",
+  "Shattering Blows": "산산이 부수는 강타",
+  "Enemies nearby take damage over time and lose Armour. Several squads with it count once.": "주변의 적이 지속 피해를 받고 장갑이 감소합니다. 같은 능력을 지닌 분대가 여럿이어도 한 번만 적용됩니다.",
+  "Steady Aim": "침착한 조준",
+  "Deals more damage and pierces armour better for a duration.": "일정 시간 동안 주는 피해량과 장갑 관통이 증가합니다.",
+  "Braced Fire": "거치 사격",
+  "Fires faster and pierces armour better for a duration. Moves much slower meanwhile.": "일정 시간 동안 발사 속도와 장갑 관통이 증가합니다. 그동안 이동 속도가 크게 느려집니다.",
+  "Teleport Strike": "순간이동 강습",
+  "Vanish and appear at target location in range. An attached Commander stays behind.": "사라졌다가 범위 내의 대상 지점에 나타납니다. 합류한 지휘관은 남습니다.",
+  "Pan-spectral Scanner": "전대역 스캐너",
+  "Reveals enemies with Stealth in range.": "범위 내에서 은폐 중인 적을 드러냅니다.",
+  "Redline": "한계 돌파",
+  "Greatly increases attack speed for a duration. Takes more damage meanwhile.": "일정 시간 동안 공격 속도가 크게 증가합니다. 그동안 받는 피해량이 증가합니다.",
+  "Breaching Charge": "돌파 돌격",
+  "Charge towards target location, dealing damage to enemies hit and knocking them down.": "대상 지점으로 돌격하여 부딪힌 적에게 피해를 주고 넘어뜨립니다.",
+  "Hit and Run": "치고 빠지기",
+  "Moves much faster and takes less damage for a duration.": "일정 시간 동안 이동 속도가 크게 증가하고 받는 피해량이 감소합니다.",
+  "Rolling Bastion": "움직이는 보루",
+  "Kin nearby take less damage. Several vehicles with it count once.": "주변의 킨이 받는 피해량이 감소합니다. 같은 능력을 지닌 차량이 여럿이어도 한 번만 적용됩니다.",
+  "High Kâhl's Example": "하이 칼의 귀감",
+  "Kin nearby deal more damage and take less damage.": "주변의 킨이 주는 피해량이 증가하고 받는 피해량이 감소합니다.",
+  "Field Repair": "야전 수리",
+  "Restore HP to target vehicle or structure over time. Faster the longer it takes. Not while in melee. Not while he has joined a squad.": "대상 차량이나 구조물의 체력을 시간 경과에 따라 회복시킵니다. 오래 지속할수록 빨라집니다. 근접전 중이거나 분대에 합류한 동안에는 사용할 수 없습니다.",
+  "Forge-tuned Guns": "대장간 조율 화기",
+  "Units in range attack faster for a duration.": "일정 시간 동안 범위 내에 있는 유닛의 공격 속도가 증가합니다.",
+  "Increases all damage dealt by the Commander and attached unit.": "지휘관과 합류한 유닛이 주는 모든 피해량이 증가합니다.",
+  "Increases damage dealt by units in range for a duration.": "일정 시간 동안 범위 내에 있는 유닛이 주는 피해량이 증가합니다.",
+  "Increases damage dealt by the Commander.": "지휘관이 주는 피해량이 증가합니다.",
+  "Ironkin Repairs": "아이언킨 수리",
+  "Salvage Rights": "회수권",
+  "Ancestral Wrath: Lightning": "선조의 분노: 번개",
+  "Fast Skimmers": "고속 스키머",
+  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Very high mobility</indent>\n• <indent=3%>Reveals hidden enemies</indent>": "• <indent=3%>보병을 상대로 좋음</indent>\n• <indent=3%>매우 높은 기동성</indent>\n• <indent=3%>숨은 적을 드러냄</indent>",
+  "• <indent=3%>Excels in melee</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Shatters enemy armour</indent>": "• <indent=3%>근접전에 매우 뛰어남</indent>\n• <indent=3%>모든 대상을 상대로 좋음</indent>\n• <indent=3%>적의 장갑을 산산이 부숨</indent>",
+  "• <indent=3%>Effective in melee</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Can be traded for Salvagers</indent>": "• <indent=3%>근접전에 효과적임</indent>\n• <indent=3%>보병을 상대로 좋음</indent>\n• <indent=3%>샐비저로 교체 가능</indent>",
+  "• <indent=3%>Trades the unit for Salvagers</indent>\n• <indent=3%>Increases maximum HP</indent>\n\nGrants ability:\n• <indent=3%><b>Jump Packs</b></indent>": "• <indent=3%>유닛을 샐비저로 교체함</indent>\n• <indent=3%>최대 체력이 증가함</indent>\n\n능력 부여:\n• <indent=3%><b>점프 팩</b></indent>",
+  "• <indent=3%>High-damage marksman</indent>\n• <indent=3%>Effective at range</indent>\n• <indent=3%>Repairs vehicles</indent>": "• <indent=3%>높은 피해를 주는 저격수</indent>\n• <indent=3%>원거리에서 효과적임</indent>\n• <indent=3%>차량을 수리함</indent>",
+  "Grenade Launchers": "유탄 발사기",
+  "Swift Hearthguard Muster": "신속한 하스가드 소집",
+  "Volkanite Overcharge": "볼카나이트 과충전",
+  "Guild Foresight": "길드의 선견",
+  "Overcharged Plasma": "과충전 플라스마",
+  "Iron-master's Crew": "아이언마스터의 작업반",
+  "Ion Overcharge": "이온 과충전",
+  "Skyfire Missile Pod": "스카이파이어 미사일 포드",
+  "Champion's Oathguard": "챔피언의 서약 근위대",
+  "Oathguard: Unyielding": "서약 근위대: 불굴",
+  "Mining Charge": "채굴용 장약",
+  "Graviton Shot": "그라비톤 사격",
+  "Autoch-pattern Combi-gun": "오토치형 콤비 건",
+  "Beserk Leader: Cutter and Plasma Pistol": "광전사 지휘자: 커터/플라스마 피스톨",
+  "Theyn: Knife and Plasma Pistol": "테인: 나이프/플라스마 피스톨",
+  "Leader: Ion Carbine": "지휘자: 이온 카빈",
+  "Improved Graviton Shot": "강화된 그라비톤 사격",
+  "Plasma Conversion: Overcharge": "플라스마 변환: 과충전",
+  "Too Stubborn to Fall": "쓰러지지 않는 고집",
+  "Ancestral Ward Stave": "선조의 수호 스태프",
+  "Theyn: Plasma Axe": "테인: 플라스마 액스",
+  "Ward: Ancestors' Fury": "수호 결계: 선조들의 격노",
+  "Trailmaster's Crew": "트레일마스터의 동료들",
+  "Dust in Their Eyes": "눈에 뿌린 먼지",
+  "Ion Blasters": "이온 블래스터",
+  "Graviton Rifle": "그라비톤 라이플",
+  "Emergency Teleport Crest": "비상 순간이동 크레스트",
+  "Grimnyr's Ward": "그림니르의 수호 결계",
+  "Medipack": "메디팩",
+  "Bolt Shotgun": "볼트 샷건",
+  "Plasma Conversion": "플라스마 변환",
+  "Theyn: Concussion Gauntlet": "테인: 컨커션 건틀릿",
+  "Tracer Graviton Rifle": "추적 그라비톤 라이플",
+  "Hold the Trail": "길목 사수",
+  "Outrun and Outgun": "더 빠르게, 더 강하게",
+  "Mass Driver Stance": "매스 드라이버 태세",
+  "Beserk Leader: Concussion Maul and Plasma Pistol": "광전사 지휘자: 컨커션 마울/플라스마 피스톨",
+  "Theyn: Concussion Gauntlet and Plasma Pistol": "테인: 컨커션 건틀릿/플라스마 피스톨",
+  "Theyn: Plasma Axe and Plasma Pistol": "테인: 플라스마 액스/플라스마 피스톨",
+  "Exemplar of the Einhyr": "에인히르의 귀감",
+  "Darkstar Axe": "다크스타 액스",
+  "Hotter Forge Fuel": "더 뜨거운 대장간 연료",
+  "Weight of Grudges": "원한의 무게",
+  "Beserk Leader: Plasma Axe and Hand Flamer": "광전사 지휘자: 플라스마 액스/핸드 플레이머",
+  "Theyn: Plasma Axe and Hand Flamer": "테인: 플라스마 액스/핸드 플레이머",
+  "Coil Overdrive": "코일 과구동",
+  "Ancestral Wrath": "선조의 분노",
+  "Rotary Cannon": "로터리 캐논",
+  "Heavy Volkanite Disintegrator": "헤비 볼카나이트 디스인티그레이터",
+  "Rapid-fire Bolters": "속사 볼터",
+  "Heavy Magna-rail Cannon": "헤비 마그나 레일 캐논",
+  "Weavefield Crest": "위브필드 크레스트",
+  "Weight of Vengeance": "복수의 무게",
+  "Mass Hammer and Shield": "매스 해머/실드",
+  "Einhyr Grit": "에인히르의 근성",
+  "Close the Claim": "채굴권 확보",
+  "Beserk Leader: Concussion Maul and Bolt Pistol": "광전사 지휘자: 컨커션 마울/볼트 피스톨",
+  "Beserk Leader: Plasma Axe and Bolt Pistol": "광전사 지휘자: 플라스마 액스/볼트 피스톨",
+  "Theyn: Concussion Gauntlet and Bolt Pistol": "테인: 컨커션 건틀릿/볼트 피스톨",
+  "Theyn: Plasma Axe and Bolt Pistol": "테인: 플라스마 액스/볼트 피스톨",
+  "Exo-armour Grenade Launcher": "엑소 아머 유탄 발사기",
+  "Twin Beamer Mount": "트윈 비머 거치대",
+  "Braced Stance": "거치 태세",
+  "Jump Packs": "점프 팩",
+  "Grudge Kept": "간직한 원한",
+  "Blasters": "블래스터",
+  "Magna-coil Autocannon": "마그나 코일 오토캐논",
+  "Prospect Marker Reinforcement": "탐광 표지 보강",
+  "Cyclic Ion Cannon": "사이클릭 이온 캐논",
+  "Forge Flamer Mount": "포지 플레이머 거치대",
+  "Bulwark Plating I": "방벽 장갑판 I",
+  "Bulwark Plating II": "방벽 장갑판 II",
+  "Hardened Markers I": "표지 강화 I",
+  "Hardened Markers II": "표지 강화 II",
+  "Hardened Markers III": "표지 강화 III",
+  "Veteran Crews": "베테랑 승무원",
+  "Rail Rifle Reinforcements": "레일 라이플 증원",
+  "Hearthguard by Teleport Crest": "순간이동 크레스트로 온 하스가드",
+  "Storm of the Fane": "신전의 폭풍",
+  "Call the Salvagers": "샐비저 호출",
+  "Ancestral Wrath: Stunning": "선조의 분노: 기절 효과",
+  "Heavy Graviton Blast Cannons": "헤비 그라비톤 블래스트 캐논",
+  "Missile Launcher": "미사일 발사기",
+  "Prospect Marker Upgrade I": "탐광 표지 업그레이드 I",
+  "Prospect Marker Upgrade II": "탐광 표지 업그레이드 II",
+  "Deep Foundations": "깊은 토대",
+  "Void Armour I": "보이드 아머 I",
+  "Void Armour II": "보이드 아머 II",
+  "Void Armour III": "보이드 아머 III",
+  "Pioneers' Momentum": "파이오니어의 기세",
+  "Eye of the Ancestors": "선조의 눈",
+  "Weavefield Shroud": "위브필드 장막",
+  "Brôkhyr-tuned Arms": "브로키르 조율 무장",
+  "Brôkhyr-tuned Arms II": "브로키르 조율 무장 II",
+  "Brôkhyr-tuned Arms III": "브로키르 조율 무장 III",
+  "Einhyr Drill": "에인히르 훈련",
+  "Prospect Armour": "탐광대 갑옷",
+  "Rapid Muster": "신속한 소집",
+  "Trail Kinship": "길 위의 유대",
+  "Mining Laser from Orbit": "궤도 채굴 레이저",
+  "Pioneer Reinforcements": "파이오니어 증원",
+  "Grounding Field": "접지 역장",
+  "Spectral Scan": "스펙트럼 스캔",
+  "Muster Hall Upgrade": "소집 회관 업그레이드",
+  "Brôkhyr Forge Upgrade": "브로키르 대장간 업그레이드",
+  "Einhyr Armoury Upgrade": "에인히르 무기고 업그레이드",
+  "Volkanite Disintegrator": "볼카나이트 디스인티그레이터",
+  "Wider Crest Array": "크레스트 배열 확장",
+  "Prospect Barrage": "탐광대 포격",
+  "Seismic Survey": "지진 탐사",
+  "Coil Surge": "코일 급가속",
+  "Magna-rail Rifle": "마그나 레일 라이플",
+  "Teleport Crest": "순간이동 크레스트",
+  "Sagitaur (Beamer)": "사지타우르(비머)",
+  "Fortify": "방어 강화",
+  "Forge Flamer": "포지 플레이머",
+  "Reinforced Drop Pods": "드랍 포드 보강",
+  "Weavefield Cloaks": "위브필드 망토",
+  "Names in the Ledger": "장부에 적힌 이름",
+  "Ironkin Fortitude": "아이언킨 내구력",
+  "Sagitaur (Autocannon)": "사지타우르(오토캐논)",
+  "Interface Echo": "인터페이스 메아리",
+  "Armed Drop Pods": "드랍 포드 무장",
+  "Layered Hull I": "다층 선체 I",
+  "Layered Hull II": "다층 선체 II",
+  "Ancestors' Reckoning": "선조의 심판",
+  "Fire on the Advance": "전진 사격",
+  "Void Shields": "보이드 실드",
+  "Hardened Plate": "강화 갑옷",
+  "Salvager Plate II": "샐비저 갑옷 II",
+  "Ironkin Chassis I": "아이언킨 섀시 I",
+  "Ironkin Chassis II": "아이언킨 섀시 II",
+  "Ironkin Steeljack (Guns)": "아이언킨 스틸잭(화기)",
+  "Generator Output I": "발전기 출력 I",
+  "Generator Output II": "발전기 출력 II",
+  "Generator Output III": "발전기 출력 III",
+  "Expanded Reserves": "예비대 확장",
+  "Cthonian Beserks (Axes)": "크토니안 광전사(액스)",
+  "Hearthkyn Salvagers (Jump Packs)": "하스킨 샐비저(점프 팩)",
+  "Fane of the Ancestors": "선조의 신전",
+  "Core Generator": "코어 발전기",
+  "Kindred's Command": "킨드레드의 명령",
+  "Swift Claim": "신속한 점유",
+  "Swift Claim II": "신속한 점유 II",
+  "Rich Seam I": "풍부한 광맥 I",
+  "Rich Seam II": "풍부한 광맥 II",
+  "Rich Seam III": "풍부한 광맥 III",
+  "Rapid Reserves": "신속한 예비대",
+  "Hekaton Land Fortress": "헤카톤 랜드 포트리스",
+  "Prospect Marker": "탐광 표지",
+  "Hearthkyn Warriors": "하스킨 워리어",
+  "Teleport Crest Array": "순간이동 크레스트 배열",
+  "Cthonian Beserks (Gauntlets)": "크토니안 광전사(건틀릿)",
+  "Hearthkyn Rail Rifles": "하스킨 레일 라이플",
+  "Einhyr Hearthguard": "에인히르 하스가드",
+  "Hearthkyn Muster Hall": "하스킨 소집 회관",
+  "Brôkhyr Forge": "브로키르 대장간",
+  "Einhyr Armoury": "에인히르 무기고",
+  "Sentry Gun": "센트리 건",
+  "Bulwark Emplacement": "방벽 포대",
+  "Lead from the Front": "선두에서 지휘",
+  "Long Grudges": "오랜 원한",
+  "Hearthkyn Salvagers": "하스킨 샐비저",
+  "Hearthkyn Warriors (Blasters)": "하스킨 워리어(블래스터)",
+  "Hernkyn Pioneers": "헤른킨 파이오니어",
+  "Ironkin Steeljack (Gauntlets)": "아이언킨 스틸잭(건틀릿)",
+  "Seam Tap": "광맥 채굴기",
+  "Theyns": "테인",
+  "Bolt Cannon Drop Capsule": "볼트 캐논 드랍 캡슐",
+  "Brôkhyr Thunderkyn": "브로키르 썬더킨",
+  "Hearthhold": "하스홀드",
+  "Forge Ember": "대장간 잉걸불",
+  "Deep Teal": "짙은 청록",
+  "Red Seam": "붉은 광맥",
+  "Void Black": "공허의 검정",
+  "Frost Vein": "서리 광맥",
+  "Old Copper": "오래된 구리",
+  "Moss Slate": "이끼 점판암",
+  "Sulphur": "유황",
+  "Hearthkyn": "하스킨",
+  "Hearthkyn Blaster": "하스킨 블래스터",
+  "Salvager": "샐비저",
+  "Hearthkyn Rail": "하스킨 레일",
+  "Salvager Jump": "샐비저 점프",
+  "Beserk": "광전사",
+  "Beserk Gauntlet": "광전사 건틀릿",
+  "Thunderkyn": "썬더킨",
+  "Hearthguard": "하스가드",
+  "Pioneer": "파이오니어",
+  "Steeljack": "스틸잭",
+  "Steeljack Gauntlet": "스틸잭 건틀릿",
+  "Sagitaur": "사지타우르",
+  "Sagitaur Beamer": "사지타우르 비머",
+  "Hekaton": "헤카톤",
+  "High Kahl": "하이 칼",
+  "Iron Master": "아이언마스터",
+  "Trailmaster": "트레일마스터",
+  "Headquarters": "본부",
+  "Barracks": "병영",
+  "Machine Shrine": "기계 성소",
+  "Hall": "전당",
+  "Librarium": "라이브러리움",
+  "Teleporter": "순간이동기",
+  "Listening Post": "청음 초소",
+  "Generator": "발전기",
+  "Powernode": "전력 노드",
+  "Turret": "터렛",
+  "Bunker": "벙커",
+  "Hearthguard Hesyr": "하스가드 헤시르",
+  "Hearthguard Heavy": "하스가드 헤비",
+  "Theyn": "테인",
+  "Listening Post 2": "청음 초소 2",
+  "Listening Post 3": "청음 초소 3",
+  "Einhyr Champion Axe": "에인히르 챔피언 액스",
+  "Einhyr Champion Hammer": "에인히르 챔피언 해머",
+  "Theyn Gauntlet": "테인 건틀릿",
+  "Salvager Jump Gauntlet": "샐비저 점프 건틀릿",
+  "Hearthkyn Missile": "하스킨 미사일",
+  "Hearthkyn Rapid": "하스킨 속사",
+  "Hearthkyn Ion": "하스킨 이온",
+  "Beserk Maul": "광전사 마울",
+  "Thunderkyn Heavy": "썬더킨 헤비",
+  "Steeljack Disintegrator": "스틸잭 디스인티그레이터",
+  "Hekaton Rail": "헤카톤 레일"
+ },
+ "borrowed": {
+  "bdg_spm_droppod_stormbolter_s1_description": [
+   "8e8a0ea7",
+   "• <indent=3%>볼트 캐논으로 무장함</indent>\n• <indent=3%>보병을 상대로 좋음</indent>\n• <indent=3%>내구도 낮음</indent>"
+  ],
+  "bdg_spm_droppod_stormbolter_s1_name": [
+   "914db1bc",
+   "볼트 캐논 드랍 캡슐"
+  ],
+  "bdg_spm_hq_s1_name": [
+   "1c21ab55",
+   "하스홀드"
+  ],
+  "bdg_spm_listeningpost_s1_name": [
+   "58a6a62d",
+   "탐광 표지 I"
+  ],
+  "bdg_spm_listeningpost_s2_description": [
+   "a4a1ec1a",
+   "• <indent=3%>징발 자원을 제공함</indent>\n• <indent=3%>적 점령을 방지함</indent>\n• <indent=3%>트윈 볼트 캐논으로 무장함</indent>"
+  ],
+  "bdg_spm_listeningpost_s2_name": [
+   "1112b884",
+   "탐광 표지 II"
+  ],
+  "bdg_spm_listeningpost_s3_description": [
+   "f058b0fc",
+   "• <indent=3%>징발 자원을 제공함</indent>\n• <indent=3%>적 점령을 방지함</indent>\n• <indent=3%>트윈 비머로 무장함</indent>"
+  ],
+  "bdg_spm_listeningpost_s3_name": [
+   "227af60b",
+   "탐광 표지 III"
+  ],
+  "bdg_spm_powergenerator_s1_name": [
+   "652ca782",
+   "코어 발전기"
+  ],
+  "bdg_spm_production1_s1_name": [
+   "4aed0ff9",
+   "하스킨 소집 회관"
+  ],
+  "bdg_spm_production1_s2_name": [
+   "4aed0ff9",
+   "하스킨 소집 회관"
+  ],
+  "bdg_spm_production2_s1_name": [
+   "71d6af95",
+   "브로키르 대장간"
+  ],
+  "bdg_spm_production2_s2_name": [
+   "71d6af95",
+   "브로키르 대장간"
+  ],
+  "bdg_spm_production3_s1_name": [
+   "95f50112",
+   "에인히르 무기고"
+  ],
+  "bdg_spm_production3_s2_name": [
+   "95f50112",
+   "에인히르 무기고"
+  ],
+  "bdg_spm_redeployment_s1_name": [
+   "d39d7480",
+   "순간이동 크레스트 배열"
+  ],
+  "bdg_spm_researchcenter_s1_name": [
+   "3acece92",
+   "선조의 신전"
+  ],
+  "bdg_spm_turretlarge_base_s1_name": [
+   "77d112e8",
+   "방벽 포대"
+  ],
+  "bdg_spm_turretlarge_heavyflamer_s1_name": [
+   "77d112e8",
+   "방벽 포대"
+  ],
+  "bdg_spm_turretsmall_base_s1_name": [
+   "1685c766",
+   "센트리 건"
+  ],
+  "bdg_spm_turretsmall_twinlastalon_s1_name": [
+   "1685c766",
+   "센트리 건"
+  ],
+  "condition_override_spm_has_advanced_production3_description": [
+   "6fac2d01",
+   "업그레이드된 건물 필요: 에인히르 무기고"
+  ],
+  "rec_spm_build_production1": [
+   "9ac09004",
+   "하스킨 소집 회관 건설"
+  ],
+  "rec_spm_build_production2": [
+   "54f2245f",
+   "브로키르 대장간 건설"
+  ],
+  "rec_spm_build_production3": [
+   "ad48a2aa",
+   "에인히르 무기고 건설"
+  ],
+  "rec_spm_build_production3_plain": [
+   "36260278",
+   "건설 시 킨드레드 정예병을 생산할 수 있습니다"
+  ],
+  "rec_spm_build_redeployment": [
+   "5d099a13",
+   "순간이동 크레스트 배열 건설"
+  ],
+  "rec_spm_build_researchcenter": [
+   "5337acaf",
+   "선조의 신전 건설"
+  ],
+  "rec_spm_research_production1_s1": [
+   "490f6d4d",
+   "연구 가능: 하스킨 소집 회관"
+  ],
+  "rec_spm_research_production1_s2": [
+   "490f6d4d",
+   "연구 가능: 하스킨 소집 회관"
+  ],
+  "rec_spm_research_production2_s1": [
+   "cb16337d",
+   "연구 가능: 브로키르 대장간"
+  ],
+  "rec_spm_research_production2_s2": [
+   "cb16337d",
+   "연구 가능: 브로키르 대장간"
+  ],
+  "rec_spm_research_production3_s1": [
+   "9a12988e",
+   "연구 가능: 에인히르 무기고"
+  ],
+  "rec_spm_research_production3_s2": [
+   "9a12988e",
+   "연구 가능: 에인히르 무기고"
+  ],
+  "rec_spm_research_researchcenter": [
+   "77c4723f",
+   "연구 가능: 선조의 신전"
+  ],
+  "rec_spm_upgrade_production1": [
+   "0315db1b",
+   "업그레이드 가능: 하스킨 소집 회관"
+  ],
+  "rec_spm_upgrade_production2": [
+   "0092a5ab",
+   "업그레이드 가능: 브로키르 대장간"
+  ],
+  "rec_spm_upgrade_production3": [
+   "80310598",
+   "업그레이드 가능: 에인히르 무기고"
+  ],
+  "res_spm_advancedprod_damage_1_description": [
+   "5630374f",
+   "에인히르 무기고에서 생산되는 유닛이 주는 피해량이 증가합니다."
+  ],
+  "res_spm_outrider_meleedamage_1_description": [
+   "2407a140",
+   "헤른킨 파이오니어가 주는 근접 피해량이 증가합니다."
+  ],
+  "res_spm_production2_productionspeed_terminator_description": [
+   "eb244aa5",
+   "에인히르 하스가드의 생산 시간과 예비대 생산 시간이 대폭 감소합니다."
+  ],
+  "res_spm_production3_xp_buff_1_description": [
+   "5d87918c",
+   "에인히르 무기고에서 생산되는 유닛의 경험치 획득량이 증가합니다."
+  ],
+  "res_spm_productionspeed_prod1_description": [
+   "e0242d1f",
+   "하스킨 소집 회관에서 생산되는 유닛의 생산 시간이 감소합니다."
+  ],
+  "res_spm_redeployment_slots_1_description": [
+   "9c0b508f",
+   "순간이동 크레스트 배열의 최대 수용 인원이 증가합니다."
+  ],
+  "res_spm_reservespeed_skipmarker_1_description": [
+   "595e16d9",
+   "예비대와 순간이동 크레스트 배열에서 나오는 유닛의 배치 시간이 감소합니다.\n\n하스홀드의 범위 밖에 있는 구조물의 추가 배치 시간이 사라집니다."
+  ],
+  "res_spm_startingunits_armor_1_description": [
+   "7a562fa5",
+   "다음 유닛의 장갑이 증가합니다.\n• <indent=3%>하스킨 샐비저</indent>\n• <indent=3%>하스킨 워리어</indent>"
+  ],
+  "res_spm_tank_invulsave_1_description": [
+   "f864277a",
+   "다음 유닛의 불침 방호가 증가합니다.\n• <indent=3%>아이언킨 스틸잭(화기)</indent>\n• <indent=3%>사지타우르</indent>\n• <indent=3%>헤카톤 랜드 포트리스</indent>"
+  ],
+  "res_spm_vanguard_armor_1_description": [
+   "e1fd993c",
+   "다음 유닛의 최대 체력이 증가합니다.\n• <indent=3%>하스킨 샐비저</indent>\n• <indent=3%>하스킨 레일 라이플</indent>\n• <indent=3%>아이언킨 스틸잭(건틀릿)</indent>"
+  ],
+  "res_spm_vehicle_listeningpost_toughness_1_description": [
+   "2300d488",
+   "탐광 표지와 차량의 최대 체력이 증가합니다."
+  ],
+  "res_spm_veterancy_common_1_description": [
+   "5cba0757",
+   "하스킨 소집 회관과 에인히르 무기고에서 생산되는 모든 유닛이 숙련도 레벨 1로 시작합니다.\n\n다음 유닛에는 적용되지 않습니다.\n• <indent=3%>아이언킨 스틸잭(화기)</indent>"
+  ],
+  "res_spm_veterancy_production2_1_description": [
+   "ba36b189",
+   "브로키르 대장간에서 생산되는 모든 유닛이 숙련도 레벨 1로 시작합니다."
+  ],
+  "res_spm_walker_toughness_1_description": [
+   "11a3091a",
+   "다음 유닛의 최대 체력이 증가합니다.\n• <indent=3%>아이언킨 스틸잭(건틀릿)</indent>\n• <indent=3%>아이언킨 스틸잭(화기)</indent>"
+  ],
+  "tooltip_abi_spm_asintercessor_rocketjump_title": [
+   "9f7e09df",
+   "점프 팩"
+  ],
+  "tooltip_abi_spm_asintercessorsgt_plasma_overcharge_title": [
+   "952a5d2d",
+   "과충전 플라스마"
+  ],
+  "tooltip_abi_spm_asintercessorsgt_plasma_supercharge_title": [
+   "952a5d2d",
+   "과충전 플라스마"
+  ],
+  "tooltip_abi_spm_chflibruniq_smite_title": [
+   "28e783d5",
+   "선조의 분노"
+  ],
+  "tooltip_abi_spm_dreadnought_fragstorm_attack_title": [
+   "0b28a76d",
+   "유탄 발사기"
+  ],
+  "tooltip_abi_spm_dreadnoughtrdm_macroplasma_overcharge_title": [
+   "9dee9188",
+   "이온 과충전"
+  ],
+  "tooltip_abi_spm_infiltrat_cp_buff_content": [
+   "cfd9ce1d",
+   "수익 획득량이 증가합니다."
+  ],
+  "tooltip_abi_spm_infiltrat_cp_buff_title": [
+   "0db850be",
+   "하스킨 샐비저 통신기"
+  ],
+  "tooltip_abi_spm_intercessorsgt_plasma_overcharge_title": [
+   "952a5d2d",
+   "과충전 플라스마"
+  ],
+  "tooltip_abi_spm_invictor_fragstorm_attack_title": [
+   "0b28a76d",
+   "유탄 발사기"
+  ],
+  "tooltip_abi_spm_lion_passive_content": [
+   "f6a9d728",
+   "모든 킨 유닛이 주는 피해량이 증가하고 받는 피해량이 감소합니다."
+  ],
+  "tooltip_abi_spm_phoboscptuniq_global_offense_cp_buff_content": [
+   "1efddf76",
+   "수익 획득량과 모든 유닛이 주는 모든 피해량이 증가합니다."
+  ],
+  "tooltip_abi_spm_phoboscptuniq_shot_plasma_test_title": [
+   "8b666dee",
+   "플라스마 변환: 과충전"
+  ],
+  "tooltip_abi_spm_phoboscptuniq_shot_plasma_title": [
+   "8b666dee",
+   "플라스마 변환: 과충전"
+  ],
+  "tooltip_abi_spm_phoboscptuniq_snipershot_title": [
+   "e68d772d",
+   "그라비톤 사격"
+  ],
+  "tooltip_abi_spm_repulsorexec_fragstorm_attack_title": [
+   "0b28a76d",
+   "유탄 발사기"
+  ],
+  "tooltip_abi_spm_repulsorexec_plasmainci_overcharge_title": [
+   "9dee9188",
+   "이온 과충전"
+  ],
+  "tooltip_strat_spm_attack_bombingrun_content": [
+   "2d4a1a34",
+   "킨드레드 건십이 대상 지점을 폭격하여 범위 내에 있는 모든 대상에게 피해를 줍니다."
+  ],
+  "tooltip_strat_spm_reinforce_terminator_content": [
+   "9942fd40",
+   "대상 지점에 에인히르 하스가드를 배치합니다."
+  ],
+  "tooltip_vet_spm_content": [
+   "70c66d20",
+   "유닛이 전투를 통해 경험치를 획득합니다. 경험치가 일정 수치에 도달하면 숙련도를 얻습니다.\n\n숙련도 레벨이 오를 때마다 유닛의 최대 체력이 증가합니다.\n\n킨 유닛은 숙련도 레벨이 오를 때마다 주는 피해량도 증가합니다."
+  ],
+  "tooltip_vet_spm_title": [
+   "25c79ee8",
+   "킨 숙련도"
+  ],
+  "unit_spm_asintercessor_chainswd_default_name": [
+   "c4873e68",
+   "크토니안 광전사"
+  ],
+  "unit_spm_asintjumppack_jump_name": [
+   "c4873e68",
+   "크토니안 광전사"
+  ],
+  "unit_spm_bladeguard_default_name": [
+   "c4873e68",
+   "크토니안 광전사"
+  ],
+  "unit_spm_chaplainuniq_default_name": [
+   "aea7adf5",
+   "헤른킨 트레일마스터"
+  ],
+  "unit_spm_chflibruniq_default_name": [
+   "831fb589",
+   "그림니르"
+  ],
+  "unit_spm_dreadnoughtrdm_onsgatling_default_name": [
+   "fa89671c",
+   "아이언킨 스틸잭(화기)"
+  ],
+  "unit_spm_dreadnoughtrdm_plasmainci_name": [
+   "fa89671c",
+   "아이언킨 스틸잭(화기)"
+  ],
+  "unit_spm_droppod_stormbolter_description": [
+   "8e8a0ea7",
+   "• <indent=3%>볼트 캐논으로 무장함</indent>\n• <indent=3%>보병을 상대로 좋음</indent>\n• <indent=3%>내구도 낮음</indent>"
+  ],
+  "unit_spm_droppod_stormbolter_name": [
+   "914db1bc",
+   "볼트 캐논 드랍 캡슐"
+  ],
+  "unit_spm_eliminator_boltsniper_default_name": [
+   "574be71c",
+   "하스킨 레일 라이플"
+  ],
+  "unit_spm_eliminator_boltsniper_one_shot_name": [
+   "574be71c",
+   "하스킨 레일 라이플"
+  ],
+  "unit_spm_eradic_meltarifle_default_name": [
+   "c1f57c30",
+   "브로키르 썬더킨"
+  ],
+  "unit_spm_gladiator_reaper_default_name": [
+   "28010cb3",
+   "사지타우르(오토캐논)"
+  ],
+  "unit_spm_gladiator_valiant_name": [
+   "18b6b1ee",
+   "사지타우르(비머)"
+  ],
+  "unit_spm_infiltrat_boltcarbine_default_name": [
+   "f8651909",
+   "하스킨 샐비저"
+  ],
+  "unit_spm_intercessor_auxgrenade_name": [
+   "c9d9c1d3",
+   "하스킨 워리어"
+  ],
+  "unit_spm_intercessor_boltrifle_default_name": [
+   "c9d9c1d3",
+   "하스킨 워리어"
+  ],
+  "unit_spm_invictor_incendium_default_name": [
+   "3b6c297d",
+   "아이언킨 스틸잭(건틀릿)"
+  ],
+  "unit_spm_invictor_twinautocannon_name": [
+   "3b6c297d",
+   "아이언킨 스틸잭(건틀릿)"
+  ],
+  "unit_spm_outrider_standard_default_name": [
+   "c65cacd0",
+   "헤른킨 파이오니어"
+  ],
+  "unit_spm_phoboscptuniq_default_name": [
+   "ba954f4b",
+   "브로키르 아이언마스터"
+  ],
+  "unit_spm_repulsorexec_lasdestroyer_name": [
+   "c55cd117",
+   "헤카톤 랜드 포트리스"
+  ],
+  "unit_spm_repulsorexec_plasmainci_default_name": [
+   "c55cd117",
+   "헤카톤 랜드 포트리스"
+  ],
+  "unit_spm_termcptuniq_assaultcannon_name": [
+   "558655fc",
+   "에인히르 챔피언"
+  ],
+  "unit_spm_termcptuniq_default_name": [
+   "558655fc",
+   "에인히르 챔피언"
+  ],
+  "unit_spm_termcptuniq_hammer_name": [
+   "558655fc",
+   "에인히르 챔피언"
+  ],
+  "unit_spm_terminator_stormbolter_default_name": [
+   "13b250b3",
+   "에인히르 하스가드"
+  ],
+  "upg_spm_asintercessorsgt_hmrplasma_description": [
+   "2fb7b8a9",
+   "• <indent=3%>분대원 하나의 무장을 교체함</indent>\n• <indent=3%>중장갑을 상대로 좋음</indent>\n\n능력 부여:\n• <indent=3%><b>과충전 플라스마</b></indent>"
+  ],
+  "upg_spm_asintjumppack_chainswd_description": [
+   "051a68e0",
+   "• <indent=3%>해당 유닛의 장비를 업그레이드함</indent>\n• <indent=3%>최대 체력이 증가함</indent>\n\n능력 부여:\n• <indent=3%><b>점프 팩</b></indent>"
+  ],
+  "upg_spm_asintjumppacksgt_hmrplasma_description": [
+   "2fb7b8a9",
+   "• <indent=3%>분대원 하나의 무장을 교체함</indent>\n• <indent=3%>중장갑을 상대로 좋음</indent>\n\n능력 부여:\n• <indent=3%><b>과충전 플라스마</b></indent>"
+  ],
+  "upg_spm_chflibruniq_smite_ability_name": [
+   "28e783d5",
+   "선조의 분노"
+  ],
+  "upg_spm_chflibruniq_smite_lightning_swap_description": [
+   "3878d357",
+   "<b>선조의 분노</b> 능력을 <b>선조의 분노: 번개</b>로 업그레이드합니다. 효과 범위가 증가합니다."
+  ],
+  "upg_spm_dreadnoughtrdm_fragstormgrenadelauncher_name": [
+   "0b28a76d",
+   "유탄 발사기"
+  ],
+  "upg_spm_dreadnoughtrdm_onsgatling_description": [
+   "2a5cc489",
+   "• <indent=3%>보병을 상대로 좋음</indent>\n• <indent=3%>엄폐물과 주둔지를 무시함</indent>\n\n능력 부여:\n• <indent=3%><b>유탄 발사기</b></indent>"
+  ],
+  "upg_spm_dreadnoughtrdm_plasmainci_description": [
+   "3efd80d2",
+   "• <indent=3%>중장갑을 상대로 좋음</indent>\n• <indent=3%>차량을 상대로 좋음</indent>\n\n능력 부여:\n• <indent=3%><b>이온 과충전</b></indent>"
+  ],
+  "upg_spm_infiltrat_cp_description": [
+   "cfd9ce1d",
+   "수익 획득량이 증가합니다."
+  ],
+  "upg_spm_infiltrat_cp_name": [
+   "0db850be",
+   "하스킨 샐비저 통신기"
+  ],
+  "upg_spm_intercessorsgt_hmrplasma_description": [
+   "2fb7b8a9",
+   "• <indent=3%>분대원 하나의 무장을 교체함</indent>\n• <indent=3%>중장갑을 상대로 좋음</indent>\n\n능력 부여:\n• <indent=3%><b>과충전 플라스마</b></indent>"
+  ],
+  "upg_spm_invictor_fragstormgrenadelauncher_name": [
+   "0b28a76d",
+   "유탄 발사기"
+  ],
+  "upg_spm_listeningpost_name": [
+   "58a6a62d",
+   "탐광 표지 I"
+  ],
+  "upg_spm_listeningpost_upgrade1_name": [
+   "1112b884",
+   "탐광 표지 II"
+  ],
+  "upg_spm_listeningpost_upgrade2_name": [
+   "227af60b",
+   "탐광 표지 III"
+  ],
+  "upg_spm_phoboscptuniq_strategist_description": [
+   "1efddf76",
+   "수익 획득량과 모든 유닛이 주는 모든 피해량이 증가합니다."
+  ],
+  "upg_spm_phoboscptuniq_weapon_default_description": [
+   "a52d3748",
+   "• <indent=3%>보병을 상대로 좋음</indent>\n• <indent=3%>긴 사정거리</indent>\n\n능력 부여:\n• <indent=3%><b>그라비톤 사격</b></indent>"
+  ],
+  "upg_spm_phoboscptuniq_weapon_plasma_description": [
+   "c77a92d2",
+   "• <indent=3%>차량을 상대로 좋음</indent>\n• <indent=3%>이동 속도가 증가함</indent>\n\n능력 부여:\n• <indent=3%><b>플라스마 변환: 과충전</b></indent>"
+  ],
+  "upg_spm_powergenerator1_name": [
+   "652ca782",
+   "코어 발전기"
+  ],
+  "upg_spm_powergenerator2_name": [
+   "652ca782",
+   "코어 발전기"
+  ],
+  "upg_spm_powergenerator3_name": [
+   "652ca782",
+   "코어 발전기"
+  ],
+  "upg_spm_production1_upgrade1_description": [
+   "1c843036",
+   "하스킨 레일 라이플, 아이언킨 스틸잭(건틀릿) 및 추가 연구를 잠금 해제합니다."
+  ],
+  "upg_spm_production2_upgrade1_description": [
+   "3a0d21bb",
+   "사지타우르(오토캐논), 헤카톤 랜드 포트리스 및 추가 연구를 잠금 해제합니다."
+  ],
+  "upg_spm_production3_upgrade1_description": [
+   "7a3a1da3",
+   "에인히르 하스가드, 아이언킨 스틸잭(화기) 및 추가 연구를 잠금 해제합니다."
+  ],
+  "upg_spm_repulsorexec_fragstormgrenadelauncher_name": [
+   "0b28a76d",
+   "유탄 발사기"
+  ],
+  "upg_spm_repulsorexec_plasmainci_description": [
+   "c7a77455",
+   "• <indent=3%>장갑을 상대로 좋음</indent>\n• <indent=3%>광역 피해를 줌</indent>\n\n능력 부여:\n• <indent=3%><b>이온 과충전</b></indent>"
+  ],
+  "upg_spm_repulsorexec_plasmainci_overcharge_name": [
+   "9dee9188",
+   "이온 과충전"
+  ],
+  "upg_spm_termcptuniq_weapon_default_name": [
+   "a6336d0d",
+   "볼트 캐논/파워 소드"
+  ]
+ }
+}

@@ -1,0 +1,803 @@
+{
+ "_comment": "Translation into it-IT, made by machine; corrections are welcome. See docs/pack-authoring.md of dow4-factions, \"Other languages\".",
+ "own": {
+  "Leagues of Votann": "Leghe di Votann",
+  "High Kâhl": "Alto Kâhl",
+  "Lord of a whole Kindred, axe in hand and shielded by the ancestors' craft.": "Signore di un'intera Stirpe, ascia in pugno e protetto dall'arte degli antenati.",
+  "Einhyr Champion": "Campione Einhyr",
+  "Hearthguard veteran in the heaviest exo-armour, first through the breach.": "Veterano della Guardia del Focolare nella più pesante esoarmatura, primo oltre la breccia.",
+  "Grimnyr": "Grimnyr",
+  "Living Ancestor who speaks with the Votann and bends the storm.": "Antenato Vivente che parla con i Votann e piega la tempesta.",
+  "Brôkhyr Iron-master": "Mastro del Ferro Brôkhyr",
+  "Guild smith who sees every weak point.": "Fabbro della gilda che vede ogni punto debole.",
+  "Hernkyn Trailmaster": "Mastro delle Piste Hernkyn",
+  "Leads the Pioneers from the saddle of a magna-coil trike.": "Guida i Pionieri in sella a un triciclo a magna-bobine.",
+  "Yield": "Profitto",
+  "A Kindred fights for what the ground holds. Every point taken and every post kept is entered in the ledger.": "Una Stirpe combatte per ciò che il terreno custodisce. Ogni punto preso e ogni posto mantenuto finisce nel registro.",
+  "Short-Range Infantry": "Fanteria a corto raggio",
+  "• <indent=3%>Effective at short range</indent>\n• <indent=3%>Burns whole squads</indent>\n• <indent=3%>Good versus infantry</indent>": "• <indent=3%>Efficace a distanza ridotta</indent>\n• <indent=3%>Brucia intere squadre</indent>\n• <indent=3%>Efficace contro la fanteria</indent>",
+  "Gravitic Grenades": "Granate gravitazionali",
+  "Weak Point Found": "Punto debole trovato",
+  "Redeployment Time": "Tempo di nuovo schieramento",
+  "Kindred Lord": "Signore della Stirpe",
+  "• <indent=3%>Good versus heavy armour</indent>\n• <indent=3%>Good versus vehicles</indent>\n\nGrants ability:\n• <indent=3%><b>Volkanite Overcharge</b></indent>": "• <indent=3%>Efficace contro le armature pesanti</indent>\n• <indent=3%>Efficace contro i veicoli</indent>\n\nConferisce l'abilità:\n• <indent=3%><b>Sovraccarico volkanite</b></indent>",
+  "Judged Wanting": "Giudicati indegni",
+  "Enemies in range take more damage for a duration. Several squads with it count once.": "I nemici nel raggio d'azione subiscono più danni per breve tempo. Più squadre con questa abilità contano una volta sola.",
+  "Stimm Surge": "Scarica di stimolanti",
+  "Deals more damage and takes less damage for a duration.": "Infligge più danni e ne subisce meno per breve tempo.",
+  "Shattering Blows": "Colpi devastanti",
+  "Enemies nearby take damage over time and lose Armour. Several squads with it count once.": "I nemici vicini subiscono danni nel tempo e perdono armatura. Più squadre con questa abilità contano una volta sola.",
+  "Steady Aim": "Mira ferma",
+  "Deals more damage and pierces armour better for a duration.": "Infligge più danni e perfora meglio le armature per breve tempo.",
+  "Braced Fire": "Fuoco stabilizzato",
+  "Fires faster and pierces armour better for a duration. Moves much slower meanwhile.": "Spara più velocemente e perfora meglio le armature per breve tempo, ma si muove molto più lentamente.",
+  "Teleport Strike": "Attacco con teletrasporto",
+  "Vanish and appear at target location in range. An attached Commander stays behind.": "Svanisci e riappari nella posizione bersaglio nel raggio d'azione. Un Comandante assegnato resta indietro.",
+  "Pan-spectral Scanner": "Scanner panspettrale",
+  "Reveals enemies with Stealth in range.": "Rivela i nemici con Furtività nel raggio d'azione.",
+  "Redline": "Fuori giri",
+  "Greatly increases attack speed for a duration. Takes more damage meanwhile.": "Aumenta notevolmente la velocità d'attacco per breve tempo, ma subisce più danni.",
+  "Breaching Charge": "Carica di sfondamento",
+  "Charge towards target location, dealing damage to enemies hit and knocking them down.": "Carica verso la posizione bersaglio, infliggendo danni ai nemici colpiti e atterrandoli.",
+  "Hit and Run": "Mordi e fuggi",
+  "Moves much faster and takes less damage for a duration.": "Si muove molto più velocemente e subisce meno danni per breve tempo.",
+  "Rolling Bastion": "Bastione mobile",
+  "Kin nearby take less damage. Several vehicles with it count once.": "I Kin vicini subiscono meno danni. Più veicoli con questa abilità contano una volta sola.",
+  "High Kâhl's Example": "Esempio dell'Alto Kâhl",
+  "Kin nearby deal more damage and take less damage.": "I Kin vicini infliggono più danni e ne subiscono meno.",
+  "Field Repair": "Riparazione sul campo",
+  "Restore HP to target vehicle or structure over time. Faster the longer it takes. Not while in melee. Not while he has joined a squad.": "Ripristina nel tempo i PS del veicolo o della struttura bersaglio. Più dura, più è veloce. Non in mischia. Non quando si è unito a una squadra.",
+  "Forge-tuned Guns": "Armi calibrate in forgia",
+  "Units in range attack faster for a duration.": "Le unità nel raggio d'azione attaccano più velocemente per breve tempo.",
+  "Increases all damage dealt by the Commander and attached unit.": "Aumenta tutti i danni inflitti dal Comandante e dall'unità assegnata.",
+  "Increases damage dealt by units in range for a duration.": "Aumenta per breve tempo i danni inflitti dalle unità nel raggio d'azione.",
+  "Increases damage dealt by the Commander.": "Aumenta i danni inflitti dal Comandante.",
+  "Ironkin Repairs": "Riparazioni Ironkin",
+  "Salvage Rights": "Diritto di recupero",
+  "Ancestral Wrath: Lightning": "Ira ancestrale: Fulmine",
+  "Fast Skimmers": "Skimmer veloci",
+  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Very high mobility</indent>\n• <indent=3%>Reveals hidden enemies</indent>": "• <indent=3%>Efficace contro la fanteria</indent>\n• <indent=3%>Mobilità molto elevata</indent>\n• <indent=3%>Rivela i nemici nascosti</indent>",
+  "• <indent=3%>Excels in melee</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Shatters enemy armour</indent>": "• <indent=3%>Eccellente in mischia</indent>\n• <indent=3%>Efficace contro tutti i bersagli</indent>\n• <indent=3%>Frantuma l'armatura nemica</indent>",
+  "• <indent=3%>Effective in melee</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Can be traded for Salvagers</indent>": "• <indent=3%>Efficace in mischia</indent>\n• <indent=3%>Efficace contro la fanteria</indent>\n• <indent=3%>Scambiabile con Recuperatori</indent>",
+  "• <indent=3%>Trades the unit for Salvagers</indent>\n• <indent=3%>Increases maximum HP</indent>\n\nGrants ability:\n• <indent=3%><b>Jump Packs</b></indent>": "• <indent=3%>Scambia l'unità con Recuperatori</indent>\n• <indent=3%>Aumenta i PS massimi</indent>\n\nConferisce l'abilità:\n• <indent=3%><b>Reattori Dorsali</b></indent>",
+  "• <indent=3%>High-damage marksman</indent>\n• <indent=3%>Effective at range</indent>\n• <indent=3%>Repairs vehicles</indent>": "• <indent=3%>Cecchino a danno elevato</indent>\n• <indent=3%>Efficace a distanza</indent>\n• <indent=3%>Ripara i veicoli</indent>",
+  "Grenade Launchers": "Lanciagranate",
+  "Swift Hearthguard Muster": "Adunata rapida della Guardia del Focolare",
+  "Volkanite Overcharge": "Sovraccarico volkanite",
+  "Guild Foresight": "Previdenza della gilda",
+  "Overcharged Plasma": "Plasma sovraccarico",
+  "Iron-master's Crew": "Squadra del Mastro del Ferro",
+  "Ion Overcharge": "Sovraccarico ionico",
+  "Skyfire Missile Pod": "Pod missilistico antiaereo",
+  "Champion's Oathguard": "Guardia giurata del Campione",
+  "Oathguard: Unyielding": "Guardia giurata: Inflessibile",
+  "Mining Charge": "Carica da miniera",
+  "Graviton Shot": "Colpo gravitonico",
+  "Autoch-pattern Combi-gun": "Combi-fucile modello Autoch",
+  "Beserk Leader: Cutter and Plasma Pistol": "Capo Beserk: Taglierina e pistola plasma",
+  "Theyn: Knife and Plasma Pistol": "Theyn: Coltello e pistola plasma",
+  "Leader: Ion Carbine": "Capo: Carabina ionica",
+  "Improved Graviton Shot": "Colpo gravitonico migliorato",
+  "Plasma Conversion: Overcharge": "Conversione al plasma: Sovraccarico",
+  "Too Stubborn to Fall": "Troppo testardi per cadere",
+  "Ancestral Ward Stave": "Bastone della protezione ancestrale",
+  "Theyn: Plasma Axe": "Theyn: Ascia al plasma",
+  "Ward: Ancestors' Fury": "Protezione: Furia degli antenati",
+  "Trailmaster's Crew": "Squadra del Mastro delle Piste",
+  "Dust in Their Eyes": "Polvere negli occhi",
+  "Ion Blasters": "Blaster ionici",
+  "Graviton Rifle": "Fucile gravitonico",
+  "Emergency Teleport Crest": "Cresta di teletrasporto d'emergenza",
+  "Grimnyr's Ward": "Protezione del Grimnyr",
+  "Medipack": "Medipack",
+  "Bolt Shotgun": "Fucile a pompa requiem",
+  "Plasma Conversion": "Conversione al plasma",
+  "Theyn: Concussion Gauntlet": "Theyn: Guanto a concussione",
+  "Tracer Graviton Rifle": "Fucile gravitonico tracciante",
+  "Hold the Trail": "Tieni la pista",
+  "Outrun and Outgun": "Più veloci, più armati",
+  "Mass Driver Stance": "Postura del propulsore di massa",
+  "Beserk Leader: Concussion Maul and Plasma Pistol": "Capo Beserk: Mazza a concussione e pistola plasma",
+  "Theyn: Concussion Gauntlet and Plasma Pistol": "Theyn: Guanto a concussione e pistola plasma",
+  "Theyn: Plasma Axe and Plasma Pistol": "Theyn: Ascia al plasma e pistola plasma",
+  "Exemplar of the Einhyr": "Esemplare degli Einhyr",
+  "Darkstar Axe": "Ascia stella oscura",
+  "Hotter Forge Fuel": "Combustibile di forgia più caldo",
+  "Weight of Grudges": "Peso dei rancori",
+  "Beserk Leader: Plasma Axe and Hand Flamer": "Capo Beserk: Ascia al plasma e pistola lanciafiamme",
+  "Theyn: Plasma Axe and Hand Flamer": "Theyn: Ascia al plasma e pistola lanciafiamme",
+  "Coil Overdrive": "Sovralimentazione delle bobine",
+  "Ancestral Wrath": "Ira ancestrale",
+  "Rotary Cannon": "Cannone rotante",
+  "Heavy Volkanite Disintegrator": "Disintegratore volkanite pesante",
+  "Rapid-fire Bolters": "Requiem a fuoco rapido",
+  "Heavy Magna-rail Cannon": "Cannone magna-rotaia pesante",
+  "Weavefield Crest": "Cresta a campo intessuto",
+  "Weight of Vengeance": "Peso della vendetta",
+  "Mass Hammer and Shield": "Martello di massa e scudo",
+  "Einhyr Grit": "Grinta degli Einhyr",
+  "Close the Claim": "Chiudi la concessione",
+  "Beserk Leader: Concussion Maul and Bolt Pistol": "Capo Beserk: Mazza a concussione e pistola requiem",
+  "Beserk Leader: Plasma Axe and Bolt Pistol": "Capo Beserk: Ascia al plasma e pistola requiem",
+  "Theyn: Concussion Gauntlet and Bolt Pistol": "Theyn: Guanto a concussione e pistola requiem",
+  "Theyn: Plasma Axe and Bolt Pistol": "Theyn: Ascia al plasma e pistola requiem",
+  "Exo-armour Grenade Launcher": "Lanciagranate dell'esoarmatura",
+  "Twin Beamer Mount": "Supporto a doppio raggio",
+  "Braced Stance": "Postura stabilizzata",
+  "Jump Packs": "Reattori Dorsali",
+  "Grudge Kept": "Rancore serbato",
+  "Blasters": "Blaster",
+  "Magna-coil Autocannon": "Cannone automatico a magna-bobine",
+  "Prospect Marker Reinforcement": "Rinforzo del Marcatore di prospezione",
+  "Cyclic Ion Cannon": "Cannone ionico ciclico",
+  "Forge Flamer Mount": "Supporto per lanciafiamme da forgia",
+  "Bulwark Plating I": "Corazzatura baluardo I",
+  "Bulwark Plating II": "Corazzatura baluardo II",
+  "Hardened Markers I": "Marcatori rinforzati I",
+  "Hardened Markers II": "Marcatori rinforzati II",
+  "Hardened Markers III": "Marcatori rinforzati III",
+  "Veteran Crews": "Equipaggi veterani",
+  "Rail Rifle Reinforcements": "Rinforzi con fucili a rotaia",
+  "Hearthguard by Teleport Crest": "Guardia del Focolare via teletrasporto",
+  "Storm of the Fane": "Tempesta del Santuario",
+  "Call the Salvagers": "Chiama i Recuperatori",
+  "Ancestral Wrath: Stunning": "Ira ancestrale: Stordente",
+  "Heavy Graviton Blast Cannons": "Cannoni a scarica gravitonica pesanti",
+  "Missile Launcher": "Lanciamissili",
+  "Prospect Marker Upgrade I": "Potenziamento del Marcatore di prospezione I",
+  "Prospect Marker Upgrade II": "Potenziamento del Marcatore di prospezione II",
+  "Deep Foundations": "Fondamenta profonde",
+  "Void Armour I": "Armatura del vuoto I",
+  "Void Armour II": "Armatura del vuoto II",
+  "Void Armour III": "Armatura del vuoto III",
+  "Pioneers' Momentum": "Slancio dei Pionieri",
+  "Eye of the Ancestors": "Occhio degli Antenati",
+  "Weavefield Shroud": "Sudario a campo intessuto",
+  "Brôkhyr-tuned Arms": "Armi calibrate dai Brôkhyr",
+  "Brôkhyr-tuned Arms II": "Armi calibrate dai Brôkhyr II",
+  "Brôkhyr-tuned Arms III": "Armi calibrate dai Brôkhyr III",
+  "Einhyr Drill": "Addestramento Einhyr",
+  "Prospect Armour": "Armatura da prospezione",
+  "Rapid Muster": "Adunata rapida",
+  "Trail Kinship": "Fratellanza delle piste",
+  "Mining Laser from Orbit": "Laser da miniera dall'orbita",
+  "Pioneer Reinforcements": "Rinforzi di Pionieri",
+  "Grounding Field": "Campo di ancoraggio",
+  "Spectral Scan": "Scansione spettrale",
+  "Muster Hall Upgrade": "Potenzia Sala d'adunata",
+  "Brôkhyr Forge Upgrade": "Potenzia Forgia Brôkhyr",
+  "Einhyr Armoury Upgrade": "Potenzia Armeria Einhyr",
+  "Volkanite Disintegrator": "Disintegratore volkanite",
+  "Wider Crest Array": "Matrice di creste ampliata",
+  "Prospect Barrage": "Sbarramento di prospezione",
+  "Seismic Survey": "Rilevamento sismico",
+  "Coil Surge": "Impulso delle bobine",
+  "Magna-rail Rifle": "Fucile magna-rotaia",
+  "Teleport Crest": "Cresta di teletrasporto",
+  "Sagitaur (Beamer)": "Sagitaur (Raggio)",
+  "Fortify": "Fortifica",
+  "Forge Flamer": "Lanciafiamme da forgia",
+  "Reinforced Drop Pods": "Capsule d'Atterraggio rinforzate",
+  "Weavefield Cloaks": "Mantelli a campo intessuto",
+  "Names in the Ledger": "Nomi nel registro",
+  "Ironkin Fortitude": "Tempra Ironkin",
+  "Sagitaur (Autocannon)": "Sagitaur (Cannone automatico)",
+  "Interface Echo": "Eco d'interfaccia",
+  "Armed Drop Pods": "Capsule d'Atterraggio armate",
+  "Layered Hull I": "Scafo stratificato I",
+  "Layered Hull II": "Scafo stratificato II",
+  "Ancestors' Reckoning": "Resa dei conti degli Antenati",
+  "Fire on the Advance": "Fuoco in avanzata",
+  "Void Shields": "Scudi Vacuum",
+  "Hardened Plate": "Corazza temprata",
+  "Salvager Plate II": "Corazza dei Recuperatori II",
+  "Ironkin Chassis I": "Telaio Ironkin I",
+  "Ironkin Chassis II": "Telaio Ironkin II",
+  "Ironkin Steeljack (Guns)": "Steeljack Ironkin (Fucili)",
+  "Generator Output I": "Produzione dei Generatori I",
+  "Generator Output II": "Produzione dei Generatori II",
+  "Generator Output III": "Produzione dei Generatori III",
+  "Expanded Reserves": "Riserve ampliate",
+  "Cthonian Beserks (Axes)": "Beserk Cthonian (Asce)",
+  "Hearthkyn Salvagers (Jump Packs)": "Recuperatori Hearthkyn (Reattori Dorsali)",
+  "Fane of the Ancestors": "Santuario degli Antenati",
+  "Core Generator": "Generatore del nucleo",
+  "Kindred's Command": "Comando della Stirpe",
+  "Swift Claim": "Rivendicazione rapida",
+  "Swift Claim II": "Rivendicazione rapida II",
+  "Rich Seam I": "Filone ricco I",
+  "Rich Seam II": "Filone ricco II",
+  "Rich Seam III": "Filone ricco III",
+  "Rapid Reserves": "Riserve veloci",
+  "Hekaton Land Fortress": "Fortezza Terrestre Hekaton",
+  "Prospect Marker": "Marcatore di prospezione",
+  "Hearthkyn Warriors": "Guerrieri Hearthkyn",
+  "Teleport Crest Array": "Matrice di teletrasporto",
+  "Cthonian Beserks (Gauntlets)": "Beserk Cthonian (Guanti)",
+  "Hearthkyn Rail Rifles": "Hearthkyn con Fucili a Rotaia",
+  "Einhyr Hearthguard": "Guardia del Focolare Einhyr",
+  "Hearthkyn Muster Hall": "Sala d'adunata Hearthkyn",
+  "Brôkhyr Forge": "Forgia Brôkhyr",
+  "Einhyr Armoury": "Armeria Einhyr",
+  "Sentry Gun": "Cannone sentinella",
+  "Bulwark Emplacement": "Postazione baluardo",
+  "Lead from the Front": "Guida in prima linea",
+  "Long Grudges": "Lunghi rancori",
+  "Hearthkyn Salvagers": "Recuperatori Hearthkyn",
+  "Hearthkyn Warriors (Blasters)": "Guerrieri Hearthkyn (Blaster)",
+  "Hernkyn Pioneers": "Pionieri Hernkyn",
+  "Ironkin Steeljack (Gauntlets)": "Steeljack Ironkin (Guanti)",
+  "Seam Tap": "Presa del filone",
+  "Theyns": "Theyn",
+  "Bolt Cannon Drop Capsule": "Capsula con Cannone Requiem",
+  "Brôkhyr Thunderkyn": "Thunderkyn Brôkhyr",
+  "Hearthhold": "Rocca del focolare",
+  "Forge Ember": "Brace di Forgia",
+  "Deep Teal": "Ottanio Profondo",
+  "Red Seam": "Filone Rosso",
+  "Void Black": "Nero del Vuoto",
+  "Frost Vein": "Vena di Gelo",
+  "Old Copper": "Rame Antico",
+  "Moss Slate": "Ardesia Muschiata",
+  "Sulphur": "Zolfo",
+  "Hearthkyn": "Hearthkyn",
+  "Hearthkyn Blaster": "Hearthkyn con blaster",
+  "Salvager": "Recuperatore",
+  "Hearthkyn Rail": "Hearthkyn con fucile a rotaia",
+  "Salvager Jump": "Recuperatore con reattore",
+  "Beserk": "Beserk",
+  "Beserk Gauntlet": "Beserk con guanto",
+  "Thunderkyn": "Thunderkyn",
+  "Hearthguard": "Guardia del Focolare",
+  "Pioneer": "Pioniere",
+  "Steeljack": "Steeljack",
+  "Steeljack Gauntlet": "Steeljack con guanto",
+  "Sagitaur": "Sagitaur",
+  "Sagitaur Beamer": "Sagitaur con raggio",
+  "Hekaton": "Hekaton",
+  "High Kahl": "Alto Kâhl",
+  "Iron Master": "Mastro del Ferro",
+  "Trailmaster": "Mastro delle Piste",
+  "Headquarters": "Quartier generale",
+  "Barracks": "Caserma",
+  "Machine Shrine": "Tempio delle macchine",
+  "Hall": "Sala",
+  "Librarium": "Librarium",
+  "Teleporter": "Teletrasporto",
+  "Listening Post": "Posto d'ascolto",
+  "Generator": "Generatore",
+  "Powernode": "Nodo energetico",
+  "Turret": "Torretta",
+  "Bunker": "Bunker",
+  "Hearthguard Hesyr": "Hesyr della Guardia del Focolare",
+  "Hearthguard Heavy": "Guardia del Focolare pesante",
+  "Theyn": "Theyn",
+  "Listening Post 2": "Posto d'ascolto 2",
+  "Listening Post 3": "Posto d'ascolto 3",
+  "Einhyr Champion Axe": "Campione Einhyr con ascia",
+  "Einhyr Champion Hammer": "Campione Einhyr con martello",
+  "Theyn Gauntlet": "Theyn con guanto",
+  "Salvager Jump Gauntlet": "Recuperatore con reattore e guanto",
+  "Hearthkyn Missile": "Hearthkyn con lanciamissili",
+  "Hearthkyn Rapid": "Hearthkyn a fuoco rapido",
+  "Hearthkyn Ion": "Hearthkyn con arma ionica",
+  "Beserk Maul": "Beserk con mazza",
+  "Thunderkyn Heavy": "Thunderkyn pesante",
+  "Steeljack Disintegrator": "Steeljack con disintegratore",
+  "Hekaton Rail": "Hekaton con cannone a rotaia"
+ },
+ "borrowed": {
+  "bdg_spm_droppod_stormbolter_s1_description": [
+   "8e8a0ea7",
+   "• <indent=3%>Possiede un cannone requiem</indent>\n• <indent=3%>Efficace contro la fanteria</indent>\n• <indent=3%>Durevolezza ridotta</indent>"
+  ],
+  "bdg_spm_droppod_stormbolter_s1_name": [
+   "914db1bc",
+   "Capsula con Cannone Requiem"
+  ],
+  "bdg_spm_hq_s1_name": [
+   "1c21ab55",
+   "Rocca del focolare"
+  ],
+  "bdg_spm_listeningpost_s1_name": [
+   "58a6a62d",
+   "Marcatore di prospezione I"
+  ],
+  "bdg_spm_listeningpost_s2_description": [
+   "a4a1ec1a",
+   "• <indent=3%>Fornisce Requisizione</indent>\n• <indent=3%>Impedisce la cattura da parte del nemico</indent>\n• <indent=3%>Possiede un doppio cannone requiem</indent>"
+  ],
+  "bdg_spm_listeningpost_s2_name": [
+   "1112b884",
+   "Marcatore di prospezione II"
+  ],
+  "bdg_spm_listeningpost_s3_description": [
+   "f058b0fc",
+   "• <indent=3%>Fornisce Requisizione</indent>\n• <indent=3%>Impedisce la cattura da parte del nemico</indent>\n• <indent=3%>Possiede un doppio raggio</indent>"
+  ],
+  "bdg_spm_listeningpost_s3_name": [
+   "227af60b",
+   "Marcatore di prospezione III"
+  ],
+  "bdg_spm_powergenerator_s1_name": [
+   "652ca782",
+   "Generatore del nucleo"
+  ],
+  "bdg_spm_production1_s1_name": [
+   "4aed0ff9",
+   "Sala d'adunata Hearthkyn"
+  ],
+  "bdg_spm_production1_s2_name": [
+   "4aed0ff9",
+   "Sala d'adunata Hearthkyn"
+  ],
+  "bdg_spm_production2_s1_name": [
+   "71d6af95",
+   "Forgia Brôkhyr"
+  ],
+  "bdg_spm_production2_s2_name": [
+   "71d6af95",
+   "Forgia Brôkhyr"
+  ],
+  "bdg_spm_production3_s1_name": [
+   "95f50112",
+   "Armeria Einhyr"
+  ],
+  "bdg_spm_production3_s2_name": [
+   "95f50112",
+   "Armeria Einhyr"
+  ],
+  "bdg_spm_redeployment_s1_name": [
+   "d39d7480",
+   "Matrice di teletrasporto"
+  ],
+  "bdg_spm_researchcenter_s1_name": [
+   "3acece92",
+   "Santuario degli Antenati"
+  ],
+  "bdg_spm_turretlarge_base_s1_name": [
+   "77d112e8",
+   "Postazione baluardo"
+  ],
+  "bdg_spm_turretlarge_heavyflamer_s1_name": [
+   "77d112e8",
+   "Postazione baluardo"
+  ],
+  "bdg_spm_turretsmall_base_s1_name": [
+   "1685c766",
+   "Cannone sentinella"
+  ],
+  "bdg_spm_turretsmall_twinlastalon_s1_name": [
+   "1685c766",
+   "Cannone sentinella"
+  ],
+  "condition_override_spm_has_advanced_production3_description": [
+   "6fac2d01",
+   "Struttura potenziata richiesta: Armeria Einhyr"
+  ],
+  "rec_spm_build_production1": [
+   "9ac09004",
+   "Costruisci una Sala d'adunata Hearthkyn"
+  ],
+  "rec_spm_build_production2": [
+   "54f2245f",
+   "Costruisci una Forgia Brôkhyr"
+  ],
+  "rec_spm_build_production3": [
+   "ad48a2aa",
+   "Costruisci un'Armeria Einhyr"
+  ],
+  "rec_spm_build_production3_plain": [
+   "36260278",
+   "Costruisci per produrre l'élite della Stirpe"
+  ],
+  "rec_spm_build_redeployment": [
+   "5d099a13",
+   "Costruisci una Matrice di teletrasporto"
+  ],
+  "rec_spm_build_researchcenter": [
+   "5337acaf",
+   "Costruisci un Santuario degli Antenati"
+  ],
+  "rec_spm_research_production1_s1": [
+   "490f6d4d",
+   "Ricerca disponibile: Sala d'adunata Hearthkyn"
+  ],
+  "rec_spm_research_production1_s2": [
+   "490f6d4d",
+   "Ricerca disponibile: Sala d'adunata Hearthkyn"
+  ],
+  "rec_spm_research_production2_s1": [
+   "cb16337d",
+   "Ricerca disponibile: Forgia Brôkhyr"
+  ],
+  "rec_spm_research_production2_s2": [
+   "cb16337d",
+   "Ricerca disponibile: Forgia Brôkhyr"
+  ],
+  "rec_spm_research_production3_s1": [
+   "9a12988e",
+   "Ricerca disponibile: Armeria Einhyr"
+  ],
+  "rec_spm_research_production3_s2": [
+   "9a12988e",
+   "Ricerca disponibile: Armeria Einhyr"
+  ],
+  "rec_spm_research_researchcenter": [
+   "77c4723f",
+   "Ricerca disponibile: Santuario degli Antenati"
+  ],
+  "rec_spm_upgrade_production1": [
+   "0315db1b",
+   "Potenziamento disponibile: Sala d'adunata Hearthkyn"
+  ],
+  "rec_spm_upgrade_production2": [
+   "0092a5ab",
+   "Potenziamento disponibile: Forgia Brôkhyr"
+  ],
+  "rec_spm_upgrade_production3": [
+   "80310598",
+   "Potenziamento disponibile: Armeria Einhyr"
+  ],
+  "res_spm_advancedprod_damage_1_description": [
+   "5630374f",
+   "Aumenta i danni inflitti dalle unità delle Armerie Einhyr."
+  ],
+  "res_spm_outrider_meleedamage_1_description": [
+   "2407a140",
+   "Aumenta i danni in mischia inflitti dai Pionieri Hernkyn."
+  ],
+  "res_spm_production2_productionspeed_terminator_description": [
+   "eb244aa5",
+   "Riduce notevolmente i tempi di produzione, anche in Riserva, della Guardia del Focolare Einhyr."
+  ],
+  "res_spm_production3_xp_buff_1_description": [
+   "5d87918c",
+   "Aumenta l'ottenimento di ESP per le unità delle Armerie Einhyr."
+  ],
+  "res_spm_productionspeed_prod1_description": [
+   "e0242d1f",
+   "Riduce il tempo di produzione delle unità della Sala d'adunata Hearthkyn."
+  ],
+  "res_spm_redeployment_slots_1_description": [
+   "9c0b508f",
+   "Aumenta la capacità massima delle Matrici di teletrasporto."
+  ],
+  "res_spm_reservespeed_skipmarker_1_description": [
+   "595e16d9",
+   "Riduce il tempo di schieramento delle unità dalla Riserva e dalla Matrice di teletrasporto.\n\nRimuove il tempo di schieramento aggiuntivo per le strutture fuori dal raggio di una Rocca del focolare."
+  ],
+  "res_spm_startingunits_armor_1_description": [
+   "7a562fa5",
+   "Aumenta l'armatura di queste unità:\n• <indent=3%>Recuperatori Hearthkyn</indent>\n• <indent=3%>Guerrieri Hearthkyn</indent>"
+  ],
+  "res_spm_tank_invulsave_1_description": [
+   "f864277a",
+   "Aumenta Salvataggio Invulnerabile per queste unità:\n• <indent=3%>Steeljack Ironkin (Fucili)</indent>\n• <indent=3%>Sagitaur</indent>\n• <indent=3%>Fortezza Terrestre Hekaton</indent>"
+  ],
+  "res_spm_vanguard_armor_1_description": [
+   "e1fd993c",
+   "Aumenta i PS massimi di queste unità:\n• <indent=3%>Recuperatori Hearthkyn</indent>\n• <indent=3%>Hearthkyn con Fucili a Rotaia</indent>\n• <indent=3%>Steeljack Ironkin (Guanti)</indent>"
+  ],
+  "res_spm_vehicle_listeningpost_toughness_1_description": [
+   "2300d488",
+   "Aumenta i PS massimi dei Marcatori di prospezione e dei veicoli."
+  ],
+  "res_spm_veterancy_common_1_description": [
+   "5cba0757",
+   "Tutte le unità prodotte dalla Sala d'adunata Hearthkyn e dalle Armerie Einhyr iniziano al livello di maestria 1.\n\nNon si applica a:\n• <indent=3%>Steeljack Ironkin (Fucili)</indent>"
+  ],
+  "res_spm_veterancy_production2_1_description": [
+   "ba36b189",
+   "Tutte le unità prodotte dalle Forge Brôkhyr iniziano al livello di maestria 1."
+  ],
+  "res_spm_walker_toughness_1_description": [
+   "11a3091a",
+   "Aumenta i PS massimi di queste unità:\n• <indent=3%>Steeljack Ironkin (Guanti)</indent>\n• <indent=3%>Steeljack Ironkin (Fucili)</indent>"
+  ],
+  "tooltip_abi_spm_asintercessor_rocketjump_title": [
+   "9f7e09df",
+   "Reattori Dorsali"
+  ],
+  "tooltip_abi_spm_asintercessorsgt_plasma_overcharge_title": [
+   "952a5d2d",
+   "Plasma sovraccarico"
+  ],
+  "tooltip_abi_spm_asintercessorsgt_plasma_supercharge_title": [
+   "952a5d2d",
+   "Plasma sovraccarico"
+  ],
+  "tooltip_abi_spm_chflibruniq_smite_title": [
+   "28e783d5",
+   "Ira ancestrale"
+  ],
+  "tooltip_abi_spm_dreadnought_fragstorm_attack_title": [
+   "0b28a76d",
+   "Lanciagranate"
+  ],
+  "tooltip_abi_spm_dreadnoughtrdm_macroplasma_overcharge_title": [
+   "9dee9188",
+   "Sovraccarico ionico"
+  ],
+  "tooltip_abi_spm_infiltrat_cp_buff_content": [
+   "cfd9ce1d",
+   "Aumenta l'ottenimento di Profitto."
+  ],
+  "tooltip_abi_spm_infiltrat_cp_buff_title": [
+   "0db850be",
+   "Sistema di comunicazione dei Recuperatori Hearthkyn"
+  ],
+  "tooltip_abi_spm_intercessorsgt_plasma_overcharge_title": [
+   "952a5d2d",
+   "Plasma sovraccarico"
+  ],
+  "tooltip_abi_spm_invictor_fragstorm_attack_title": [
+   "0b28a76d",
+   "Lanciagranate"
+  ],
+  "tooltip_abi_spm_lion_passive_content": [
+   "f6a9d728",
+   "Aumenta i danni inflitti e riduce i danni subiti da tutte le unità dei Kin."
+  ],
+  "tooltip_abi_spm_phoboscptuniq_global_offense_cp_buff_content": [
+   "1efddf76",
+   "Aumenta l'ottenimento di Profitto e tutti i danni inflitti da tutte le unità."
+  ],
+  "tooltip_abi_spm_phoboscptuniq_shot_plasma_test_title": [
+   "8b666dee",
+   "Conversione al plasma: Sovraccarico"
+  ],
+  "tooltip_abi_spm_phoboscptuniq_shot_plasma_title": [
+   "8b666dee",
+   "Conversione al plasma: Sovraccarico"
+  ],
+  "tooltip_abi_spm_phoboscptuniq_snipershot_title": [
+   "e68d772d",
+   "Colpo gravitonico"
+  ],
+  "tooltip_abi_spm_repulsorexec_fragstorm_attack_title": [
+   "0b28a76d",
+   "Lanciagranate"
+  ],
+  "tooltip_abi_spm_repulsorexec_plasmainci_overcharge_title": [
+   "9dee9188",
+   "Sovraccarico ionico"
+  ],
+  "tooltip_strat_spm_attack_bombingrun_content": [
+   "2d4a1a34",
+   "Una cannoniera della Stirpe bombarda la posizione bersaglio, infliggendo danni a tutto ciò che si trova nel raggio d'azione."
+  ],
+  "tooltip_strat_spm_reinforce_terminator_content": [
+   "9942fd40",
+   "Schiera una Guardia del Focolare Einhyr nella posizione bersaglio."
+  ],
+  "tooltip_vet_spm_content": [
+   "70c66d20",
+   "Le unità ottengono ESP combattendo. La maestria si acquisisce a determinate soglie di ESP.\n\nOgni livello di maestria aumenta i PS massimi dell'unità.\n\nA ogni livello di maestria aumentano anche i danni inflitti dalle unità dei Kin."
+  ],
+  "tooltip_vet_spm_title": [
+   "25c79ee8",
+   "Maestria Kin"
+  ],
+  "unit_spm_asintercessor_chainswd_default_name": [
+   "c4873e68",
+   "Beserk Cthonian"
+  ],
+  "unit_spm_asintjumppack_jump_name": [
+   "c4873e68",
+   "Beserk Cthonian"
+  ],
+  "unit_spm_bladeguard_default_name": [
+   "c4873e68",
+   "Beserk Cthonian"
+  ],
+  "unit_spm_chaplainuniq_default_name": [
+   "aea7adf5",
+   "Mastro delle Piste Hernkyn"
+  ],
+  "unit_spm_chflibruniq_default_name": [
+   "831fb589",
+   "Grimnyr"
+  ],
+  "unit_spm_dreadnoughtrdm_onsgatling_default_name": [
+   "fa89671c",
+   "Steeljack Ironkin (Fucili)"
+  ],
+  "unit_spm_dreadnoughtrdm_plasmainci_name": [
+   "fa89671c",
+   "Steeljack Ironkin (Fucili)"
+  ],
+  "unit_spm_droppod_stormbolter_description": [
+   "8e8a0ea7",
+   "• <indent=3%>Possiede un cannone requiem</indent>\n• <indent=3%>Efficace contro la fanteria</indent>\n• <indent=3%>Durevolezza ridotta</indent>"
+  ],
+  "unit_spm_droppod_stormbolter_name": [
+   "914db1bc",
+   "Capsula con Cannone Requiem"
+  ],
+  "unit_spm_eliminator_boltsniper_default_name": [
+   "574be71c",
+   "Hearthkyn con Fucili a Rotaia"
+  ],
+  "unit_spm_eliminator_boltsniper_one_shot_name": [
+   "574be71c",
+   "Hearthkyn con Fucili a Rotaia"
+  ],
+  "unit_spm_eradic_meltarifle_default_name": [
+   "c1f57c30",
+   "Thunderkyn Brôkhyr"
+  ],
+  "unit_spm_gladiator_reaper_default_name": [
+   "28010cb3",
+   "Sagitaur (Cannone automatico)"
+  ],
+  "unit_spm_gladiator_valiant_name": [
+   "18b6b1ee",
+   "Sagitaur (Raggio)"
+  ],
+  "unit_spm_infiltrat_boltcarbine_default_name": [
+   "f8651909",
+   "Recuperatori Hearthkyn"
+  ],
+  "unit_spm_intercessor_auxgrenade_name": [
+   "c9d9c1d3",
+   "Guerrieri Hearthkyn"
+  ],
+  "unit_spm_intercessor_boltrifle_default_name": [
+   "c9d9c1d3",
+   "Guerrieri Hearthkyn"
+  ],
+  "unit_spm_invictor_incendium_default_name": [
+   "3b6c297d",
+   "Steeljack Ironkin (Guanti)"
+  ],
+  "unit_spm_invictor_twinautocannon_name": [
+   "3b6c297d",
+   "Steeljack Ironkin (Guanti)"
+  ],
+  "unit_spm_outrider_standard_default_name": [
+   "c65cacd0",
+   "Pionieri Hernkyn"
+  ],
+  "unit_spm_phoboscptuniq_default_name": [
+   "ba954f4b",
+   "Mastro del Ferro Brôkhyr"
+  ],
+  "unit_spm_repulsorexec_lasdestroyer_name": [
+   "c55cd117",
+   "Fortezza Terrestre Hekaton"
+  ],
+  "unit_spm_repulsorexec_plasmainci_default_name": [
+   "c55cd117",
+   "Fortezza Terrestre Hekaton"
+  ],
+  "unit_spm_termcptuniq_assaultcannon_name": [
+   "558655fc",
+   "Campione Einhyr"
+  ],
+  "unit_spm_termcptuniq_default_name": [
+   "558655fc",
+   "Campione Einhyr"
+  ],
+  "unit_spm_termcptuniq_hammer_name": [
+   "558655fc",
+   "Campione Einhyr"
+  ],
+  "unit_spm_terminator_stormbolter_default_name": [
+   "13b250b3",
+   "Guardia del Focolare Einhyr"
+  ],
+  "upg_spm_asintercessorsgt_hmrplasma_description": [
+   "2fb7b8a9",
+   "• <indent=3%>Scambia l'armamento di un membro</indent>\n• <indent=3%>Efficace contro le armature pesanti</indent>\n\nConferisce l'abilità:\n• <indent=3%><b>Plasma sovraccarico</b></indent>"
+  ],
+  "upg_spm_asintjumppack_chainswd_description": [
+   "051a68e0",
+   "• <indent=3%>Potenzia l'attrezzatura dell'unità</indent>\n• <indent=3%>Aumenta i PS massimi</indent>\n\nConferisce l'abilità:\n• <indent=3%><b>Reattori Dorsali</b></indent>"
+  ],
+  "upg_spm_asintjumppacksgt_hmrplasma_description": [
+   "2fb7b8a9",
+   "• <indent=3%>Scambia l'armamento di un membro</indent>\n• <indent=3%>Efficace contro le armature pesanti</indent>\n\nConferisce l'abilità:\n• <indent=3%><b>Plasma sovraccarico</b></indent>"
+  ],
+  "upg_spm_chflibruniq_smite_ability_name": [
+   "28e783d5",
+   "Ira ancestrale"
+  ],
+  "upg_spm_chflibruniq_smite_lightning_swap_description": [
+   "3878d357",
+   "Potenzia l'abilità <b>Ira ancestrale</b>, che diventa <b>Ira ancestrale: Fulmine</b>. Aumenta l'area d'effetto."
+  ],
+  "upg_spm_dreadnoughtrdm_fragstormgrenadelauncher_name": [
+   "0b28a76d",
+   "Lanciagranate"
+  ],
+  "upg_spm_dreadnoughtrdm_onsgatling_description": [
+   "2a5cc489",
+   "• <indent=3%>Efficace contro la fanteria</indent>\n• <indent=3%>Annulla copertura e guarnigioni</indent>\n\nConferisce l'abilità:\n• <indent=3%><b>Lanciagranate</b></indent>"
+  ],
+  "upg_spm_dreadnoughtrdm_plasmainci_description": [
+   "3efd80d2",
+   "• <indent=3%>Efficace contro le armature pesanti</indent>\n• <indent=3%>Efficace contro i veicoli</indent>\n\nConferisce l'abilità:\n• <indent=3%><b>Sovraccarico ionico</b></indent>"
+  ],
+  "upg_spm_infiltrat_cp_description": [
+   "cfd9ce1d",
+   "Aumenta l'ottenimento di Profitto."
+  ],
+  "upg_spm_infiltrat_cp_name": [
+   "0db850be",
+   "Sistema di comunicazione dei Recuperatori Hearthkyn"
+  ],
+  "upg_spm_intercessorsgt_hmrplasma_description": [
+   "2fb7b8a9",
+   "• <indent=3%>Scambia l'armamento di un membro</indent>\n• <indent=3%>Efficace contro le armature pesanti</indent>\n\nConferisce l'abilità:\n• <indent=3%><b>Plasma sovraccarico</b></indent>"
+  ],
+  "upg_spm_invictor_fragstormgrenadelauncher_name": [
+   "0b28a76d",
+   "Lanciagranate"
+  ],
+  "upg_spm_listeningpost_name": [
+   "58a6a62d",
+   "Marcatore di prospezione I"
+  ],
+  "upg_spm_listeningpost_upgrade1_name": [
+   "1112b884",
+   "Marcatore di prospezione II"
+  ],
+  "upg_spm_listeningpost_upgrade2_name": [
+   "227af60b",
+   "Marcatore di prospezione III"
+  ],
+  "upg_spm_phoboscptuniq_strategist_description": [
+   "1efddf76",
+   "Aumenta l'ottenimento di Profitto e tutti i danni inflitti da tutte le unità."
+  ],
+  "upg_spm_phoboscptuniq_weapon_default_description": [
+   "a52d3748",
+   "• <indent=3%>Efficace contro la fanteria</indent>\n• <indent=3%>Lunga gittata</indent>\n\nConferisce l'abilità:\n• <indent=3%><b>Colpo gravitonico</b></indent>"
+  ],
+  "upg_spm_phoboscptuniq_weapon_plasma_description": [
+   "c77a92d2",
+   "• <indent=3%>Efficace contro i veicoli</indent>\n• <indent=3%>Aumenta la velocità di movimento</indent>\n\nConferisce l'abilità:\n• <indent=3%><b>Conversione al plasma: Sovraccarico</b></indent>"
+  ],
+  "upg_spm_powergenerator1_name": [
+   "652ca782",
+   "Generatore del nucleo"
+  ],
+  "upg_spm_powergenerator2_name": [
+   "652ca782",
+   "Generatore del nucleo"
+  ],
+  "upg_spm_powergenerator3_name": [
+   "652ca782",
+   "Generatore del nucleo"
+  ],
+  "upg_spm_production1_upgrade1_description": [
+   "1c843036",
+   "Sblocca Hearthkyn con Fucili a Rotaia, Steeljack Ironkin (Guanti) e ricerche aggiuntive."
+  ],
+  "upg_spm_production2_upgrade1_description": [
+   "3a0d21bb",
+   "Sblocca Sagitaur (Cannone automatico), Fortezze Terrestri Hekaton e ricerche aggiuntive."
+  ],
+  "upg_spm_production3_upgrade1_description": [
+   "7a3a1da3",
+   "Sblocca Guardia del Focolare Einhyr, Steeljack Ironkin (Fucili) e ricerche aggiuntive."
+  ],
+  "upg_spm_repulsorexec_fragstormgrenadelauncher_name": [
+   "0b28a76d",
+   "Lanciagranate"
+  ],
+  "upg_spm_repulsorexec_plasmainci_description": [
+   "c7a77455",
+   "• <indent=3%>Efficace contro le armature</indent>\n• <indent=3%>Infligge danni ad area</indent>\n\nConferisce l'abilità:\n• <indent=3%><b>Sovraccarico ionico</b></indent>"
+  ],
+  "upg_spm_repulsorexec_plasmainci_overcharge_name": [
+   "9dee9188",
+   "Sovraccarico ionico"
+  ],
+  "upg_spm_termcptuniq_weapon_default_name": [
+   "a6336d0d",
+   "Cannone requiem/Spada potenziata"
+  ]
+ }
+}

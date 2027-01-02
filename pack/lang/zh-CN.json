@@ -1,0 +1,803 @@
+{
+ "_comment": "Translation into zh-CN, made by machine; corrections are welcome. See docs/pack-authoring.md of dow4-factions, \"Other languages\".",
+ "own": {
+  "Leagues of Votann": "沃坦联盟",
+  "High Kâhl": "至高卡尔",
+  "Lord of a whole Kindred, axe in hand and shielded by the ancestors' craft.": "统领整个氏族的领主，手持战斧，受先祖工艺庇护。",
+  "Einhyr Champion": "艾因希尔冠军",
+  "Hearthguard veteran in the heaviest exo-armour, first through the breach.": "身披最重型外骨骼装甲的炉卫老兵，率先冲过缺口。",
+  "Grimnyr": "格里姆尼尔",
+  "Living Ancestor who speaks with the Votann and bends the storm.": "与沃坦对话、驾驭风暴的活先祖。",
+  "Brôkhyr Iron-master": "布洛基尔铁匠大师",
+  "Guild smith who sees every weak point.": "洞悉一切弱点的行会匠师。",
+  "Hernkyn Trailmaster": "赫恩族寻路大师",
+  "Leads the Pioneers from the saddle of a magna-coil trike.": "驾驭磁圈三轮车率领拓荒者。",
+  "Yield": "矿产",
+  "A Kindred fights for what the ground holds. Every point taken and every post kept is entered in the ledger.": "氏族为大地的蕴藏而战。每个夺取的据点与每个守住的哨站都会记入账簿。",
+  "Short-Range Infantry": "短射程步兵",
+  "• <indent=3%>Effective at short range</indent>\n• <indent=3%>Burns whole squads</indent>\n• <indent=3%>Good versus infantry</indent>": "• <indent=3%>短射程效果佳</indent>\n• <indent=3%>可焚烧整支小队</indent>\n• <indent=3%>对步兵效果佳</indent>",
+  "Gravitic Grenades": "重力手雷",
+  "Weak Point Found": "发现弱点",
+  "Redeployment Time": "重新部署时间",
+  "Kindred Lord": "氏族领主",
+  "• <indent=3%>Good versus heavy armour</indent>\n• <indent=3%>Good versus vehicles</indent>\n\nGrants ability:\n• <indent=3%><b>Volkanite Overcharge</b></indent>": "• <indent=3%>对重装甲单位效果佳</indent>\n• <indent=3%>对载具效果佳</indent>\n\n获得能力：\n• <indent=3%><b>火山分解炮过充</b></indent>",
+  "Judged Wanting": "裁定失格",
+  "Enemies in range take more damage for a duration. Several squads with it count once.": "一段时间内提升范围内敌人受到的伤害。多个小队拥有此能力时效果不叠加。",
+  "Stimm Surge": "兴奋剂激增",
+  "Deals more damage and takes less damage for a duration.": "一段时间内提升造成的伤害，并降低受到的伤害。",
+  "Shattering Blows": "破碎重击",
+  "Enemies nearby take damage over time and lose Armour. Several squads with it count once.": "附近的敌人持续受到伤害并损失护甲。多个小队拥有此能力时效果不叠加。",
+  "Steady Aim": "稳定瞄准",
+  "Deals more damage and pierces armour better for a duration.": "一段时间内提升造成的伤害与穿甲。",
+  "Braced Fire": "稳固射击",
+  "Fires faster and pierces armour better for a duration. Moves much slower meanwhile.": "一段时间内提升射速与穿甲，但移动速度大幅降低。",
+  "Teleport Strike": "传送突袭",
+  "Vanish and appear at target location in range. An attached Commander stays behind.": "消失并出现在范围内的目标位置。附编的指挥官会留在原地。",
+  "Pan-spectral Scanner": "全频谱扫描器",
+  "Reveals enemies with Stealth in range.": "显露范围内隐匿的敌人。",
+  "Redline": "极限运转",
+  "Greatly increases attack speed for a duration. Takes more damage meanwhile.": "一段时间内大幅提升攻击速度，但受到的伤害增加。",
+  "Breaching Charge": "破阵冲锋",
+  "Charge towards target location, dealing damage to enemies hit and knocking them down.": "朝目标位置冲锋，对击中的敌人造成伤害并将其击倒。",
+  "Hit and Run": "打了就跑",
+  "Moves much faster and takes less damage for a duration.": "一段时间内大幅提升移动速度，并降低受到的伤害。",
+  "Rolling Bastion": "移动堡垒",
+  "Kin nearby take less damage. Several vehicles with it count once.": "降低附近亲族受到的伤害。多辆载具拥有此能力时效果不叠加。",
+  "High Kâhl's Example": "至高卡尔的典范",
+  "Kin nearby deal more damage and take less damage.": "附近的亲族造成的伤害提升，受到的伤害降低。",
+  "Field Repair": "战地维修",
+  "Restore HP to target vehicle or structure over time. Faster the longer it takes. Not while in melee. Not while he has joined a squad.": "持续恢复目标载具或建筑的生命值，持续越久恢复越快。近战时或附编至小队时无法使用。",
+  "Forge-tuned Guns": "锻炉调校枪械",
+  "Units in range attack faster for a duration.": "一段时间内提升范围内单位的攻击速度。",
+  "Increases all damage dealt by the Commander and attached unit.": "提升指挥官与附编单位造成的所有伤害。",
+  "Increases damage dealt by units in range for a duration.": "一段时间内提升范围内单位造成的伤害。",
+  "Increases damage dealt by the Commander.": "提升指挥官造成的伤害。",
+  "Ironkin Repairs": "铁裔维修",
+  "Salvage Rights": "打捞权",
+  "Ancestral Wrath: Lightning": "先祖之怒：闪电",
+  "Fast Skimmers": "快速反重力艇",
+  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Very high mobility</indent>\n• <indent=3%>Reveals hidden enemies</indent>": "• <indent=3%>对步兵效果佳</indent>\n• <indent=3%>机动性极高</indent>\n• <indent=3%>可显露隐藏的敌人</indent>",
+  "• <indent=3%>Excels in melee</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Shatters enemy armour</indent>": "• <indent=3%>近战效果极佳</indent>\n• <indent=3%>对所有目标效果佳</indent>\n• <indent=3%>可粉碎敌方护甲</indent>",
+  "• <indent=3%>Effective in melee</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Can be traded for Salvagers</indent>": "• <indent=3%>近战效果佳</indent>\n• <indent=3%>对步兵效果佳</indent>\n• <indent=3%>可替换为打捞者</indent>",
+  "• <indent=3%>Trades the unit for Salvagers</indent>\n• <indent=3%>Increases maximum HP</indent>\n\nGrants ability:\n• <indent=3%><b>Jump Packs</b></indent>": "• <indent=3%>将单位替换为打捞者</indent>\n• <indent=3%>提升最大生命值</indent>\n\n获得能力：\n• <indent=3%><b>跳跃背包</b></indent>",
+  "• <indent=3%>High-damage marksman</indent>\n• <indent=3%>Effective at range</indent>\n• <indent=3%>Repairs vehicles</indent>": "• <indent=3%>高伤害射手</indent>\n• <indent=3%>远程效果佳</indent>\n• <indent=3%>可维修载具</indent>",
+  "Grenade Launchers": "榴弹发射器",
+  "Swift Hearthguard Muster": "炉卫迅捷集结",
+  "Volkanite Overcharge": "火山分解炮过充",
+  "Guild Foresight": "行会远见",
+  "Overcharged Plasma": "过充等离子",
+  "Iron-master's Crew": "铁匠大师的班组",
+  "Ion Overcharge": "离子过充",
+  "Skyfire Missile Pod": "天火导弹舱",
+  "Champion's Oathguard": "冠军的誓卫",
+  "Oathguard: Unyielding": "誓卫：不屈",
+  "Mining Charge": "采矿炸药",
+  "Graviton Shot": "重力射击",
+  "Autoch-pattern Combi-gun": "奥托克型组合枪",
+  "Beserk Leader: Cutter and Plasma Pistol": "狂战士首领：切割器与等离子手枪",
+  "Theyn: Knife and Plasma Pistol": "塞恩：短刀与等离子手枪",
+  "Leader: Ion Carbine": "领队：离子卡宾枪",
+  "Improved Graviton Shot": "强化重力射击",
+  "Plasma Conversion: Overcharge": "等离子转换：过充",
+  "Too Stubborn to Fall": "倔强不倒",
+  "Ancestral Ward Stave": "先祖守护法杖",
+  "Theyn: Plasma Axe": "塞恩：等离子斧",
+  "Ward: Ancestors' Fury": "守护：先祖狂怒",
+  "Trailmaster's Crew": "寻路大师的班组",
+  "Dust in Their Eyes": "迷眼沙尘",
+  "Ion Blasters": "离子爆破枪",
+  "Graviton Rifle": "重力步枪",
+  "Emergency Teleport Crest": "紧急传送冠饰",
+  "Grimnyr's Ward": "格里姆尼尔的守护",
+  "Medipack": "医疗背包",
+  "Bolt Shotgun": "爆矢霰弹枪",
+  "Plasma Conversion": "等离子转换",
+  "Theyn: Concussion Gauntlet": "塞恩：震荡臂甲",
+  "Tracer Graviton Rifle": "追踪重力步枪",
+  "Hold the Trail": "坚守路径",
+  "Outrun and Outgun": "更快更狠",
+  "Mass Driver Stance": "质量驱动架势",
+  "Beserk Leader: Concussion Maul and Plasma Pistol": "狂战士首领：震荡槌与等离子手枪",
+  "Theyn: Concussion Gauntlet and Plasma Pistol": "塞恩：震荡臂甲与等离子手枪",
+  "Theyn: Plasma Axe and Plasma Pistol": "塞恩：等离子斧与等离子手枪",
+  "Exemplar of the Einhyr": "艾因希尔典范",
+  "Darkstar Axe": "暗星斧",
+  "Hotter Forge Fuel": "高热锻炉燃料",
+  "Weight of Grudges": "仇怨之重",
+  "Beserk Leader: Plasma Axe and Hand Flamer": "狂战士首领：等离子斧与火焰手枪",
+  "Theyn: Plasma Axe and Hand Flamer": "塞恩：等离子斧与火焰手枪",
+  "Coil Overdrive": "磁圈超载",
+  "Ancestral Wrath": "先祖之怒",
+  "Rotary Cannon": "旋转加农炮",
+  "Heavy Volkanite Disintegrator": "重型火山分解炮",
+  "Rapid-fire Bolters": "速射爆矢枪",
+  "Heavy Magna-rail Cannon": "重型强磁轨炮",
+  "Weavefield Crest": "织场冠饰",
+  "Weight of Vengeance": "复仇之重",
+  "Mass Hammer and Shield": "质量锤与盾牌",
+  "Einhyr Grit": "艾因希尔坚毅",
+  "Close the Claim": "封锁矿区",
+  "Beserk Leader: Concussion Maul and Bolt Pistol": "狂战士首领：震荡槌与爆矢手枪",
+  "Beserk Leader: Plasma Axe and Bolt Pistol": "狂战士首领：等离子斧与爆矢手枪",
+  "Theyn: Concussion Gauntlet and Bolt Pistol": "塞恩：震荡臂甲与爆矢手枪",
+  "Theyn: Plasma Axe and Bolt Pistol": "塞恩：等离子斧与爆矢手枪",
+  "Exo-armour Grenade Launcher": "外骨骼装甲榴弹发射器",
+  "Twin Beamer Mount": "双联光束炮炮座",
+  "Braced Stance": "稳固架势",
+  "Jump Packs": "跳跃背包",
+  "Grudge Kept": "铭记仇怨",
+  "Blasters": "爆破枪",
+  "Magna-coil Autocannon": "磁圈自动炮",
+  "Prospect Marker Reinforcement": "加固勘探标记",
+  "Cyclic Ion Cannon": "循环离子炮",
+  "Forge Flamer Mount": "锻炉喷火器炮座",
+  "Bulwark Plating I": "堡垒装甲 I",
+  "Bulwark Plating II": "堡垒装甲 II",
+  "Hardened Markers I": "坚固标记 I",
+  "Hardened Markers II": "坚固标记 II",
+  "Hardened Markers III": "坚固标记 III",
+  "Veteran Crews": "老兵乘员",
+  "Rail Rifle Reinforcements": "磁轨步枪援军",
+  "Hearthguard by Teleport Crest": "传送冠饰炉卫",
+  "Storm of the Fane": "圣殿风暴",
+  "Call the Salvagers": "召唤打捞者",
+  "Ancestral Wrath: Stunning": "先祖之怒：击晕",
+  "Heavy Graviton Blast Cannons": "重型重力爆破炮",
+  "Missile Launcher": "导弹发射器",
+  "Prospect Marker Upgrade I": "升级勘探标记 I",
+  "Prospect Marker Upgrade II": "升级勘探标记 II",
+  "Deep Foundations": "深层地基",
+  "Void Armour I": "虚空护甲 I",
+  "Void Armour II": "虚空护甲 II",
+  "Void Armour III": "虚空护甲 III",
+  "Pioneers' Momentum": "拓荒者之势",
+  "Eye of the Ancestors": "先祖之眼",
+  "Weavefield Shroud": "织场帷幕",
+  "Brôkhyr-tuned Arms": "布洛基尔调校武器",
+  "Brôkhyr-tuned Arms II": "布洛基尔调校武器 II",
+  "Brôkhyr-tuned Arms III": "布洛基尔调校武器 III",
+  "Einhyr Drill": "艾因希尔训练",
+  "Prospect Armour": "勘探护甲",
+  "Rapid Muster": "快速集结",
+  "Trail Kinship": "旅途情谊",
+  "Mining Laser from Orbit": "轨道采矿激光",
+  "Pioneer Reinforcements": "拓荒者援军",
+  "Grounding Field": "接地力场",
+  "Spectral Scan": "光谱扫描",
+  "Muster Hall Upgrade": "升级集结大厅",
+  "Brôkhyr Forge Upgrade": "升级布洛基尔锻炉",
+  "Einhyr Armoury Upgrade": "升级艾因希尔军备库",
+  "Volkanite Disintegrator": "火山分解炮",
+  "Wider Crest Array": "扩展冠饰阵列",
+  "Prospect Barrage": "勘探弹幕",
+  "Seismic Survey": "地震勘测",
+  "Coil Surge": "磁圈激增",
+  "Magna-rail Rifle": "强磁轨步枪",
+  "Teleport Crest": "传送冠饰",
+  "Sagitaur (Beamer)": "萨吉陶尔战车(光束炮)",
+  "Fortify": "加固",
+  "Forge Flamer": "锻炉喷火器",
+  "Reinforced Drop Pods": "强化空降舱",
+  "Weavefield Cloaks": "织场斗篷",
+  "Names in the Ledger": "账簿留名",
+  "Ironkin Fortitude": "铁裔坚韧",
+  "Sagitaur (Autocannon)": "萨吉陶尔战车(自动炮)",
+  "Interface Echo": "界面回响",
+  "Armed Drop Pods": "武装空降舱",
+  "Layered Hull I": "层叠车体 I",
+  "Layered Hull II": "层叠车体 II",
+  "Ancestors' Reckoning": "先祖清算",
+  "Fire on the Advance": "行进间射击",
+  "Void Shields": "虚空护盾",
+  "Hardened Plate": "硬化板甲",
+  "Salvager Plate II": "打捞者板甲 II",
+  "Ironkin Chassis I": "铁裔机体 I",
+  "Ironkin Chassis II": "铁裔机体 II",
+  "Ironkin Steeljack (Guns)": "铁裔钢匠(枪械)",
+  "Generator Output I": "发电机产能 I",
+  "Generator Output II": "发电机产能 II",
+  "Generator Output III": "发电机产能 III",
+  "Expanded Reserves": "扩充预备军",
+  "Cthonian Beserks (Axes)": "克托尼亚狂战士(战斧)",
+  "Hearthkyn Salvagers (Jump Packs)": "炉族打捞者(跳跃背包)",
+  "Fane of the Ancestors": "先祖圣殿",
+  "Core Generator": "地核发电机",
+  "Kindred's Command": "氏族号令",
+  "Swift Claim": "迅捷占据",
+  "Swift Claim II": "迅捷占据 II",
+  "Rich Seam I": "富饶矿脉 I",
+  "Rich Seam II": "富饶矿脉 II",
+  "Rich Seam III": "富饶矿脉 III",
+  "Rapid Reserves": "快速预备军",
+  "Hekaton Land Fortress": "赫卡顿陆行要塞",
+  "Prospect Marker": "勘探标记",
+  "Hearthkyn Warriors": "炉族战士",
+  "Teleport Crest Array": "传送冠饰阵列",
+  "Cthonian Beserks (Gauntlets)": "克托尼亚狂战士(臂甲)",
+  "Hearthkyn Rail Rifles": "炉族磁轨步枪手",
+  "Einhyr Hearthguard": "艾因希尔炉卫",
+  "Hearthkyn Muster Hall": "炉族集结大厅",
+  "Brôkhyr Forge": "布洛基尔锻炉",
+  "Einhyr Armoury": "艾因希尔军备库",
+  "Sentry Gun": "哨戒炮",
+  "Bulwark Emplacement": "堡垒炮位",
+  "Lead from the Front": "身先士卒",
+  "Long Grudges": "长久仇怨",
+  "Hearthkyn Salvagers": "炉族打捞者",
+  "Hearthkyn Warriors (Blasters)": "炉族战士(爆破枪)",
+  "Hernkyn Pioneers": "赫恩族拓荒者",
+  "Ironkin Steeljack (Gauntlets)": "铁裔钢匠(臂甲)",
+  "Seam Tap": "矿脉钻井",
+  "Theyns": "塞恩",
+  "Bolt Cannon Drop Capsule": "爆矢炮空降舱",
+  "Brôkhyr Thunderkyn": "布洛基尔雷族",
+  "Hearthhold": "炉堡",
+  "Forge Ember": "锻炉余烬",
+  "Deep Teal": "深青",
+  "Red Seam": "赤红矿脉",
+  "Void Black": "虚空之黑",
+  "Frost Vein": "霜脉",
+  "Old Copper": "古铜",
+  "Moss Slate": "苔岩",
+  "Sulphur": "硫磺",
+  "Hearthkyn": "炉族战士",
+  "Hearthkyn Blaster": "炉族战士(爆破枪)",
+  "Salvager": "打捞者",
+  "Hearthkyn Rail": "炉族磁轨步枪手",
+  "Salvager Jump": "跳跃打捞者",
+  "Beserk": "狂战士",
+  "Beserk Gauntlet": "狂战士(臂甲)",
+  "Thunderkyn": "雷族",
+  "Hearthguard": "炉卫",
+  "Pioneer": "拓荒者",
+  "Steeljack": "钢匠",
+  "Steeljack Gauntlet": "钢匠(臂甲)",
+  "Sagitaur": "萨吉陶尔战车",
+  "Sagitaur Beamer": "萨吉陶尔战车(光束炮)",
+  "Hekaton": "赫卡顿陆行要塞",
+  "High Kahl": "至高卡尔",
+  "Iron Master": "铁匠大师",
+  "Trailmaster": "寻路大师",
+  "Headquarters": "总部",
+  "Barracks": "兵营",
+  "Machine Shrine": "机械神龛",
+  "Hall": "大厅",
+  "Librarium": "智库馆",
+  "Teleporter": "传送器",
+  "Listening Post": "监听哨",
+  "Generator": "发电机",
+  "Powernode": "电力节点",
+  "Turret": "炮台",
+  "Bunker": "碉堡",
+  "Hearthguard Hesyr": "炉卫赫西尔",
+  "Hearthguard Heavy": "炉卫(重型)",
+  "Theyn": "塞恩",
+  "Listening Post 2": "监听哨 2",
+  "Listening Post 3": "监听哨 3",
+  "Einhyr Champion Axe": "艾因希尔冠军(战斧)",
+  "Einhyr Champion Hammer": "艾因希尔冠军(战锤)",
+  "Theyn Gauntlet": "塞恩(臂甲)",
+  "Salvager Jump Gauntlet": "跳跃打捞者(臂甲)",
+  "Hearthkyn Missile": "炉族战士(导弹)",
+  "Hearthkyn Rapid": "炉族战士(速射)",
+  "Hearthkyn Ion": "炉族战士(离子)",
+  "Beserk Maul": "狂战士(震荡槌)",
+  "Thunderkyn Heavy": "雷族(重型)",
+  "Steeljack Disintegrator": "钢匠(分解炮)",
+  "Hekaton Rail": "赫卡顿陆行要塞(磁轨炮)"
+ },
+ "borrowed": {
+  "bdg_spm_droppod_stormbolter_s1_description": [
+   "8e8a0ea7",
+   "• <indent=3%>装备爆矢炮</indent>\n• <indent=3%>对步兵效果佳</indent>\n• <indent=3%>耐力低</indent>"
+  ],
+  "bdg_spm_droppod_stormbolter_s1_name": [
+   "914db1bc",
+   "爆矢炮空降舱"
+  ],
+  "bdg_spm_hq_s1_name": [
+   "1c21ab55",
+   "炉堡"
+  ],
+  "bdg_spm_listeningpost_s1_name": [
+   "58a6a62d",
+   "勘探标记 I"
+  ],
+  "bdg_spm_listeningpost_s2_description": [
+   "a4a1ec1a",
+   "• <indent=3%>提供军备</indent>\n• <indent=3%>防止敌人占领</indent>\n• <indent=3%>装备双联爆矢炮</indent>"
+  ],
+  "bdg_spm_listeningpost_s2_name": [
+   "1112b884",
+   "勘探标记 II"
+  ],
+  "bdg_spm_listeningpost_s3_description": [
+   "f058b0fc",
+   "• <indent=3%>提供军备</indent>\n• <indent=3%>防止敌人占领</indent>\n• <indent=3%>装备双联光束炮</indent>"
+  ],
+  "bdg_spm_listeningpost_s3_name": [
+   "227af60b",
+   "勘探标记 III"
+  ],
+  "bdg_spm_powergenerator_s1_name": [
+   "652ca782",
+   "地核发电机"
+  ],
+  "bdg_spm_production1_s1_name": [
+   "4aed0ff9",
+   "炉族集结大厅"
+  ],
+  "bdg_spm_production1_s2_name": [
+   "4aed0ff9",
+   "炉族集结大厅"
+  ],
+  "bdg_spm_production2_s1_name": [
+   "71d6af95",
+   "布洛基尔锻炉"
+  ],
+  "bdg_spm_production2_s2_name": [
+   "71d6af95",
+   "布洛基尔锻炉"
+  ],
+  "bdg_spm_production3_s1_name": [
+   "95f50112",
+   "艾因希尔军备库"
+  ],
+  "bdg_spm_production3_s2_name": [
+   "95f50112",
+   "艾因希尔军备库"
+  ],
+  "bdg_spm_redeployment_s1_name": [
+   "d39d7480",
+   "传送冠饰阵列"
+  ],
+  "bdg_spm_researchcenter_s1_name": [
+   "3acece92",
+   "先祖圣殿"
+  ],
+  "bdg_spm_turretlarge_base_s1_name": [
+   "77d112e8",
+   "堡垒炮位"
+  ],
+  "bdg_spm_turretlarge_heavyflamer_s1_name": [
+   "77d112e8",
+   "堡垒炮位"
+  ],
+  "bdg_spm_turretsmall_base_s1_name": [
+   "1685c766",
+   "哨戒炮"
+  ],
+  "bdg_spm_turretsmall_twinlastalon_s1_name": [
+   "1685c766",
+   "哨戒炮"
+  ],
+  "condition_override_spm_has_advanced_production3_description": [
+   "6fac2d01",
+   "需要已升级的建筑：艾因希尔军备库"
+  ],
+  "rec_spm_build_production1": [
+   "9ac09004",
+   "建造炉族集结大厅"
+  ],
+  "rec_spm_build_production2": [
+   "54f2245f",
+   "建造布洛基尔锻炉"
+  ],
+  "rec_spm_build_production3": [
+   "ad48a2aa",
+   "建造艾因希尔军备库"
+  ],
+  "rec_spm_build_production3_plain": [
+   "36260278",
+   "建造以生产氏族精英"
+  ],
+  "rec_spm_build_redeployment": [
+   "5d099a13",
+   "建造传送冠饰阵列"
+  ],
+  "rec_spm_build_researchcenter": [
+   "5337acaf",
+   "建造先祖圣殿"
+  ],
+  "rec_spm_research_production1_s1": [
+   "490f6d4d",
+   "可进行研究：炉族集结大厅"
+  ],
+  "rec_spm_research_production1_s2": [
+   "490f6d4d",
+   "可进行研究：炉族集结大厅"
+  ],
+  "rec_spm_research_production2_s1": [
+   "cb16337d",
+   "可进行研究：布洛基尔锻炉"
+  ],
+  "rec_spm_research_production2_s2": [
+   "cb16337d",
+   "可进行研究：布洛基尔锻炉"
+  ],
+  "rec_spm_research_production3_s1": [
+   "9a12988e",
+   "可进行研究：艾因希尔军备库"
+  ],
+  "rec_spm_research_production3_s2": [
+   "9a12988e",
+   "可进行研究：艾因希尔军备库"
+  ],
+  "rec_spm_research_researchcenter": [
+   "77c4723f",
+   "可进行研究：先祖圣殿"
+  ],
+  "rec_spm_upgrade_production1": [
+   "0315db1b",
+   "可升级：炉族集结大厅"
+  ],
+  "rec_spm_upgrade_production2": [
+   "0092a5ab",
+   "可升级：布洛基尔锻炉"
+  ],
+  "rec_spm_upgrade_production3": [
+   "80310598",
+   "可升级：艾因希尔军备库"
+  ],
+  "res_spm_advancedprod_damage_1_description": [
+   "5630374f",
+   "提升艾因希尔军备库单位造成的伤害。"
+  ],
+  "res_spm_outrider_meleedamage_1_description": [
+   "2407a140",
+   "提升赫恩族拓荒者造成的近战伤害。"
+  ],
+  "res_spm_production2_productionspeed_terminator_description": [
+   "eb244aa5",
+   "大幅缩短艾因希尔炉卫的生产时间与预备军生产时间。"
+  ],
+  "res_spm_production3_xp_buff_1_description": [
+   "5d87918c",
+   "提升艾因希尔军备库单位的经验值获得量。"
+  ],
+  "res_spm_productionspeed_prod1_description": [
+   "e0242d1f",
+   "缩短炉族集结大厅单位的生产时间。"
+  ],
+  "res_spm_redeployment_slots_1_description": [
+   "9c0b508f",
+   "提升传送冠饰阵列的最大储备量。"
+  ],
+  "res_spm_reservespeed_skipmarker_1_description": [
+   "595e16d9",
+   "缩短预备军与传送冠饰阵列单位的部署时间。\n\n移除炉堡范围外建筑的额外部署时间。"
+  ],
+  "res_spm_startingunits_armor_1_description": [
+   "7a562fa5",
+   "提升下列单位的护甲：\n• <indent=3%>炉族打捞者</indent>\n• <indent=3%>炉族战士</indent>"
+  ],
+  "res_spm_tank_invulsave_1_description": [
+   "f864277a",
+   "提升下列单位的无敌豁免效果：\n• <indent=3%>铁裔钢匠(枪械)</indent>\n• <indent=3%>萨吉陶尔战车</indent>\n• <indent=3%>赫卡顿陆行要塞</indent>"
+  ],
+  "res_spm_vanguard_armor_1_description": [
+   "e1fd993c",
+   "提升下列单位的最大生命值：\n• <indent=3%>炉族打捞者</indent>\n• <indent=3%>炉族磁轨步枪手</indent>\n• <indent=3%>铁裔钢匠(臂甲)</indent>"
+  ],
+  "res_spm_vehicle_listeningpost_toughness_1_description": [
+   "2300d488",
+   "增加勘探标记与载具的最大生命值。"
+  ],
+  "res_spm_veterancy_common_1_description": [
+   "5cba0757",
+   "炉族集结大厅与艾因希尔军备库生产的所有单位初始老兵等级为 1。\n\n不适用于：\n• <indent=3%>铁裔钢匠(枪械)</indent>"
+  ],
+  "res_spm_veterancy_production2_1_description": [
+   "ba36b189",
+   "布洛基尔锻炉生产的所有单位初始老兵等级为 1。"
+  ],
+  "res_spm_walker_toughness_1_description": [
+   "11a3091a",
+   "提升下列单位的最大生命值：\n• <indent=3%>铁裔钢匠(臂甲)</indent>\n• <indent=3%>铁裔钢匠(枪械)</indent>"
+  ],
+  "tooltip_abi_spm_asintercessor_rocketjump_title": [
+   "9f7e09df",
+   "跳跃背包"
+  ],
+  "tooltip_abi_spm_asintercessorsgt_plasma_overcharge_title": [
+   "952a5d2d",
+   "过充等离子"
+  ],
+  "tooltip_abi_spm_asintercessorsgt_plasma_supercharge_title": [
+   "952a5d2d",
+   "过充等离子"
+  ],
+  "tooltip_abi_spm_chflibruniq_smite_title": [
+   "28e783d5",
+   "先祖之怒"
+  ],
+  "tooltip_abi_spm_dreadnought_fragstorm_attack_title": [
+   "0b28a76d",
+   "榴弹发射器"
+  ],
+  "tooltip_abi_spm_dreadnoughtrdm_macroplasma_overcharge_title": [
+   "9dee9188",
+   "离子过充"
+  ],
+  "tooltip_abi_spm_infiltrat_cp_buff_content": [
+   "cfd9ce1d",
+   "提升矿产获得量。"
+  ],
+  "tooltip_abi_spm_infiltrat_cp_buff_title": [
+   "0db850be",
+   "炉族打捞者通讯网络"
+  ],
+  "tooltip_abi_spm_intercessorsgt_plasma_overcharge_title": [
+   "952a5d2d",
+   "过充等离子"
+  ],
+  "tooltip_abi_spm_invictor_fragstorm_attack_title": [
+   "0b28a76d",
+   "榴弹发射器"
+  ],
+  "tooltip_abi_spm_lion_passive_content": [
+   "f6a9d728",
+   "提升所有亲族单位造成的伤害，并降低其受到的伤害。"
+  ],
+  "tooltip_abi_spm_phoboscptuniq_global_offense_cp_buff_content": [
+   "1efddf76",
+   "提升矿产获得量和所有单位造成的所有伤害。"
+  ],
+  "tooltip_abi_spm_phoboscptuniq_shot_plasma_test_title": [
+   "8b666dee",
+   "等离子转换：过充"
+  ],
+  "tooltip_abi_spm_phoboscptuniq_shot_plasma_title": [
+   "8b666dee",
+   "等离子转换：过充"
+  ],
+  "tooltip_abi_spm_phoboscptuniq_snipershot_title": [
+   "e68d772d",
+   "重力射击"
+  ],
+  "tooltip_abi_spm_repulsorexec_fragstorm_attack_title": [
+   "0b28a76d",
+   "榴弹发射器"
+  ],
+  "tooltip_abi_spm_repulsorexec_plasmainci_overcharge_title": [
+   "9dee9188",
+   "离子过充"
+  ],
+  "tooltip_strat_spm_attack_bombingrun_content": [
+   "2d4a1a34",
+   "一架氏族炮艇轰炸目标位置，对范围内的一切事物造成伤害。"
+  ],
+  "tooltip_strat_spm_reinforce_terminator_content": [
+   "9942fd40",
+   "将艾因希尔炉卫部署至目标位置。"
+  ],
+  "tooltip_vet_spm_content": [
+   "70c66d20",
+   "单位可从战斗中获得经验值。达到特定经验值门槛即可提升老兵等级。\n\n每个老兵等级都会提升单位的最大生命值。\n\n每个老兵等级还会提升亲族单位造成的伤害。"
+  ],
+  "tooltip_vet_spm_title": [
+   "25c79ee8",
+   "亲族老兵等级"
+  ],
+  "unit_spm_asintercessor_chainswd_default_name": [
+   "c4873e68",
+   "克托尼亚狂战士"
+  ],
+  "unit_spm_asintjumppack_jump_name": [
+   "c4873e68",
+   "克托尼亚狂战士"
+  ],
+  "unit_spm_bladeguard_default_name": [
+   "c4873e68",
+   "克托尼亚狂战士"
+  ],
+  "unit_spm_chaplainuniq_default_name": [
+   "aea7adf5",
+   "赫恩族寻路大师"
+  ],
+  "unit_spm_chflibruniq_default_name": [
+   "831fb589",
+   "格里姆尼尔"
+  ],
+  "unit_spm_dreadnoughtrdm_onsgatling_default_name": [
+   "fa89671c",
+   "铁裔钢匠(枪械)"
+  ],
+  "unit_spm_dreadnoughtrdm_plasmainci_name": [
+   "fa89671c",
+   "铁裔钢匠(枪械)"
+  ],
+  "unit_spm_droppod_stormbolter_description": [
+   "8e8a0ea7",
+   "• <indent=3%>装备爆矢炮</indent>\n• <indent=3%>对步兵效果佳</indent>\n• <indent=3%>耐力低</indent>"
+  ],
+  "unit_spm_droppod_stormbolter_name": [
+   "914db1bc",
+   "爆矢炮空降舱"
+  ],
+  "unit_spm_eliminator_boltsniper_default_name": [
+   "574be71c",
+   "炉族磁轨步枪手"
+  ],
+  "unit_spm_eliminator_boltsniper_one_shot_name": [
+   "574be71c",
+   "炉族磁轨步枪手"
+  ],
+  "unit_spm_eradic_meltarifle_default_name": [
+   "c1f57c30",
+   "布洛基尔雷族"
+  ],
+  "unit_spm_gladiator_reaper_default_name": [
+   "28010cb3",
+   "萨吉陶尔战车(自动炮)"
+  ],
+  "unit_spm_gladiator_valiant_name": [
+   "18b6b1ee",
+   "萨吉陶尔战车(光束炮)"
+  ],
+  "unit_spm_infiltrat_boltcarbine_default_name": [
+   "f8651909",
+   "炉族打捞者"
+  ],
+  "unit_spm_intercessor_auxgrenade_name": [
+   "c9d9c1d3",
+   "炉族战士"
+  ],
+  "unit_spm_intercessor_boltrifle_default_name": [
+   "c9d9c1d3",
+   "炉族战士"
+  ],
+  "unit_spm_invictor_incendium_default_name": [
+   "3b6c297d",
+   "铁裔钢匠(臂甲)"
+  ],
+  "unit_spm_invictor_twinautocannon_name": [
+   "3b6c297d",
+   "铁裔钢匠(臂甲)"
+  ],
+  "unit_spm_outrider_standard_default_name": [
+   "c65cacd0",
+   "赫恩族拓荒者"
+  ],
+  "unit_spm_phoboscptuniq_default_name": [
+   "ba954f4b",
+   "布洛基尔铁匠大师"
+  ],
+  "unit_spm_repulsorexec_lasdestroyer_name": [
+   "c55cd117",
+   "赫卡顿陆行要塞"
+  ],
+  "unit_spm_repulsorexec_plasmainci_default_name": [
+   "c55cd117",
+   "赫卡顿陆行要塞"
+  ],
+  "unit_spm_termcptuniq_assaultcannon_name": [
+   "558655fc",
+   "艾因希尔冠军"
+  ],
+  "unit_spm_termcptuniq_default_name": [
+   "558655fc",
+   "艾因希尔冠军"
+  ],
+  "unit_spm_termcptuniq_hammer_name": [
+   "558655fc",
+   "艾因希尔冠军"
+  ],
+  "unit_spm_terminator_stormbolter_default_name": [
+   "13b250b3",
+   "艾因希尔炉卫"
+  ],
+  "upg_spm_asintercessorsgt_hmrplasma_description": [
+   "2fb7b8a9",
+   "• <indent=3%>替换一个成员的武器</indent>\n• <indent=3%>对重装甲单位效果佳</indent>\n\n获得能力：\n• <indent=3%><b>过充等离子</b></indent>"
+  ],
+  "upg_spm_asintjumppack_chainswd_description": [
+   "051a68e0",
+   "• <indent=3%>升级单位装备</indent>\n• <indent=3%>提升最大生命值</indent>\n\n获得能力：\n• <indent=3%><b>跳跃背包</b></indent>"
+  ],
+  "upg_spm_asintjumppacksgt_hmrplasma_description": [
+   "2fb7b8a9",
+   "• <indent=3%>替换一个成员的武器</indent>\n• <indent=3%>对重装甲单位效果佳</indent>\n\n获得能力：\n• <indent=3%><b>过充等离子</b></indent>"
+  ],
+  "upg_spm_chflibruniq_smite_ability_name": [
+   "28e783d5",
+   "先祖之怒"
+  ],
+  "upg_spm_chflibruniq_smite_lightning_swap_description": [
+   "3878d357",
+   "将<b>先祖之怒</b>能力升级为<b>先祖之怒：闪电</b>。扩大效果范围。"
+  ],
+  "upg_spm_dreadnoughtrdm_fragstormgrenadelauncher_name": [
+   "0b28a76d",
+   "榴弹发射器"
+  ],
+  "upg_spm_dreadnoughtrdm_onsgatling_description": [
+   "2a5cc489",
+   "• <indent=3%>对步兵效果佳</indent>\n• <indent=3%>无视掩体和驻防地</indent>\n\n获得能力：\n• <indent=3%><b>榴弹发射器</b></indent>"
+  ],
+  "upg_spm_dreadnoughtrdm_plasmainci_description": [
+   "3efd80d2",
+   "• <indent=3%>对重装甲单位效果佳</indent>\n• <indent=3%>对载具效果佳</indent>\n\n获得能力：\n• <indent=3%><b>离子过充</b></indent>"
+  ],
+  "upg_spm_infiltrat_cp_description": [
+   "cfd9ce1d",
+   "提升矿产获得量。"
+  ],
+  "upg_spm_infiltrat_cp_name": [
+   "0db850be",
+   "炉族打捞者通讯网络"
+  ],
+  "upg_spm_intercessorsgt_hmrplasma_description": [
+   "2fb7b8a9",
+   "• <indent=3%>替换一个成员的武器</indent>\n• <indent=3%>对重装甲单位效果佳</indent>\n\n获得能力：\n• <indent=3%><b>过充等离子</b></indent>"
+  ],
+  "upg_spm_invictor_fragstormgrenadelauncher_name": [
+   "0b28a76d",
+   "榴弹发射器"
+  ],
+  "upg_spm_listeningpost_name": [
+   "58a6a62d",
+   "勘探标记 I"
+  ],
+  "upg_spm_listeningpost_upgrade1_name": [
+   "1112b884",
+   "勘探标记 II"
+  ],
+  "upg_spm_listeningpost_upgrade2_name": [
+   "227af60b",
+   "勘探标记 III"
+  ],
+  "upg_spm_phoboscptuniq_strategist_description": [
+   "1efddf76",
+   "提升矿产获得量和所有单位造成的所有伤害。"
+  ],
+  "upg_spm_phoboscptuniq_weapon_default_description": [
+   "a52d3748",
+   "• <indent=3%>对步兵效果佳</indent>\n• <indent=3%>射程长</indent>\n\n获得能力：\n• <indent=3%><b>重力射击</b></indent>"
+  ],
+  "upg_spm_phoboscptuniq_weapon_plasma_description": [
+   "c77a92d2",
+   "• <indent=3%>对载具效果佳</indent>\n• <indent=3%>提升移动速度</indent>\n\n获得能力：\n• <indent=3%><b>等离子转换：过充</b></indent>"
+  ],
+  "upg_spm_powergenerator1_name": [
+   "652ca782",
+   "地核发电机"
+  ],
+  "upg_spm_powergenerator2_name": [
+   "652ca782",
+   "地核发电机"
+  ],
+  "upg_spm_powergenerator3_name": [
+   "652ca782",
+   "地核发电机"
+  ],
+  "upg_spm_production1_upgrade1_description": [
+   "1c843036",
+   "解锁炉族磁轨步枪手、铁裔钢匠(臂甲)和额外研究。"
+  ],
+  "upg_spm_production2_upgrade1_description": [
+   "3a0d21bb",
+   "解锁萨吉陶尔战车(自动炮)、赫卡顿陆行要塞和额外研究。"
+  ],
+  "upg_spm_production3_upgrade1_description": [
+   "7a3a1da3",
+   "解锁艾因希尔炉卫、铁裔钢匠(枪械)和额外研究。"
+  ],
+  "upg_spm_repulsorexec_fragstormgrenadelauncher_name": [
+   "0b28a76d",
+   "榴弹发射器"
+  ],
+  "upg_spm_repulsorexec_plasmainci_description": [
+   "c7a77455",
+   "• <indent=3%>对装甲单位效果佳</indent>\n• <indent=3%>造成范围伤害</indent>\n\n获得能力：\n• <indent=3%><b>离子过充</b></indent>"
+  ],
+  "upg_spm_repulsorexec_plasmainci_overcharge_name": [
+   "9dee9188",
+   "离子过充"
+  ],
+  "upg_spm_termcptuniq_weapon_default_name": [
+   "a6336d0d",
+   "爆矢炮/能量剑"
+  ]
+ }
+}

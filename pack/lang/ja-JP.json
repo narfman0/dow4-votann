@@ -1,0 +1,803 @@
+{
+ "_comment": "Translation into ja-JP, made by machine; corrections are welcome. See docs/pack-authoring.md of dow4-factions, \"Other languages\".",
+ "own": {
+  "Leagues of Votann": "リーグ・オヴ・ヴォータン",
+  "High Kâhl": "ハイカール",
+  "Lord of a whole Kindred, axe in hand and shielded by the ancestors' craft.": "一つの氏族を統べる長。斧を手に、先祖の技に守られて戦う",
+  "Einhyr Champion": "エインヒュル・チャンピオン",
+  "Hearthguard veteran in the heaviest exo-armour, first through the breach.": "最も重いエクソアーマーをまとい、真っ先に突破口へ踏み込むハースガードの古参兵",
+  "Grimnyr": "グリムニュル",
+  "Living Ancestor who speaks with the Votann and bends the storm.": "ヴォータンと語らい、嵐を操る生ける先祖",
+  "Brôkhyr Iron-master": "ブロッキュル・アイアンマスター",
+  "Guild smith who sees every weak point.": "あらゆる弱点を見抜くギルドの鍛冶師",
+  "Hernkyn Trailmaster": "ヘルンキン・トレイルマスター",
+  "Leads the Pioneers from the saddle of a magna-coil trike.": "マグナコイル・トライクの鞍上からパイオニアを率いる",
+  "Yield": "収益",
+  "A Kindred fights for what the ground holds. Every point taken and every post kept is entered in the ledger.": "氏族は大地に眠るもののために戦う。奪った地点も守り抜いた拠点も、すべて帳簿に記される",
+  "Short-Range Infantry": "近距離歩兵",
+  "• <indent=3%>Effective at short range</indent>\n• <indent=3%>Burns whole squads</indent>\n• <indent=3%>Good versus infantry</indent>": "• <indent=3%>近距離を得意とする</indent>\n• <indent=3%>分隊をまとめて焼き払う</indent>\n• <indent=3%>歩兵に有効</indent>",
+  "Gravitic Grenades": "グラヴィティック・グレネード",
+  "Weak Point Found": "弱点発見",
+  "Redeployment Time": "再配置時間",
+  "Kindred Lord": "氏族の長",
+  "• <indent=3%>Good versus heavy armour</indent>\n• <indent=3%>Good versus vehicles</indent>\n\nGrants ability:\n• <indent=3%><b>Volkanite Overcharge</b></indent>": "• <indent=3%>ヘヴィアーマーに有効</indent>\n• <indent=3%>ビークルに有効</indent>\n\nアビリティを付与：\n• <indent=3%><b>ヴォルカナイト・オーバーチャージ</b></indent>",
+  "Judged Wanting": "失格の裁き",
+  "Enemies in range take more damage for a duration. Several squads with it count once.": "一定時間、範囲内の敵の被ダメージが増加する。複数の分隊がいても効果は重複しない",
+  "Stimm Surge": "スティムの高揚",
+  "Deals more damage and takes less damage for a duration.": "一定時間、与ダメージが増加し、被ダメージが減少する",
+  "Shattering Blows": "粉砕の連打",
+  "Enemies nearby take damage over time and lose Armour. Several squads with it count once.": "周囲の敵は継続ダメージを受け、アーマーが減少する。複数の分隊がいても効果は重複しない",
+  "Steady Aim": "精密照準",
+  "Deals more damage and pierces armour better for a duration.": "一定時間、与ダメージとアーマー貫通が増加する",
+  "Braced Fire": "据え撃ち",
+  "Fires faster and pierces armour better for a duration. Moves much slower meanwhile.": "一定時間、連射速度とアーマー貫通が増加する。効果中は移動速度が大幅に下がる",
+  "Teleport Strike": "テレポート・ストライク",
+  "Vanish and appear at target location in range. An attached Commander stays behind.": "姿を消し、範囲内の指定位置に現れる。合流中の司令官はその場に残る",
+  "Pan-spectral Scanner": "汎スペクトルスキャナー",
+  "Reveals enemies with Stealth in range.": "範囲内のステルス状態の敵を暴く",
+  "Redline": "限界駆動",
+  "Greatly increases attack speed for a duration. Takes more damage meanwhile.": "一定時間、攻撃速度が大幅に上がる。効果中は被ダメージが増加する",
+  "Breaching Charge": "突破突撃",
+  "Charge towards target location, dealing damage to enemies hit and knocking them down.": "指定位置に突撃し、当たった敵にダメージを与えてノックダウンさせる",
+  "Hit and Run": "一撃離脱",
+  "Moves much faster and takes less damage for a duration.": "一定時間、移動速度が大幅に上がり、被ダメージが減少する",
+  "Rolling Bastion": "動く砦",
+  "Kin nearby take less damage. Several vehicles with it count once.": "周囲のキンの被ダメージが減少する。複数のビークルがいても効果は重複しない",
+  "High Kâhl's Example": "ハイカールの模範",
+  "Kin nearby deal more damage and take less damage.": "周囲のキンの与ダメージが増加し、被ダメージが減少する",
+  "Field Repair": "野戦修理",
+  "Restore HP to target vehicle or structure over time. Faster the longer it takes. Not while in melee. Not while he has joined a squad.": "対象のビークルまたは建造物のHPを時間経過とともに回復する。続けるほど回復が速くなる。近接戦闘中と、分隊に合流している間は使用できない",
+  "Forge-tuned Guns": "炉で調律された銃",
+  "Units in range attack faster for a duration.": "一定時間、範囲内のユニットの攻撃速度が上がる",
+  "Increases all damage dealt by the Commander and attached unit.": "司令官と合流ユニットのすべての与ダメージが増加する",
+  "Increases damage dealt by units in range for a duration.": "一定時間、範囲内のユニットの与ダメージが増加する",
+  "Increases damage dealt by the Commander.": "司令官の与ダメージが増加する",
+  "Ironkin Repairs": "アイアンキンの修理",
+  "Salvage Rights": "回収権",
+  "Ancestral Wrath: Lightning": "先祖の憤怒：稲妻",
+  "Fast Skimmers": "高速スキマー",
+  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Very high mobility</indent>\n• <indent=3%>Reveals hidden enemies</indent>": "• <indent=3%>歩兵に有効</indent>\n• <indent=3%>機動力が非常に高い</indent>\n• <indent=3%>隠れた敵を暴く</indent>",
+  "• <indent=3%>Excels in melee</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Shatters enemy armour</indent>": "• <indent=3%>近接攻撃をきわめて得意とする</indent>\n• <indent=3%>すべての対象に有効</indent>\n• <indent=3%>敵のアーマーを打ち砕く</indent>",
+  "• <indent=3%>Effective in melee</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Can be traded for Salvagers</indent>": "• <indent=3%>近接攻撃を得意とする</indent>\n• <indent=3%>歩兵に有効</indent>\n• <indent=3%>サルヴェイジャーに交換可能</indent>",
+  "• <indent=3%>Trades the unit for Salvagers</indent>\n• <indent=3%>Increases maximum HP</indent>\n\nGrants ability:\n• <indent=3%><b>Jump Packs</b></indent>": "• <indent=3%>ユニットがサルヴェイジャーに入れ替わる</indent>\n• <indent=3%>最大HPが増加する</indent>\n\nアビリティを付与：\n• <indent=3%><b>ジャンプパック</b></indent>",
+  "• <indent=3%>High-damage marksman</indent>\n• <indent=3%>Effective at range</indent>\n• <indent=3%>Repairs vehicles</indent>": "• <indent=3%>高火力の狙撃手</indent>\n• <indent=3%>遠隔攻撃を得意とする</indent>\n• <indent=3%>ビークルを修理する</indent>",
+  "Grenade Launchers": "グレネードランチャー",
+  "Swift Hearthguard Muster": "ハースガード迅速召集",
+  "Volkanite Overcharge": "ヴォルカナイト・オーバーチャージ",
+  "Guild Foresight": "ギルドの先見",
+  "Overcharged Plasma": "オーバーチャージ・プラズマ",
+  "Iron-master's Crew": "アイアンマスターの作業班",
+  "Ion Overcharge": "イオン・オーバーチャージ",
+  "Skyfire Missile Pod": "スカイファイア・ミサイルポッド",
+  "Champion's Oathguard": "チャンピオンの誓約衛士",
+  "Oathguard: Unyielding": "誓約衛士：不屈",
+  "Mining Charge": "採掘爆薬",
+  "Graviton Shot": "グラヴィトン弾",
+  "Autoch-pattern Combi-gun": "オートック型コンビガン",
+  "Beserk Leader: Cutter and Plasma Pistol": "リーダー：カッター/プラズマピストル",
+  "Theyn: Knife and Plasma Pistol": "テイン：ナイフ/プラズマピストル",
+  "Leader: Ion Carbine": "リーダー：イオンカービン",
+  "Improved Graviton Shot": "グラヴィトン弾（強化）",
+  "Plasma Conversion: Overcharge": "プラズマ転換：オーバーチャージ",
+  "Too Stubborn to Fall": "倒れるには頑固すぎる",
+  "Ancestral Ward Stave": "先祖の護りの杖",
+  "Theyn: Plasma Axe": "テイン：プラズマアックス",
+  "Ward: Ancestors' Fury": "護り：先祖の怒り",
+  "Trailmaster's Crew": "トレイルマスターの一行",
+  "Dust in Their Eyes": "目くらましの砂塵",
+  "Ion Blasters": "イオンブラスター",
+  "Graviton Rifle": "グラヴィトンライフル",
+  "Emergency Teleport Crest": "緊急テレポートクレスト",
+  "Grimnyr's Ward": "グリムニュルの護り",
+  "Medipack": "メディパック",
+  "Bolt Shotgun": "ボルトショットガン",
+  "Plasma Conversion": "プラズマ転換",
+  "Theyn: Concussion Gauntlet": "テイン：コンカッションガントレット",
+  "Tracer Graviton Rifle": "曳光グラヴィトンライフル",
+  "Hold the Trail": "道の死守",
+  "Outrun and Outgun": "速さと火力で圧倒",
+  "Mass Driver Stance": "マスドライバーの構え",
+  "Beserk Leader: Concussion Maul and Plasma Pistol": "リーダー：コンカッションモール/プラズマピストル",
+  "Theyn: Concussion Gauntlet and Plasma Pistol": "テイン：コンカッションガントレット/プラズマピストル",
+  "Theyn: Plasma Axe and Plasma Pistol": "テイン：プラズマアックス/プラズマピストル",
+  "Exemplar of the Einhyr": "エインヒュルの模範",
+  "Darkstar Axe": "ダークスターアックス",
+  "Hotter Forge Fuel": "高熱の炉燃料",
+  "Weight of Grudges": "怨恨の重み",
+  "Beserk Leader: Plasma Axe and Hand Flamer": "リーダー：プラズマアックス/ハンドフレイマー",
+  "Theyn: Plasma Axe and Hand Flamer": "テイン：プラズマアックス/ハンドフレイマー",
+  "Coil Overdrive": "コイル・オーバードライブ",
+  "Ancestral Wrath": "先祖の憤怒",
+  "Rotary Cannon": "ロータリーキャノン",
+  "Heavy Volkanite Disintegrator": "ヘヴィ・ヴォルカナイト・ディスインテグレイター",
+  "Rapid-fire Bolters": "速射ボルター",
+  "Heavy Magna-rail Cannon": "ヘヴィ・マグナレールキャノン",
+  "Weavefield Crest": "ウィーヴフィールド・クレスト",
+  "Weight of Vengeance": "復讐の重み",
+  "Mass Hammer and Shield": "マスハンマー/シールド",
+  "Einhyr Grit": "エインヒュルの気骨",
+  "Close the Claim": "権利の確定",
+  "Beserk Leader: Concussion Maul and Bolt Pistol": "リーダー：コンカッションモール/ボルトピストル",
+  "Beserk Leader: Plasma Axe and Bolt Pistol": "リーダー：プラズマアックス/ボルトピストル",
+  "Theyn: Concussion Gauntlet and Bolt Pistol": "テイン：コンカッションガントレット/ボルトピストル",
+  "Theyn: Plasma Axe and Bolt Pistol": "テイン：プラズマアックス/ボルトピストル",
+  "Exo-armour Grenade Launcher": "エクソアーマー・グレネードランチャー",
+  "Twin Beamer Mount": "ツイン・ビーマー砲架",
+  "Braced Stance": "不動の構え",
+  "Jump Packs": "ジャンプパック",
+  "Grudge Kept": "忘れぬ怨恨",
+  "Blasters": "ブラスター",
+  "Magna-coil Autocannon": "マグナコイル・オートキャノン",
+  "Prospect Marker Reinforcement": "探鉱標識の増強",
+  "Cyclic Ion Cannon": "サイクリック・イオンキャノン",
+  "Forge Flamer Mount": "フォージフレイマー砲架",
+  "Bulwark Plating I": "防塁の装甲 I",
+  "Bulwark Plating II": "防塁の装甲 II",
+  "Hardened Markers I": "標識の強化 I",
+  "Hardened Markers II": "標識の強化 II",
+  "Hardened Markers III": "標識の強化 III",
+  "Veteran Crews": "ベテラン乗員",
+  "Rail Rifle Reinforcements": "レールライフル増援部隊",
+  "Hearthguard by Teleport Crest": "テレポートクレストのハースガード",
+  "Storm of the Fane": "聖堂の嵐",
+  "Call the Salvagers": "サルヴェイジャー召喚",
+  "Ancestral Wrath: Stunning": "先祖の憤怒：気絶付与",
+  "Heavy Graviton Blast Cannons": "ヘヴィ・グラヴィトン・ブラストキャノン",
+  "Missile Launcher": "ミサイルランチャー",
+  "Prospect Marker Upgrade I": "探鉱標識のアップグレード I",
+  "Prospect Marker Upgrade II": "探鉱標識のアップグレード II",
+  "Deep Foundations": "深き礎",
+  "Void Armour I": "ヴォイドアーマー I",
+  "Void Armour II": "ヴォイドアーマー II",
+  "Void Armour III": "ヴォイドアーマー III",
+  "Pioneers' Momentum": "パイオニアの勢い",
+  "Eye of the Ancestors": "先祖の眼",
+  "Weavefield Shroud": "ウィーヴフィールドの帳",
+  "Brôkhyr-tuned Arms": "ブロッキュル調律の兵装",
+  "Brôkhyr-tuned Arms II": "ブロッキュル調律の兵装 II",
+  "Brôkhyr-tuned Arms III": "ブロッキュル調律の兵装 III",
+  "Einhyr Drill": "エインヒュルの教練",
+  "Prospect Armour": "探鉱隊の装甲",
+  "Rapid Muster": "急速召集",
+  "Trail Kinship": "旅路の絆",
+  "Mining Laser from Orbit": "軌道上からの採掘レーザー",
+  "Pioneer Reinforcements": "パイオニア増援部隊",
+  "Grounding Field": "接地フィールド",
+  "Spectral Scan": "スペクトルスキャン",
+  "Muster Hall Upgrade": "召集の間のアップグレード",
+  "Brôkhyr Forge Upgrade": "ブロッキュルの鍛造所のアップグレード",
+  "Einhyr Armoury Upgrade": "エインヒュルの武器庫のアップグレード",
+  "Volkanite Disintegrator": "ヴォルカナイト・ディスインテグレイター",
+  "Wider Crest Array": "クレストアレイの拡大",
+  "Prospect Barrage": "探鉱弾幕",
+  "Seismic Survey": "地震探査",
+  "Coil Surge": "コイルの奔流",
+  "Magna-rail Rifle": "マグナレールライフル",
+  "Teleport Crest": "テレポートクレスト",
+  "Sagitaur (Beamer)": "サギタウル（ビーマー）",
+  "Fortify": "防備固め",
+  "Forge Flamer": "フォージフレイマー",
+  "Reinforced Drop Pods": "ドロップポッドの強化",
+  "Weavefield Cloaks": "ウィーヴフィールド・クローク",
+  "Names in the Ledger": "帳簿に記されし名",
+  "Ironkin Fortitude": "アイアンキンの不屈",
+  "Sagitaur (Autocannon)": "サギタウル（オートキャノン）",
+  "Interface Echo": "インターフェイス・エコー",
+  "Armed Drop Pods": "ドロップポッドの武装化",
+  "Layered Hull I": "多層車体 I",
+  "Layered Hull II": "多層車体 II",
+  "Ancestors' Reckoning": "先祖の清算",
+  "Fire on the Advance": "前進射撃",
+  "Void Shields": "ヴォイドシールド",
+  "Hardened Plate": "装甲の硬化",
+  "Salvager Plate II": "サルヴェイジャーの装甲 II",
+  "Ironkin Chassis I": "アイアンキンの車台 I",
+  "Ironkin Chassis II": "アイアンキンの車台 II",
+  "Ironkin Steeljack (Guns)": "アイアンキン・スティールジャック（銃）",
+  "Generator Output I": "発電機の出力 I",
+  "Generator Output II": "発電機の出力 II",
+  "Generator Output III": "発電機の出力 III",
+  "Expanded Reserves": "予備戦力の拡張",
+  "Cthonian Beserks (Axes)": "クトニアン・ベルセルク（アックス）",
+  "Hearthkyn Salvagers (Jump Packs)": "ハースキン・サルヴェイジャー（ジャンプ）",
+  "Fane of the Ancestors": "先祖の聖堂",
+  "Core Generator": "コア発電機",
+  "Kindred's Command": "氏族の号令",
+  "Swift Claim": "迅速確保",
+  "Swift Claim II": "迅速確保 II",
+  "Rich Seam I": "豊かな鉱脈 I",
+  "Rich Seam II": "豊かな鉱脈 II",
+  "Rich Seam III": "豊かな鉱脈 III",
+  "Rapid Reserves": "急速予備戦力",
+  "Hekaton Land Fortress": "ヘカトン・ランドフォートレス",
+  "Prospect Marker": "探鉱標識",
+  "Hearthkyn Warriors": "ハースキン・ウォリアー",
+  "Teleport Crest Array": "テレポートクレスト・アレイ",
+  "Cthonian Beserks (Gauntlets)": "クトニアン・ベルセルク（ガントレット）",
+  "Hearthkyn Rail Rifles": "ハースキン・レールライフル",
+  "Einhyr Hearthguard": "エインヒュル・ハースガード",
+  "Hearthkyn Muster Hall": "ハースキンの召集の間",
+  "Brôkhyr Forge": "ブロッキュルの鍛造所",
+  "Einhyr Armoury": "エインヒュルの武器庫",
+  "Sentry Gun": "セントリーガン",
+  "Bulwark Emplacement": "防塁砲座",
+  "Lead from the Front": "陣頭指揮",
+  "Long Grudges": "長き怨恨",
+  "Hearthkyn Salvagers": "ハースキン・サルヴェイジャー",
+  "Hearthkyn Warriors (Blasters)": "ハースキン・ウォリアー（ブラスター）",
+  "Hernkyn Pioneers": "ヘルンキン・パイオニア",
+  "Ironkin Steeljack (Gauntlets)": "アイアンキン・スティールジャック（拳）",
+  "Seam Tap": "鉱脈採掘機",
+  "Theyns": "テイン",
+  "Bolt Cannon Drop Capsule": "ボルトキャノン・ドロップカプセル",
+  "Brôkhyr Thunderkyn": "ブロッキュル・サンダーキン",
+  "Hearthhold": "ハースホールド",
+  "Forge Ember": "炉の残り火",
+  "Deep Teal": "深き青緑",
+  "Red Seam": "赤き鉱脈",
+  "Void Black": "虚空の黒",
+  "Frost Vein": "霜の鉱脈",
+  "Old Copper": "古き銅",
+  "Moss Slate": "苔むす粘板岩",
+  "Sulphur": "硫黄",
+  "Hearthkyn": "ハースキン",
+  "Hearthkyn Blaster": "ハースキン（ブラスター）",
+  "Salvager": "サルヴェイジャー",
+  "Hearthkyn Rail": "ハースキン（レール）",
+  "Salvager Jump": "サルヴェイジャー（ジャンプ）",
+  "Beserk": "ベルセルク",
+  "Beserk Gauntlet": "ベルセルク（ガントレット）",
+  "Thunderkyn": "サンダーキン",
+  "Hearthguard": "ハースガード",
+  "Pioneer": "パイオニア",
+  "Steeljack": "スティールジャック",
+  "Steeljack Gauntlet": "スティールジャック（ガントレット）",
+  "Sagitaur": "サギタウル",
+  "Sagitaur Beamer": "サギタウル（ビーマー）",
+  "Hekaton": "ヘカトン",
+  "High Kahl": "ハイカール",
+  "Iron Master": "アイアンマスター",
+  "Trailmaster": "トレイルマスター",
+  "Headquarters": "本拠地",
+  "Barracks": "兵舎",
+  "Machine Shrine": "機械の祭殿",
+  "Hall": "広間",
+  "Librarium": "司書館",
+  "Teleporter": "テレポーター",
+  "Listening Post": "監視哨",
+  "Generator": "発電機",
+  "Powernode": "電力ノード",
+  "Turret": "タレット",
+  "Bunker": "バンカー",
+  "Hearthguard Hesyr": "ハースガード・ヘシュル",
+  "Hearthguard Heavy": "ハースガード（ヘヴィ）",
+  "Theyn": "テイン",
+  "Listening Post 2": "監視哨2",
+  "Listening Post 3": "監視哨3",
+  "Einhyr Champion Axe": "エインヒュル・チャンピオン（アックス）",
+  "Einhyr Champion Hammer": "エインヒュル・チャンピオン（ハンマー）",
+  "Theyn Gauntlet": "テイン（ガントレット）",
+  "Salvager Jump Gauntlet": "サルヴェイジャー（ジャンプ、ガントレット）",
+  "Hearthkyn Missile": "ハースキン（ミサイル）",
+  "Hearthkyn Rapid": "ハースキン（速射）",
+  "Hearthkyn Ion": "ハースキン（イオン）",
+  "Beserk Maul": "ベルセルク（モール）",
+  "Thunderkyn Heavy": "サンダーキン（ヘヴィ）",
+  "Steeljack Disintegrator": "スティールジャック（分解砲）",
+  "Hekaton Rail": "ヘカトン（レール）"
+ },
+ "borrowed": {
+  "bdg_spm_droppod_stormbolter_s1_description": [
+   "8e8a0ea7",
+   "• <indent=3%>ボルトキャノン装備</indent>\n• <indent=3%>歩兵に有効</indent>\n• <indent=3%>耐久力が低い</indent>"
+  ],
+  "bdg_spm_droppod_stormbolter_s1_name": [
+   "914db1bc",
+   "ボルトキャノン・ドロップカプセル"
+  ],
+  "bdg_spm_hq_s1_name": [
+   "1c21ab55",
+   "ハースホールド"
+  ],
+  "bdg_spm_listeningpost_s1_name": [
+   "58a6a62d",
+   "探鉱標識 I"
+  ],
+  "bdg_spm_listeningpost_s2_description": [
+   "a4a1ec1a",
+   "• <indent=3%>物資を獲得できる</indent>\n• <indent=3%>敵に制圧されない</indent>\n• <indent=3%>ツイン・ボルトキャノン装備</indent>"
+  ],
+  "bdg_spm_listeningpost_s2_name": [
+   "1112b884",
+   "探鉱標識 II"
+  ],
+  "bdg_spm_listeningpost_s3_description": [
+   "f058b0fc",
+   "• <indent=3%>物資を獲得できる</indent>\n• <indent=3%>敵に制圧されない</indent>\n• <indent=3%>ツイン・ビーマー装備</indent>"
+  ],
+  "bdg_spm_listeningpost_s3_name": [
+   "227af60b",
+   "探鉱標識 III"
+  ],
+  "bdg_spm_powergenerator_s1_name": [
+   "652ca782",
+   "コア発電機"
+  ],
+  "bdg_spm_production1_s1_name": [
+   "4aed0ff9",
+   "ハースキンの召集の間"
+  ],
+  "bdg_spm_production1_s2_name": [
+   "4aed0ff9",
+   "ハースキンの召集の間"
+  ],
+  "bdg_spm_production2_s1_name": [
+   "71d6af95",
+   "ブロッキュルの鍛造所"
+  ],
+  "bdg_spm_production2_s2_name": [
+   "71d6af95",
+   "ブロッキュルの鍛造所"
+  ],
+  "bdg_spm_production3_s1_name": [
+   "95f50112",
+   "エインヒュルの武器庫"
+  ],
+  "bdg_spm_production3_s2_name": [
+   "95f50112",
+   "エインヒュルの武器庫"
+  ],
+  "bdg_spm_redeployment_s1_name": [
+   "d39d7480",
+   "テレポートクレスト・アレイ"
+  ],
+  "bdg_spm_researchcenter_s1_name": [
+   "3acece92",
+   "先祖の聖堂"
+  ],
+  "bdg_spm_turretlarge_base_s1_name": [
+   "77d112e8",
+   "防塁砲座"
+  ],
+  "bdg_spm_turretlarge_heavyflamer_s1_name": [
+   "77d112e8",
+   "防塁砲座"
+  ],
+  "bdg_spm_turretsmall_base_s1_name": [
+   "1685c766",
+   "セントリーガン"
+  ],
+  "bdg_spm_turretsmall_twinlastalon_s1_name": [
+   "1685c766",
+   "セントリーガン"
+  ],
+  "condition_override_spm_has_advanced_production3_description": [
+   "6fac2d01",
+   "アップグレード済みの以下の建造物が必要：エインヒュルの武器庫"
+  ],
+  "rec_spm_build_production1": [
+   "9ac09004",
+   "ハースキンの召集の間を建設する"
+  ],
+  "rec_spm_build_production2": [
+   "54f2245f",
+   "ブロッキュルの鍛造所を建設する"
+  ],
+  "rec_spm_build_production3": [
+   "ad48a2aa",
+   "エインヒュルの武器庫を建設する"
+  ],
+  "rec_spm_build_production3_plain": [
+   "36260278",
+   "建設して氏族の精鋭を生産可能にする"
+  ],
+  "rec_spm_build_redeployment": [
+   "5d099a13",
+   "テレポートクレスト・アレイを建設する"
+  ],
+  "rec_spm_build_researchcenter": [
+   "5337acaf",
+   "先祖の聖堂を建設する"
+  ],
+  "rec_spm_research_production1_s1": [
+   "490f6d4d",
+   "研究が利用可能：ハースキンの召集の間"
+  ],
+  "rec_spm_research_production1_s2": [
+   "490f6d4d",
+   "研究が利用可能：ハースキンの召集の間"
+  ],
+  "rec_spm_research_production2_s1": [
+   "cb16337d",
+   "研究が利用可能：ブロッキュルの鍛造所"
+  ],
+  "rec_spm_research_production2_s2": [
+   "cb16337d",
+   "研究が利用可能：ブロッキュルの鍛造所"
+  ],
+  "rec_spm_research_production3_s1": [
+   "9a12988e",
+   "研究が利用可能：エインヒュルの武器庫"
+  ],
+  "rec_spm_research_production3_s2": [
+   "9a12988e",
+   "研究が利用可能：エインヒュルの武器庫"
+  ],
+  "rec_spm_research_researchcenter": [
+   "77c4723f",
+   "研究が利用可能：先祖の聖堂"
+  ],
+  "rec_spm_upgrade_production1": [
+   "0315db1b",
+   "アップグレードが利用可能：ハースキンの召集の間"
+  ],
+  "rec_spm_upgrade_production2": [
+   "0092a5ab",
+   "アップグレードが利用可能：ブロッキュルの鍛造所"
+  ],
+  "rec_spm_upgrade_production3": [
+   "80310598",
+   "アップグレードが利用可能：エインヒュルの武器庫"
+  ],
+  "res_spm_advancedprod_damage_1_description": [
+   "5630374f",
+   "エインヒュルの武器庫が生産したユニットの与ダメージが増加する"
+  ],
+  "res_spm_outrider_meleedamage_1_description": [
+   "2407a140",
+   "ヘルンキン・パイオニアの近接攻撃の与ダメージが増加する"
+  ],
+  "res_spm_production2_productionspeed_terminator_description": [
+   "eb244aa5",
+   "エインヒュル・ハースガードの生産時間と、予備戦力での生産時間が大幅に短縮される"
+  ],
+  "res_spm_production3_xp_buff_1_description": [
+   "5d87918c",
+   "エインヒュルの武器庫が生産したユニットの獲得経験値が増加する"
+  ],
+  "res_spm_productionspeed_prod1_description": [
+   "e0242d1f",
+   "ハースキンの召集の間が生産するユニットの生産時間が短縮される"
+  ],
+  "res_spm_redeployment_slots_1_description": [
+   "9c0b508f",
+   "テレポートクレスト・アレイの最大容量が増加する"
+  ],
+  "res_spm_reservespeed_skipmarker_1_description": [
+   "595e16d9",
+   "予備戦力とテレポートクレスト・アレイから出るユニットの配置時間が短縮される\n\nハースホールドの範囲外に建てる建造物の追加配置時間がなくなる"
+  ],
+  "res_spm_startingunits_armor_1_description": [
+   "7a562fa5",
+   "以下のユニットのアーマーが強化される\n• <indent=3%>ハースキン・サルヴェイジャー</indent>\n• <indent=3%>ハースキン・ウォリアー</indent>"
+  ],
+  "res_spm_tank_invulsave_1_description": [
+   "f864277a",
+   "以下のユニットの無敵セーヴ率が上がる\n• <indent=3%>アイアンキン・スティールジャック（銃）</indent>\n• <indent=3%>サギタウル</indent>\n• <indent=3%>ヘカトン・ランドフォートレス</indent>"
+  ],
+  "res_spm_vanguard_armor_1_description": [
+   "e1fd993c",
+   "以下のユニットの最大HPが強化される\n• <indent=3%>ハースキン・サルヴェイジャー</indent>\n• <indent=3%>ハースキン・レールライフル</indent>\n• <indent=3%>アイアンキン・スティールジャック（拳）</indent>"
+  ],
+  "res_spm_vehicle_listeningpost_toughness_1_description": [
+   "2300d488",
+   "探鉱標識とビークルの最大HPが増加する"
+  ],
+  "res_spm_veterancy_common_1_description": [
+   "5cba0757",
+   "ハースキンの召集の間とエインヒュルの武器庫が生産する全ユニットが、ベテラン度1で登場する\n\n以下には適用されない\n• <indent=3%>アイアンキン・スティールジャック（銃）</indent>"
+  ],
+  "res_spm_veterancy_production2_1_description": [
+   "ba36b189",
+   "ブロッキュルの鍛造所が生産する全ユニットが、ベテラン度1で登場する"
+  ],
+  "res_spm_walker_toughness_1_description": [
+   "11a3091a",
+   "以下のユニットの最大HPが強化される\n• <indent=3%>アイアンキン・スティールジャック（拳）</indent>\n• <indent=3%>アイアンキン・スティールジャック（銃）</indent>"
+  ],
+  "tooltip_abi_spm_asintercessor_rocketjump_title": [
+   "9f7e09df",
+   "ジャンプパック"
+  ],
+  "tooltip_abi_spm_asintercessorsgt_plasma_overcharge_title": [
+   "952a5d2d",
+   "オーバーチャージ・プラズマ"
+  ],
+  "tooltip_abi_spm_asintercessorsgt_plasma_supercharge_title": [
+   "952a5d2d",
+   "オーバーチャージ・プラズマ"
+  ],
+  "tooltip_abi_spm_chflibruniq_smite_title": [
+   "28e783d5",
+   "先祖の憤怒"
+  ],
+  "tooltip_abi_spm_dreadnought_fragstorm_attack_title": [
+   "0b28a76d",
+   "グレネードランチャー"
+  ],
+  "tooltip_abi_spm_dreadnoughtrdm_macroplasma_overcharge_title": [
+   "9dee9188",
+   "イオン・オーバーチャージ"
+  ],
+  "tooltip_abi_spm_infiltrat_cp_buff_content": [
+   "cfd9ce1d",
+   "収益の獲得量が増加する"
+  ],
+  "tooltip_abi_spm_infiltrat_cp_buff_title": [
+   "0db850be",
+   "ハースキン・サルヴェイジャー通信装置"
+  ],
+  "tooltip_abi_spm_intercessorsgt_plasma_overcharge_title": [
+   "952a5d2d",
+   "オーバーチャージ・プラズマ"
+  ],
+  "tooltip_abi_spm_invictor_fragstorm_attack_title": [
+   "0b28a76d",
+   "グレネードランチャー"
+  ],
+  "tooltip_abi_spm_lion_passive_content": [
+   "f6a9d728",
+   "キンの全ユニットの与ダメージが増加し、被ダメージが減少する"
+  ],
+  "tooltip_abi_spm_phoboscptuniq_global_offense_cp_buff_content": [
+   "1efddf76",
+   "収益の獲得量と、全ユニットのすべての与ダメージが増加する"
+  ],
+  "tooltip_abi_spm_phoboscptuniq_shot_plasma_test_title": [
+   "8b666dee",
+   "プラズマ転換：オーバーチャージ"
+  ],
+  "tooltip_abi_spm_phoboscptuniq_shot_plasma_title": [
+   "8b666dee",
+   "プラズマ転換：オーバーチャージ"
+  ],
+  "tooltip_abi_spm_phoboscptuniq_snipershot_title": [
+   "e68d772d",
+   "グラヴィトン弾"
+  ],
+  "tooltip_abi_spm_repulsorexec_fragstorm_attack_title": [
+   "0b28a76d",
+   "グレネードランチャー"
+  ],
+  "tooltip_abi_spm_repulsorexec_plasmainci_overcharge_title": [
+   "9dee9188",
+   "イオン・オーバーチャージ"
+  ],
+  "tooltip_strat_spm_attack_bombingrun_content": [
+   "2d4a1a34",
+   "氏族のガンシップが指定位置を爆撃し、範囲内のすべてにダメージを与える"
+  ],
+  "tooltip_strat_spm_reinforce_terminator_content": [
+   "9942fd40",
+   "指定位置にエインヒュル・ハースガードを配置する"
+  ],
+  "tooltip_vet_spm_content": [
+   "70c66d20",
+   "ユニットは戦闘で経験値を獲得する。経験値が一定の値に達するとベテラン度が上がる\n\nベテラン度が上がるごとに、ユニットの最大HPが増加する\n\nキンのユニットは、ベテラン度が上がるごとに与ダメージも増加する"
+  ],
+  "tooltip_vet_spm_title": [
+   "25c79ee8",
+   "キンのベテラン度"
+  ],
+  "unit_spm_asintercessor_chainswd_default_name": [
+   "c4873e68",
+   "クトニアン・ベルセルク"
+  ],
+  "unit_spm_asintjumppack_jump_name": [
+   "c4873e68",
+   "クトニアン・ベルセルク"
+  ],
+  "unit_spm_bladeguard_default_name": [
+   "c4873e68",
+   "クトニアン・ベルセルク"
+  ],
+  "unit_spm_chaplainuniq_default_name": [
+   "aea7adf5",
+   "ヘルンキン・トレイルマスター"
+  ],
+  "unit_spm_chflibruniq_default_name": [
+   "831fb589",
+   "グリムニュル"
+  ],
+  "unit_spm_dreadnoughtrdm_onsgatling_default_name": [
+   "fa89671c",
+   "アイアンキン・スティールジャック（銃）"
+  ],
+  "unit_spm_dreadnoughtrdm_plasmainci_name": [
+   "fa89671c",
+   "アイアンキン・スティールジャック（銃）"
+  ],
+  "unit_spm_droppod_stormbolter_description": [
+   "8e8a0ea7",
+   "• <indent=3%>ボルトキャノン装備</indent>\n• <indent=3%>歩兵に有効</indent>\n• <indent=3%>耐久力が低い</indent>"
+  ],
+  "unit_spm_droppod_stormbolter_name": [
+   "914db1bc",
+   "ボルトキャノン・ドロップカプセル"
+  ],
+  "unit_spm_eliminator_boltsniper_default_name": [
+   "574be71c",
+   "ハースキン・レールライフル"
+  ],
+  "unit_spm_eliminator_boltsniper_one_shot_name": [
+   "574be71c",
+   "ハースキン・レールライフル"
+  ],
+  "unit_spm_eradic_meltarifle_default_name": [
+   "c1f57c30",
+   "ブロッキュル・サンダーキン"
+  ],
+  "unit_spm_gladiator_reaper_default_name": [
+   "28010cb3",
+   "サギタウル（オートキャノン）"
+  ],
+  "unit_spm_gladiator_valiant_name": [
+   "18b6b1ee",
+   "サギタウル（ビーマー）"
+  ],
+  "unit_spm_infiltrat_boltcarbine_default_name": [
+   "f8651909",
+   "ハースキン・サルヴェイジャー"
+  ],
+  "unit_spm_intercessor_auxgrenade_name": [
+   "c9d9c1d3",
+   "ハースキン・ウォリアー"
+  ],
+  "unit_spm_intercessor_boltrifle_default_name": [
+   "c9d9c1d3",
+   "ハースキン・ウォリアー"
+  ],
+  "unit_spm_invictor_incendium_default_name": [
+   "3b6c297d",
+   "アイアンキン・スティールジャック（拳）"
+  ],
+  "unit_spm_invictor_twinautocannon_name": [
+   "3b6c297d",
+   "アイアンキン・スティールジャック（拳）"
+  ],
+  "unit_spm_outrider_standard_default_name": [
+   "c65cacd0",
+   "ヘルンキン・パイオニア"
+  ],
+  "unit_spm_phoboscptuniq_default_name": [
+   "ba954f4b",
+   "ブロッキュル・アイアンマスター"
+  ],
+  "unit_spm_repulsorexec_lasdestroyer_name": [
+   "c55cd117",
+   "ヘカトン・ランドフォートレス"
+  ],
+  "unit_spm_repulsorexec_plasmainci_default_name": [
+   "c55cd117",
+   "ヘカトン・ランドフォートレス"
+  ],
+  "unit_spm_termcptuniq_assaultcannon_name": [
+   "558655fc",
+   "エインヒュル・チャンピオン"
+  ],
+  "unit_spm_termcptuniq_default_name": [
+   "558655fc",
+   "エインヒュル・チャンピオン"
+  ],
+  "unit_spm_termcptuniq_hammer_name": [
+   "558655fc",
+   "エインヒュル・チャンピオン"
+  ],
+  "unit_spm_terminator_stormbolter_default_name": [
+   "13b250b3",
+   "エインヒュル・ハースガード"
+  ],
+  "upg_spm_asintercessorsgt_hmrplasma_description": [
+   "2fb7b8a9",
+   "• <indent=3%>メンバーのうち一体の武器が交換される</indent>\n• <indent=3%>ヘヴィアーマーに有効</indent>\n\nアビリティを付与：\n• <indent=3%><b>オーバーチャージ・プラズマ</b></indent>"
+  ],
+  "upg_spm_asintjumppack_chainswd_description": [
+   "051a68e0",
+   "• <indent=3%>ユニットの装備がアップグレードされる</indent>\n• <indent=3%>最大HPが増加する</indent>\n\nアビリティを付与：\n• <indent=3%><b>ジャンプパック</b></indent>"
+  ],
+  "upg_spm_asintjumppacksgt_hmrplasma_description": [
+   "2fb7b8a9",
+   "• <indent=3%>メンバーのうち一体の武器が交換される</indent>\n• <indent=3%>ヘヴィアーマーに有効</indent>\n\nアビリティを付与：\n• <indent=3%><b>オーバーチャージ・プラズマ</b></indent>"
+  ],
+  "upg_spm_chflibruniq_smite_ability_name": [
+   "28e783d5",
+   "先祖の憤怒"
+  ],
+  "upg_spm_chflibruniq_smite_lightning_swap_description": [
+   "3878d357",
+   "アビリティ「<b>先祖の憤怒</b>」が「<b>先祖の憤怒：稲妻</b>」にアップグレードされる。効果範囲が拡大する"
+  ],
+  "upg_spm_dreadnoughtrdm_fragstormgrenadelauncher_name": [
+   "0b28a76d",
+   "グレネードランチャー"
+  ],
+  "upg_spm_dreadnoughtrdm_onsgatling_description": [
+   "2a5cc489",
+   "• <indent=3%>歩兵に有効</indent>\n• <indent=3%>遮蔽物と駐屯地を無効化する</indent>\n\nアビリティを付与：\n• <indent=3%><b>グレネードランチャー</b></indent>"
+  ],
+  "upg_spm_dreadnoughtrdm_plasmainci_description": [
+   "3efd80d2",
+   "• <indent=3%>ヘヴィアーマーに有効</indent>\n• <indent=3%>ビークルに有効</indent>\n\nアビリティを付与：\n• <indent=3%><b>イオン・オーバーチャージ</b></indent>"
+  ],
+  "upg_spm_infiltrat_cp_description": [
+   "cfd9ce1d",
+   "収益の獲得量が増加する"
+  ],
+  "upg_spm_infiltrat_cp_name": [
+   "0db850be",
+   "ハースキン・サルヴェイジャー通信装置"
+  ],
+  "upg_spm_intercessorsgt_hmrplasma_description": [
+   "2fb7b8a9",
+   "• <indent=3%>メンバーのうち一体の武器が交換される</indent>\n• <indent=3%>ヘヴィアーマーに有効</indent>\n\nアビリティを付与：\n• <indent=3%><b>オーバーチャージ・プラズマ</b></indent>"
+  ],
+  "upg_spm_invictor_fragstormgrenadelauncher_name": [
+   "0b28a76d",
+   "グレネードランチャー"
+  ],
+  "upg_spm_listeningpost_name": [
+   "58a6a62d",
+   "探鉱標識 I"
+  ],
+  "upg_spm_listeningpost_upgrade1_name": [
+   "1112b884",
+   "探鉱標識 II"
+  ],
+  "upg_spm_listeningpost_upgrade2_name": [
+   "227af60b",
+   "探鉱標識 III"
+  ],
+  "upg_spm_phoboscptuniq_strategist_description": [
+   "1efddf76",
+   "収益の獲得量と、全ユニットのすべての与ダメージが増加する"
+  ],
+  "upg_spm_phoboscptuniq_weapon_default_description": [
+   "a52d3748",
+   "• <indent=3%>歩兵に有効</indent>\n• <indent=3%>射程が長い</indent>\n\nアビリティを付与：\n• <indent=3%><b>グラヴィトン弾</b></indent>"
+  ],
+  "upg_spm_phoboscptuniq_weapon_plasma_description": [
+   "c77a92d2",
+   "• <indent=3%>ビークルに有効</indent>\n• <indent=3%>移動速度が上がる</indent>\n\nアビリティを付与：\n• <indent=3%><b>プラズマ転換：オーバーチャージ</b></indent>"
+  ],
+  "upg_spm_powergenerator1_name": [
+   "652ca782",
+   "コア発電機"
+  ],
+  "upg_spm_powergenerator2_name": [
+   "652ca782",
+   "コア発電機"
+  ],
+  "upg_spm_powergenerator3_name": [
+   "652ca782",
+   "コア発電機"
+  ],
+  "upg_spm_production1_upgrade1_description": [
+   "1c843036",
+   "ハースキン・レールライフル、アイアンキン・スティールジャック（拳）、追加の研究が解除される"
+  ],
+  "upg_spm_production2_upgrade1_description": [
+   "3a0d21bb",
+   "サギタウル（オートキャノン）、ヘカトン・ランドフォートレス、追加の研究が解除される"
+  ],
+  "upg_spm_production3_upgrade1_description": [
+   "7a3a1da3",
+   "エインヒュル・ハースガード、アイアンキン・スティールジャック（銃）、追加の研究が解除される"
+  ],
+  "upg_spm_repulsorexec_fragstormgrenadelauncher_name": [
+   "0b28a76d",
+   "グレネードランチャー"
+  ],
+  "upg_spm_repulsorexec_plasmainci_description": [
+   "c7a77455",
+   "• <indent=3%>アーマーに有効</indent>\n• <indent=3%>範囲ダメージを与える</indent>\n\nアビリティを付与：\n• <indent=3%><b>イオン・オーバーチャージ</b></indent>"
+  ],
+  "upg_spm_repulsorexec_plasmainci_overcharge_name": [
+   "9dee9188",
+   "イオン・オーバーチャージ"
+  ],
+  "upg_spm_termcptuniq_weapon_default_name": [
+   "a6336d0d",
+   "ボルトキャノン/パワーソード"
+  ]
+ }
+}

@@ -1,0 +1,803 @@
+{
+ "_comment": "Translation into zh-TW, made by machine; corrections are welcome. See docs/pack-authoring.md of dow4-factions, \"Other languages\".",
+ "own": {
+  "Leagues of Votann": "沃坦聯盟",
+  "High Kâhl": "至高卡爾",
+  "Lord of a whole Kindred, axe in hand and shielded by the ancestors' craft.": "整個親族的領主，手持戰斧，受先祖的技藝庇護。",
+  "Einhyr Champion": "艾因赫爾冠軍",
+  "Hearthguard veteran in the heaviest exo-armour, first through the breach.": "身披最重型外骨骼護甲的爐衛老兵，率先衝過破口。",
+  "Grimnyr": "格林尼爾",
+  "Living Ancestor who speaks with the Votann and bends the storm.": "與沃坦交談並駕馭風暴的活先祖。",
+  "Brôkhyr Iron-master": "布羅基爾鐵匠大師",
+  "Guild smith who sees every weak point.": "能看穿一切弱點的公會鐵匠。",
+  "Hernkyn Trailmaster": "赫恩金尋徑大師",
+  "Leads the Pioneers from the saddle of a magna-coil trike.": "跨坐磁力線圈三輪車，率領開拓者前進。",
+  "Yield": "收益",
+  "A Kindred fights for what the ground holds. Every point taken and every post kept is entered in the ledger.": "親族為土地蘊藏的資源而戰。奪下的每個據點、守住的每座崗哨，都會記入帳冊。",
+  "Short-Range Infantry": "短射程步兵",
+  "• <indent=3%>Effective at short range</indent>\n• <indent=3%>Burns whole squads</indent>\n• <indent=3%>Good versus infantry</indent>": "• <indent=3%>短射程效果佳</indent>\n• <indent=3%>可焚燒整個小隊</indent>\n• <indent=3%>對步兵效果佳</indent>",
+  "Gravitic Grenades": "重力手榴彈",
+  "Weak Point Found": "發現弱點",
+  "Redeployment Time": "重新部署時間",
+  "Kindred Lord": "親族領主",
+  "• <indent=3%>Good versus heavy armour</indent>\n• <indent=3%>Good versus vehicles</indent>\n\nGrants ability:\n• <indent=3%><b>Volkanite Overcharge</b></indent>": "• <indent=3%>對重裝甲單位效果佳</indent>\n• <indent=3%>對載具效果佳</indent>\n\n賦予能力：\n• <indent=3%><b>火山射線超載</b></indent>",
+  "Judged Wanting": "裁定有罪",
+  "Enemies in range take more damage for a duration. Several squads with it count once.": "一段時間內提升範圍內敵人受到的傷害。多個小隊擁有此效果時僅計算一次。",
+  "Stimm Surge": "興奮劑激增",
+  "Deals more damage and takes less damage for a duration.": "一段時間內提升造成的傷害，並降低受到的傷害。",
+  "Shattering Blows": "粉碎重擊",
+  "Enemies nearby take damage over time and lose Armour. Several squads with it count once.": "附近的敵人會持續受到傷害並失去護甲。多個小隊擁有此效果時僅計算一次。",
+  "Steady Aim": "穩定瞄準",
+  "Deals more damage and pierces armour better for a duration.": "一段時間內提升造成的傷害與穿甲。",
+  "Braced Fire": "穩固射擊",
+  "Fires faster and pierces armour better for a duration. Moves much slower meanwhile.": "一段時間內提升射速與穿甲，但移動速度會大幅減慢。",
+  "Teleport Strike": "傳送打擊",
+  "Vanish and appear at target location in range. An attached Commander stays behind.": "消失並出現在範圍內的目標位置。附編的指揮官會留在原地。",
+  "Pan-spectral Scanner": "全光譜掃描儀",
+  "Reveals enemies with Stealth in range.": "揭露範圍內隱身的敵人。",
+  "Redline": "極限運轉",
+  "Greatly increases attack speed for a duration. Takes more damage meanwhile.": "一段時間內大幅提升攻擊速度，但受到的傷害也會增加。",
+  "Breaching Charge": "破障衝鋒",
+  "Charge towards target location, dealing damage to enemies hit and knocking them down.": "朝目標位置衝鋒，對擊中的敵人造成傷害並將其擊倒。",
+  "Hit and Run": "打帶跑",
+  "Moves much faster and takes less damage for a duration.": "一段時間內大幅提升移動速度，並降低受到的傷害。",
+  "Rolling Bastion": "移動堡壘",
+  "Kin nearby take less damage. Several vehicles with it count once.": "降低附近沃坦族人受到的傷害。多輛載具擁有此效果時僅計算一次。",
+  "High Kâhl's Example": "至高卡爾的典範",
+  "Kin nearby deal more damage and take less damage.": "附近的沃坦族人造成的傷害提升，受到的傷害降低。",
+  "Field Repair": "野戰維修",
+  "Restore HP to target vehicle or structure over time. Faster the longer it takes. Not while in melee. Not while he has joined a squad.": "持續補充目標載具或建築的生命值。時間越長，速度越快。近戰時無法使用。附編至小隊時無法使用。",
+  "Forge-tuned Guns": "鍛爐調校槍械",
+  "Units in range attack faster for a duration.": "一段時間內提升範圍內單位的攻擊速度。",
+  "Increases all damage dealt by the Commander and attached unit.": "提升指揮官與附編單位造成的所有傷害。",
+  "Increases damage dealt by units in range for a duration.": "一段時間內提升範圍內單位造成的傷害。",
+  "Increases damage dealt by the Commander.": "提升指揮官造成的傷害。",
+  "Ironkin Repairs": "鐵親維修",
+  "Salvage Rights": "打撈權",
+  "Ancestral Wrath: Lightning": "先祖之怒：閃電",
+  "Fast Skimmers": "高速反重力載具",
+  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Very high mobility</indent>\n• <indent=3%>Reveals hidden enemies</indent>": "• <indent=3%>對步兵效果佳</indent>\n• <indent=3%>機動性極高</indent>\n• <indent=3%>揭露隱藏的敵人</indent>",
+  "• <indent=3%>Excels in melee</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Shatters enemy armour</indent>": "• <indent=3%>近戰效果極佳</indent>\n• <indent=3%>對所有目標效果佳</indent>\n• <indent=3%>粉碎敵方護甲</indent>",
+  "• <indent=3%>Effective in melee</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Can be traded for Salvagers</indent>": "• <indent=3%>近戰效果佳</indent>\n• <indent=3%>對步兵效果佳</indent>\n• <indent=3%>可替換為打撈者</indent>",
+  "• <indent=3%>Trades the unit for Salvagers</indent>\n• <indent=3%>Increases maximum HP</indent>\n\nGrants ability:\n• <indent=3%><b>Jump Packs</b></indent>": "• <indent=3%>將此單位替換為打撈者</indent>\n• <indent=3%>提升最大生命值</indent>\n\n賦予能力：\n• <indent=3%><b>跳躍背包</b></indent>",
+  "• <indent=3%>High-damage marksman</indent>\n• <indent=3%>Effective at range</indent>\n• <indent=3%>Repairs vehicles</indent>": "• <indent=3%>高傷害射手</indent>\n• <indent=3%>遠程效果佳</indent>\n• <indent=3%>可維修載具</indent>",
+  "Grenade Launchers": "榴彈發射器",
+  "Swift Hearthguard Muster": "爐衛迅捷集結",
+  "Volkanite Overcharge": "火山射線超載",
+  "Guild Foresight": "公會遠見",
+  "Overcharged Plasma": "超載電漿",
+  "Iron-master's Crew": "鐵匠大師工班",
+  "Ion Overcharge": "離子超載",
+  "Skyfire Missile Pod": "天火飛彈莢艙",
+  "Champion's Oathguard": "冠軍誓衛",
+  "Oathguard: Unyielding": "誓衛：不屈",
+  "Mining Charge": "採礦炸藥",
+  "Graviton Shot": "重力子射擊",
+  "Autoch-pattern Combi-gun": "奧托克型複合槍",
+  "Beserk Leader: Cutter and Plasma Pistol": "狂戰士首領：切割器與電漿手槍",
+  "Theyn: Knife and Plasma Pistol": "塞恩：戰刀與電漿手槍",
+  "Leader: Ion Carbine": "隊長：離子卡賓槍",
+  "Improved Graviton Shot": "強化重力子射擊",
+  "Plasma Conversion: Overcharge": "電漿轉換：超載",
+  "Too Stubborn to Fall": "頑強不倒",
+  "Ancestral Ward Stave": "先祖結界法杖",
+  "Theyn: Plasma Axe": "塞恩：電漿斧",
+  "Ward: Ancestors' Fury": "結界：先祖怒火",
+  "Trailmaster's Crew": "尋徑大師隊伍",
+  "Dust in Their Eyes": "迷眼塵沙",
+  "Ion Blasters": "離子爆槍",
+  "Graviton Rifle": "重力子步槍",
+  "Emergency Teleport Crest": "緊急傳送頂冠",
+  "Grimnyr's Ward": "格林尼爾結界",
+  "Medipack": "醫療包",
+  "Bolt Shotgun": "爆彈霰彈槍",
+  "Plasma Conversion": "電漿轉換",
+  "Theyn: Concussion Gauntlet": "塞恩：震盪拳套",
+  "Tracer Graviton Rifle": "曳光重力子步槍",
+  "Hold the Trail": "堅守路徑",
+  "Outrun and Outgun": "快攻猛射",
+  "Mass Driver Stance": "質量驅動架式",
+  "Beserk Leader: Concussion Maul and Plasma Pistol": "狂戰士首領：震盪槌與電漿手槍",
+  "Theyn: Concussion Gauntlet and Plasma Pistol": "塞恩：震盪拳套與電漿手槍",
+  "Theyn: Plasma Axe and Plasma Pistol": "塞恩：電漿斧與電漿手槍",
+  "Exemplar of the Einhyr": "艾因赫爾典範",
+  "Darkstar Axe": "暗星斧",
+  "Hotter Forge Fuel": "高熱鍛爐燃料",
+  "Weight of Grudges": "積怨之重",
+  "Beserk Leader: Plasma Axe and Hand Flamer": "狂戰士首領：電漿斧與掌中噴火器",
+  "Theyn: Plasma Axe and Hand Flamer": "塞恩：電漿斧與掌中噴火器",
+  "Coil Overdrive": "線圈超速",
+  "Ancestral Wrath": "先祖之怒",
+  "Rotary Cannon": "旋轉機砲",
+  "Heavy Volkanite Disintegrator": "重型火山射線分解槍",
+  "Rapid-fire Bolters": "速射爆彈槍",
+  "Heavy Magna-rail Cannon": "重型磁力軌道砲",
+  "Weavefield Crest": "織力場頂冠",
+  "Weight of Vengeance": "復仇之重",
+  "Mass Hammer and Shield": "質量戰錘與護盾",
+  "Einhyr Grit": "艾因赫爾毅力",
+  "Close the Claim": "搶佔礦權",
+  "Beserk Leader: Concussion Maul and Bolt Pistol": "狂戰士首領：震盪槌與爆彈手槍",
+  "Beserk Leader: Plasma Axe and Bolt Pistol": "狂戰士首領：電漿斧與爆彈手槍",
+  "Theyn: Concussion Gauntlet and Bolt Pistol": "塞恩：震盪拳套與爆彈手槍",
+  "Theyn: Plasma Axe and Bolt Pistol": "塞恩：電漿斧與爆彈手槍",
+  "Exo-armour Grenade Launcher": "外骨骼護甲榴彈發射器",
+  "Twin Beamer Mount": "雙聯光束砲架",
+  "Braced Stance": "穩固架式",
+  "Jump Packs": "跳躍背包",
+  "Grudge Kept": "銘記積怨",
+  "Blasters": "爆槍",
+  "Magna-coil Autocannon": "磁力線圈自動砲",
+  "Prospect Marker Reinforcement": "探勘標記強化",
+  "Cyclic Ion Cannon": "循環離子砲",
+  "Forge Flamer Mount": "鍛爐噴火器砲架",
+  "Bulwark Plating I": "壁壘裝甲 I",
+  "Bulwark Plating II": "壁壘裝甲 II",
+  "Hardened Markers I": "強化標記 I",
+  "Hardened Markers II": "強化標記 II",
+  "Hardened Markers III": "強化標記 III",
+  "Veteran Crews": "老兵車組",
+  "Rail Rifle Reinforcements": "磁軌步槍兵援軍",
+  "Hearthguard by Teleport Crest": "傳送頂冠爐衛",
+  "Storm of the Fane": "神殿風暴",
+  "Call the Salvagers": "召喚打撈者",
+  "Ancestral Wrath: Stunning": "先祖之怒：震懾",
+  "Heavy Graviton Blast Cannons": "重型重力子爆破砲",
+  "Missile Launcher": "飛彈發射器",
+  "Prospect Marker Upgrade I": "探勘標記升級 I",
+  "Prospect Marker Upgrade II": "探勘標記升級 II",
+  "Deep Foundations": "深層地基",
+  "Void Armour I": "虛空護甲 I",
+  "Void Armour II": "虛空護甲 II",
+  "Void Armour III": "虛空護甲 III",
+  "Pioneers' Momentum": "開拓者動能",
+  "Eye of the Ancestors": "先祖之眼",
+  "Weavefield Shroud": "織力場帷幕",
+  "Brôkhyr-tuned Arms": "布羅基爾調校武器",
+  "Brôkhyr-tuned Arms II": "布羅基爾調校武器 II",
+  "Brôkhyr-tuned Arms III": "布羅基爾調校武器 III",
+  "Einhyr Drill": "艾因赫爾操練",
+  "Prospect Armour": "探勘護甲",
+  "Rapid Muster": "快速集結",
+  "Trail Kinship": "路途情誼",
+  "Mining Laser from Orbit": "軌道採礦雷射",
+  "Pioneer Reinforcements": "開拓者援軍",
+  "Grounding Field": "接地力場",
+  "Spectral Scan": "光譜掃描",
+  "Muster Hall Upgrade": "集結大廳升級",
+  "Brôkhyr Forge Upgrade": "布羅基爾鍛造廠升級",
+  "Einhyr Armoury Upgrade": "艾因赫爾軍械庫升級",
+  "Volkanite Disintegrator": "火山射線分解槍",
+  "Wider Crest Array": "擴大頂冠陣列",
+  "Prospect Barrage": "探勘彈幕",
+  "Seismic Survey": "地震勘測",
+  "Coil Surge": "線圈激增",
+  "Magna-rail Rifle": "磁力軌道步槍",
+  "Teleport Crest": "傳送頂冠",
+  "Sagitaur (Beamer)": "薩吉塔爾 (光束砲)",
+  "Fortify": "固守",
+  "Forge Flamer": "鍛爐噴火器",
+  "Reinforced Drop Pods": "強化空投艙",
+  "Weavefield Cloaks": "織力場斗篷",
+  "Names in the Ledger": "帳冊之名",
+  "Ironkin Fortitude": "鐵親剛毅",
+  "Sagitaur (Autocannon)": "薩吉塔爾 (自動砲)",
+  "Interface Echo": "介面回聲",
+  "Armed Drop Pods": "武裝空投艙",
+  "Layered Hull I": "層疊車體 I",
+  "Layered Hull II": "層疊車體 II",
+  "Ancestors' Reckoning": "先祖清算",
+  "Fire on the Advance": "推進射擊",
+  "Void Shields": "虛空護盾",
+  "Hardened Plate": "硬化護甲",
+  "Salvager Plate II": "打撈者護甲 II",
+  "Ironkin Chassis I": "鐵親機體 I",
+  "Ironkin Chassis II": "鐵親機體 II",
+  "Ironkin Steeljack (Guns)": "鐵親鋼甲兵 (槍械)",
+  "Generator Output I": "發電機輸出 I",
+  "Generator Output II": "發電機輸出 II",
+  "Generator Output III": "發電機輸出 III",
+  "Expanded Reserves": "擴充後備軍",
+  "Cthonian Beserks (Axes)": "克托尼亞狂戰士 (斧)",
+  "Hearthkyn Salvagers (Jump Packs)": "爐親打撈者 (跳躍背包)",
+  "Fane of the Ancestors": "先祖神殿",
+  "Core Generator": "核心發電機",
+  "Kindred's Command": "親族號令",
+  "Swift Claim": "迅捷佔據",
+  "Swift Claim II": "迅捷佔據 II",
+  "Rich Seam I": "豐饒礦脈 I",
+  "Rich Seam II": "豐饒礦脈 II",
+  "Rich Seam III": "豐饒礦脈 III",
+  "Rapid Reserves": "快速後備軍",
+  "Hekaton Land Fortress": "赫卡頓陸上堡壘",
+  "Prospect Marker": "探勘標記",
+  "Hearthkyn Warriors": "爐親戰士",
+  "Teleport Crest Array": "傳送頂冠陣列",
+  "Cthonian Beserks (Gauntlets)": "克托尼亞狂戰士 (拳套)",
+  "Hearthkyn Rail Rifles": "爐親磁軌步槍兵",
+  "Einhyr Hearthguard": "艾因赫爾爐衛",
+  "Hearthkyn Muster Hall": "爐親集結大廳",
+  "Brôkhyr Forge": "布羅基爾鍛造廠",
+  "Einhyr Armoury": "艾因赫爾軍械庫",
+  "Sentry Gun": "哨戒砲",
+  "Bulwark Emplacement": "壁壘砲台",
+  "Lead from the Front": "身先士卒",
+  "Long Grudges": "長久積怨",
+  "Hearthkyn Salvagers": "爐親打撈者",
+  "Hearthkyn Warriors (Blasters)": "爐親戰士 (爆槍)",
+  "Hernkyn Pioneers": "赫恩金開拓者",
+  "Ironkin Steeljack (Gauntlets)": "鐵親鋼甲兵 (拳套)",
+  "Seam Tap": "礦脈汲取站",
+  "Theyns": "塞恩",
+  "Bolt Cannon Drop Capsule": "爆彈砲空投艙",
+  "Brôkhyr Thunderkyn": "布羅基爾雷親",
+  "Hearthhold": "爐堡",
+  "Forge Ember": "鍛爐餘燼",
+  "Deep Teal": "深邃藍綠",
+  "Red Seam": "赤紅礦脈",
+  "Void Black": "虛空之黑",
+  "Frost Vein": "霜凍礦脈",
+  "Old Copper": "古舊銅色",
+  "Moss Slate": "苔蘚板岩",
+  "Sulphur": "硫磺",
+  "Hearthkyn": "爐親戰士",
+  "Hearthkyn Blaster": "爐親戰士爆槍",
+  "Salvager": "打撈者",
+  "Hearthkyn Rail": "爐親磁軌步槍兵",
+  "Salvager Jump": "打撈者跳躍背包",
+  "Beserk": "狂戰士",
+  "Beserk Gauntlet": "狂戰士拳套",
+  "Thunderkyn": "雷親",
+  "Hearthguard": "爐衛",
+  "Pioneer": "開拓者",
+  "Steeljack": "鋼甲兵",
+  "Steeljack Gauntlet": "鋼甲兵拳套",
+  "Sagitaur": "薩吉塔爾",
+  "Sagitaur Beamer": "薩吉塔爾光束砲",
+  "Hekaton": "赫卡頓",
+  "High Kahl": "至高卡爾",
+  "Iron Master": "鐵匠大師",
+  "Trailmaster": "尋徑大師",
+  "Headquarters": "總部",
+  "Barracks": "兵營",
+  "Machine Shrine": "機械神龕",
+  "Hall": "大廳",
+  "Librarium": "智庫館",
+  "Teleporter": "傳送器",
+  "Listening Post": "監聽站",
+  "Generator": "發電機",
+  "Powernode": "電力節點",
+  "Turret": "砲塔",
+  "Bunker": "地堡",
+  "Hearthguard Hesyr": "爐衛赫西爾",
+  "Hearthguard Heavy": "重型爐衛",
+  "Theyn": "塞恩",
+  "Listening Post 2": "監聽站 2",
+  "Listening Post 3": "監聽站 3",
+  "Einhyr Champion Axe": "艾因赫爾冠軍戰斧",
+  "Einhyr Champion Hammer": "艾因赫爾冠軍戰錘",
+  "Theyn Gauntlet": "塞恩拳套",
+  "Salvager Jump Gauntlet": "打撈者跳躍背包拳套",
+  "Hearthkyn Missile": "爐親戰士飛彈發射器",
+  "Hearthkyn Rapid": "爐親戰士速射爆彈槍",
+  "Hearthkyn Ion": "爐親戰士離子爆槍",
+  "Beserk Maul": "狂戰士震盪槌",
+  "Thunderkyn Heavy": "重型雷親",
+  "Steeljack Disintegrator": "鋼甲兵分解槍",
+  "Hekaton Rail": "赫卡頓磁力軌道砲"
+ },
+ "borrowed": {
+  "bdg_spm_droppod_stormbolter_s1_description": [
+   "8e8a0ea7",
+   "• <indent=3%>裝備爆彈砲</indent>\n• <indent=3%>對步兵效果佳</indent>\n• <indent=3%>耐力低</indent>"
+  ],
+  "bdg_spm_droppod_stormbolter_s1_name": [
+   "914db1bc",
+   "爆彈砲空投艙"
+  ],
+  "bdg_spm_hq_s1_name": [
+   "1c21ab55",
+   "爐堡"
+  ],
+  "bdg_spm_listeningpost_s1_name": [
+   "58a6a62d",
+   "探勘標記 I"
+  ],
+  "bdg_spm_listeningpost_s2_description": [
+   "a4a1ec1a",
+   "• <indent=3%>提供軍備</indent>\n• <indent=3%>防止敵人佔領</indent>\n• <indent=3%>裝備雙聯爆彈砲</indent>"
+  ],
+  "bdg_spm_listeningpost_s2_name": [
+   "1112b884",
+   "探勘標記 II"
+  ],
+  "bdg_spm_listeningpost_s3_description": [
+   "f058b0fc",
+   "• <indent=3%>提供軍備</indent>\n• <indent=3%>防止敵人佔領</indent>\n• <indent=3%>裝備雙聯光束砲</indent>"
+  ],
+  "bdg_spm_listeningpost_s3_name": [
+   "227af60b",
+   "探勘標記 III"
+  ],
+  "bdg_spm_powergenerator_s1_name": [
+   "652ca782",
+   "核心發電機"
+  ],
+  "bdg_spm_production1_s1_name": [
+   "4aed0ff9",
+   "爐親集結大廳"
+  ],
+  "bdg_spm_production1_s2_name": [
+   "4aed0ff9",
+   "爐親集結大廳"
+  ],
+  "bdg_spm_production2_s1_name": [
+   "71d6af95",
+   "布羅基爾鍛造廠"
+  ],
+  "bdg_spm_production2_s2_name": [
+   "71d6af95",
+   "布羅基爾鍛造廠"
+  ],
+  "bdg_spm_production3_s1_name": [
+   "95f50112",
+   "艾因赫爾軍械庫"
+  ],
+  "bdg_spm_production3_s2_name": [
+   "95f50112",
+   "艾因赫爾軍械庫"
+  ],
+  "bdg_spm_redeployment_s1_name": [
+   "d39d7480",
+   "傳送頂冠陣列"
+  ],
+  "bdg_spm_researchcenter_s1_name": [
+   "3acece92",
+   "先祖神殿"
+  ],
+  "bdg_spm_turretlarge_base_s1_name": [
+   "77d112e8",
+   "壁壘砲台"
+  ],
+  "bdg_spm_turretlarge_heavyflamer_s1_name": [
+   "77d112e8",
+   "壁壘砲台"
+  ],
+  "bdg_spm_turretsmall_base_s1_name": [
+   "1685c766",
+   "哨戒砲"
+  ],
+  "bdg_spm_turretsmall_twinlastalon_s1_name": [
+   "1685c766",
+   "哨戒砲"
+  ],
+  "condition_override_spm_has_advanced_production3_description": [
+   "6fac2d01",
+   "需要升級建築：艾因赫爾軍械庫"
+  ],
+  "rec_spm_build_production1": [
+   "9ac09004",
+   "建造爐親集結大廳"
+  ],
+  "rec_spm_build_production2": [
+   "54f2245f",
+   "建造布羅基爾鍛造廠"
+  ],
+  "rec_spm_build_production3": [
+   "ad48a2aa",
+   "建造艾因赫爾軍械庫"
+  ],
+  "rec_spm_build_production3_plain": [
+   "36260278",
+   "建造以生產親族精英"
+  ],
+  "rec_spm_build_redeployment": [
+   "5d099a13",
+   "建造傳送頂冠陣列"
+  ],
+  "rec_spm_build_researchcenter": [
+   "5337acaf",
+   "建造先祖神殿"
+  ],
+  "rec_spm_research_production1_s1": [
+   "490f6d4d",
+   "可進行研究：爐親集結大廳"
+  ],
+  "rec_spm_research_production1_s2": [
+   "490f6d4d",
+   "可進行研究：爐親集結大廳"
+  ],
+  "rec_spm_research_production2_s1": [
+   "cb16337d",
+   "可進行研究：布羅基爾鍛造廠"
+  ],
+  "rec_spm_research_production2_s2": [
+   "cb16337d",
+   "可進行研究：布羅基爾鍛造廠"
+  ],
+  "rec_spm_research_production3_s1": [
+   "9a12988e",
+   "可進行研究：艾因赫爾軍械庫"
+  ],
+  "rec_spm_research_production3_s2": [
+   "9a12988e",
+   "可進行研究：艾因赫爾軍械庫"
+  ],
+  "rec_spm_research_researchcenter": [
+   "77c4723f",
+   "可進行研究：先祖神殿"
+  ],
+  "rec_spm_upgrade_production1": [
+   "0315db1b",
+   "可升級：爐親集結大廳"
+  ],
+  "rec_spm_upgrade_production2": [
+   "0092a5ab",
+   "可升級：布羅基爾鍛造廠"
+  ],
+  "rec_spm_upgrade_production3": [
+   "80310598",
+   "可升級：艾因赫爾軍械庫"
+  ],
+  "res_spm_advancedprod_damage_1_description": [
+   "5630374f",
+   "提升艾因赫爾軍械庫單位造成的傷害。"
+  ],
+  "res_spm_outrider_meleedamage_1_description": [
+   "2407a140",
+   "提升赫恩金開拓者造成的近戰傷害。"
+  ],
+  "res_spm_production2_productionspeed_terminator_description": [
+   "eb244aa5",
+   "大幅縮短艾因赫爾爐衛的生產時間與後備軍生產時間。"
+  ],
+  "res_spm_production3_xp_buff_1_description": [
+   "5d87918c",
+   "提升艾因赫爾軍械庫單位的經驗值獲得量。"
+  ],
+  "res_spm_productionspeed_prod1_description": [
+   "e0242d1f",
+   "縮短爐親集結大廳單位的生產時間。"
+  ],
+  "res_spm_redeployment_slots_1_description": [
+   "9c0b508f",
+   "提升傳送頂冠陣列的最大儲備量。"
+  ],
+  "res_spm_reservespeed_skipmarker_1_description": [
+   "595e16d9",
+   "縮短後備軍與傳送頂冠陣列單位的部署時間。\n\n移除爐堡範圍外建築的額外部署時間。"
+  ],
+  "res_spm_startingunits_armor_1_description": [
+   "7a562fa5",
+   "提升下列單位的護甲：\n• <indent=3%>爐親打撈者</indent>\n• <indent=3%>爐親戰士</indent>"
+  ],
+  "res_spm_tank_invulsave_1_description": [
+   "f864277a",
+   "提升下列單位的無敵豁免效果：\n• <indent=3%>鐵親鋼甲兵 (槍械)</indent>\n• <indent=3%>薩吉塔爾</indent>\n• <indent=3%>赫卡頓陸上堡壘</indent>"
+  ],
+  "res_spm_vanguard_armor_1_description": [
+   "e1fd993c",
+   "提升下列單位的最大生命值：\n• <indent=3%>爐親打撈者</indent>\n• <indent=3%>爐親磁軌步槍兵</indent>\n• <indent=3%>鐵親鋼甲兵 (拳套)</indent>"
+  ],
+  "res_spm_vehicle_listeningpost_toughness_1_description": [
+   "2300d488",
+   "增加探勘標記與載具的最大生命值。"
+  ],
+  "res_spm_veterancy_common_1_description": [
+   "5cba0757",
+   "爐親集結大廳與艾因赫爾軍械庫生產的所有單位初始即為老兵等級 1。\n\n不適用於：\n• <indent=3%>鐵親鋼甲兵 (槍械)</indent>"
+  ],
+  "res_spm_veterancy_production2_1_description": [
+   "ba36b189",
+   "布羅基爾鍛造廠生產的所有單位初始即為老兵等級 1。"
+  ],
+  "res_spm_walker_toughness_1_description": [
+   "11a3091a",
+   "提升下列單位的最大生命值：\n• <indent=3%>鐵親鋼甲兵 (拳套)</indent>\n• <indent=3%>鐵親鋼甲兵 (槍械)</indent>"
+  ],
+  "tooltip_abi_spm_asintercessor_rocketjump_title": [
+   "9f7e09df",
+   "跳躍背包"
+  ],
+  "tooltip_abi_spm_asintercessorsgt_plasma_overcharge_title": [
+   "952a5d2d",
+   "超載電漿"
+  ],
+  "tooltip_abi_spm_asintercessorsgt_plasma_supercharge_title": [
+   "952a5d2d",
+   "超載電漿"
+  ],
+  "tooltip_abi_spm_chflibruniq_smite_title": [
+   "28e783d5",
+   "先祖之怒"
+  ],
+  "tooltip_abi_spm_dreadnought_fragstorm_attack_title": [
+   "0b28a76d",
+   "榴彈發射器"
+  ],
+  "tooltip_abi_spm_dreadnoughtrdm_macroplasma_overcharge_title": [
+   "9dee9188",
+   "離子超載"
+  ],
+  "tooltip_abi_spm_infiltrat_cp_buff_content": [
+   "cfd9ce1d",
+   "提升收益獲得量。"
+  ],
+  "tooltip_abi_spm_infiltrat_cp_buff_title": [
+   "0db850be",
+   "爐親打撈者通訊陣列"
+  ],
+  "tooltip_abi_spm_intercessorsgt_plasma_overcharge_title": [
+   "952a5d2d",
+   "超載電漿"
+  ],
+  "tooltip_abi_spm_invictor_fragstorm_attack_title": [
+   "0b28a76d",
+   "榴彈發射器"
+  ],
+  "tooltip_abi_spm_lion_passive_content": [
+   "f6a9d728",
+   "提升所有沃坦族人單位造成的傷害，並降低其受到的傷害。"
+  ],
+  "tooltip_abi_spm_phoboscptuniq_global_offense_cp_buff_content": [
+   "1efddf76",
+   "提升收益獲得量，以及所有單位造成的所有傷害。"
+  ],
+  "tooltip_abi_spm_phoboscptuniq_shot_plasma_test_title": [
+   "8b666dee",
+   "電漿轉換：超載"
+  ],
+  "tooltip_abi_spm_phoboscptuniq_shot_plasma_title": [
+   "8b666dee",
+   "電漿轉換：超載"
+  ],
+  "tooltip_abi_spm_phoboscptuniq_snipershot_title": [
+   "e68d772d",
+   "重力子射擊"
+  ],
+  "tooltip_abi_spm_repulsorexec_fragstorm_attack_title": [
+   "0b28a76d",
+   "榴彈發射器"
+  ],
+  "tooltip_abi_spm_repulsorexec_plasmainci_overcharge_title": [
+   "9dee9188",
+   "離子超載"
+  ],
+  "tooltip_strat_spm_attack_bombingrun_content": [
+   "2d4a1a34",
+   "親族砲艇對目標位置進行轟炸，對範圍內的一切事物造成傷害。"
+  ],
+  "tooltip_strat_spm_reinforce_terminator_content": [
+   "9942fd40",
+   "將艾因赫爾爐衛部署至目標位置。"
+  ],
+  "tooltip_vet_spm_content": [
+   "70c66d20",
+   "單位可透過戰鬥獲得經驗值。達到特定經驗值門檻時會提升老兵等級。\n\n每提升一個老兵等級，單位的最大生命值都會增加。\n\n沃坦族人單位每提升一個老兵等級，造成的傷害也會提升。"
+  ],
+  "tooltip_vet_spm_title": [
+   "25c79ee8",
+   "沃坦族人老兵等級"
+  ],
+  "unit_spm_asintercessor_chainswd_default_name": [
+   "c4873e68",
+   "克托尼亞狂戰士"
+  ],
+  "unit_spm_asintjumppack_jump_name": [
+   "c4873e68",
+   "克托尼亞狂戰士"
+  ],
+  "unit_spm_bladeguard_default_name": [
+   "c4873e68",
+   "克托尼亞狂戰士"
+  ],
+  "unit_spm_chaplainuniq_default_name": [
+   "aea7adf5",
+   "赫恩金尋徑大師"
+  ],
+  "unit_spm_chflibruniq_default_name": [
+   "831fb589",
+   "格林尼爾"
+  ],
+  "unit_spm_dreadnoughtrdm_onsgatling_default_name": [
+   "fa89671c",
+   "鐵親鋼甲兵 (槍械)"
+  ],
+  "unit_spm_dreadnoughtrdm_plasmainci_name": [
+   "fa89671c",
+   "鐵親鋼甲兵 (槍械)"
+  ],
+  "unit_spm_droppod_stormbolter_description": [
+   "8e8a0ea7",
+   "• <indent=3%>裝備爆彈砲</indent>\n• <indent=3%>對步兵效果佳</indent>\n• <indent=3%>耐力低</indent>"
+  ],
+  "unit_spm_droppod_stormbolter_name": [
+   "914db1bc",
+   "爆彈砲空投艙"
+  ],
+  "unit_spm_eliminator_boltsniper_default_name": [
+   "574be71c",
+   "爐親磁軌步槍兵"
+  ],
+  "unit_spm_eliminator_boltsniper_one_shot_name": [
+   "574be71c",
+   "爐親磁軌步槍兵"
+  ],
+  "unit_spm_eradic_meltarifle_default_name": [
+   "c1f57c30",
+   "布羅基爾雷親"
+  ],
+  "unit_spm_gladiator_reaper_default_name": [
+   "28010cb3",
+   "薩吉塔爾 (自動砲)"
+  ],
+  "unit_spm_gladiator_valiant_name": [
+   "18b6b1ee",
+   "薩吉塔爾 (光束砲)"
+  ],
+  "unit_spm_infiltrat_boltcarbine_default_name": [
+   "f8651909",
+   "爐親打撈者"
+  ],
+  "unit_spm_intercessor_auxgrenade_name": [
+   "c9d9c1d3",
+   "爐親戰士"
+  ],
+  "unit_spm_intercessor_boltrifle_default_name": [
+   "c9d9c1d3",
+   "爐親戰士"
+  ],
+  "unit_spm_invictor_incendium_default_name": [
+   "3b6c297d",
+   "鐵親鋼甲兵 (拳套)"
+  ],
+  "unit_spm_invictor_twinautocannon_name": [
+   "3b6c297d",
+   "鐵親鋼甲兵 (拳套)"
+  ],
+  "unit_spm_outrider_standard_default_name": [
+   "c65cacd0",
+   "赫恩金開拓者"
+  ],
+  "unit_spm_phoboscptuniq_default_name": [
+   "ba954f4b",
+   "布羅基爾鐵匠大師"
+  ],
+  "unit_spm_repulsorexec_lasdestroyer_name": [
+   "c55cd117",
+   "赫卡頓陸上堡壘"
+  ],
+  "unit_spm_repulsorexec_plasmainci_default_name": [
+   "c55cd117",
+   "赫卡頓陸上堡壘"
+  ],
+  "unit_spm_termcptuniq_assaultcannon_name": [
+   "558655fc",
+   "艾因赫爾冠軍"
+  ],
+  "unit_spm_termcptuniq_default_name": [
+   "558655fc",
+   "艾因赫爾冠軍"
+  ],
+  "unit_spm_termcptuniq_hammer_name": [
+   "558655fc",
+   "艾因赫爾冠軍"
+  ],
+  "unit_spm_terminator_stormbolter_default_name": [
+   "13b250b3",
+   "艾因赫爾爐衛"
+  ],
+  "upg_spm_asintercessorsgt_hmrplasma_description": [
+   "2fb7b8a9",
+   "• <indent=3%>替換一個成員的武器</indent>\n• <indent=3%>對重裝甲單位效果佳</indent>\n\n賦予能力：\n• <indent=3%><b>超載電漿</b></indent>"
+  ],
+  "upg_spm_asintjumppack_chainswd_description": [
+   "051a68e0",
+   "• <indent=3%>升級單位裝備</indent>\n• <indent=3%>提升最大生命值</indent>\n\n賦予能力：\n• <indent=3%><b>跳躍背包</b></indent>"
+  ],
+  "upg_spm_asintjumppacksgt_hmrplasma_description": [
+   "2fb7b8a9",
+   "• <indent=3%>替換一個成員的武器</indent>\n• <indent=3%>對重裝甲單位效果佳</indent>\n\n賦予能力：\n• <indent=3%><b>超載電漿</b></indent>"
+  ],
+  "upg_spm_chflibruniq_smite_ability_name": [
+   "28e783d5",
+   "先祖之怒"
+  ],
+  "upg_spm_chflibruniq_smite_lightning_swap_description": [
+   "3878d357",
+   "將<b>先祖之怒</b>能力升級為<b>先祖之怒：閃電</b>。增加效果範圍。"
+  ],
+  "upg_spm_dreadnoughtrdm_fragstormgrenadelauncher_name": [
+   "0b28a76d",
+   "榴彈發射器"
+  ],
+  "upg_spm_dreadnoughtrdm_onsgatling_description": [
+   "2a5cc489",
+   "• <indent=3%>對步兵效果佳</indent>\n• <indent=3%>無視掩體和駐防地</indent>\n\n賦予能力：\n• <indent=3%><b>榴彈發射器</b></indent>"
+  ],
+  "upg_spm_dreadnoughtrdm_plasmainci_description": [
+   "3efd80d2",
+   "• <indent=3%>對重裝甲單位效果佳</indent>\n• <indent=3%>對載具效果佳</indent>\n\n賦予能力：\n• <indent=3%><b>離子超載</b></indent>"
+  ],
+  "upg_spm_infiltrat_cp_description": [
+   "cfd9ce1d",
+   "提升收益獲得量。"
+  ],
+  "upg_spm_infiltrat_cp_name": [
+   "0db850be",
+   "爐親打撈者通訊陣列"
+  ],
+  "upg_spm_intercessorsgt_hmrplasma_description": [
+   "2fb7b8a9",
+   "• <indent=3%>替換一個成員的武器</indent>\n• <indent=3%>對重裝甲單位效果佳</indent>\n\n賦予能力：\n• <indent=3%><b>超載電漿</b></indent>"
+  ],
+  "upg_spm_invictor_fragstormgrenadelauncher_name": [
+   "0b28a76d",
+   "榴彈發射器"
+  ],
+  "upg_spm_listeningpost_name": [
+   "58a6a62d",
+   "探勘標記 I"
+  ],
+  "upg_spm_listeningpost_upgrade1_name": [
+   "1112b884",
+   "探勘標記 II"
+  ],
+  "upg_spm_listeningpost_upgrade2_name": [
+   "227af60b",
+   "探勘標記 III"
+  ],
+  "upg_spm_phoboscptuniq_strategist_description": [
+   "1efddf76",
+   "提升收益獲得量，以及所有單位造成的所有傷害。"
+  ],
+  "upg_spm_phoboscptuniq_weapon_default_description": [
+   "a52d3748",
+   "• <indent=3%>對步兵效果佳</indent>\n• <indent=3%>射程長</indent>\n\n賦予能力：\n• <indent=3%><b>重力子射擊</b></indent>"
+  ],
+  "upg_spm_phoboscptuniq_weapon_plasma_description": [
+   "c77a92d2",
+   "• <indent=3%>對載具效果佳</indent>\n• <indent=3%>提升移動速度</indent>\n\n賦予能力：\n• <indent=3%><b>電漿轉換：超載</b></indent>"
+  ],
+  "upg_spm_powergenerator1_name": [
+   "652ca782",
+   "核心發電機"
+  ],
+  "upg_spm_powergenerator2_name": [
+   "652ca782",
+   "核心發電機"
+  ],
+  "upg_spm_powergenerator3_name": [
+   "652ca782",
+   "核心發電機"
+  ],
+  "upg_spm_production1_upgrade1_description": [
+   "1c843036",
+   "解鎖爐親磁軌步槍兵、鐵親鋼甲兵 (拳套) 和額外研究。"
+  ],
+  "upg_spm_production2_upgrade1_description": [
+   "3a0d21bb",
+   "解鎖薩吉塔爾 (自動砲)、赫卡頓陸上堡壘和額外研究。"
+  ],
+  "upg_spm_production3_upgrade1_description": [
+   "7a3a1da3",
+   "解鎖艾因赫爾爐衛、鐵親鋼甲兵 (槍械) 和額外研究。"
+  ],
+  "upg_spm_repulsorexec_fragstormgrenadelauncher_name": [
+   "0b28a76d",
+   "榴彈發射器"
+  ],
+  "upg_spm_repulsorexec_plasmainci_description": [
+   "c7a77455",
+   "• <indent=3%>對裝甲單位效果佳</indent>\n• <indent=3%>造成範圍傷害</indent>\n\n賦予能力：\n• <indent=3%><b>離子超載</b></indent>"
+  ],
+  "upg_spm_repulsorexec_plasmainci_overcharge_name": [
+   "9dee9188",
+   "離子超載"
+  ],
+  "upg_spm_termcptuniq_weapon_default_name": [
+   "a6336d0d",
+   "爆彈砲/動力劍"
+  ]
+ }
+}
